@@ -23,7 +23,7 @@ on:
       - "Build independent Ocean gateway and upstream dependencies"
       - "Build official Caddy and strace for Ocean"
       - "Build official GDB for Ocean"
-      - "Repair OpenJDK 21 ownership split"
+      - "Validate Ocean-independent OpenJDK 21 split"
       - "Build Ocean distro manager package"
       - "Repair Ocean shared runtime ownership"
       - "Build verified upstream pigz and librsync repairs"

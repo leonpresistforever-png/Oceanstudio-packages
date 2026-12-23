@@ -1,5 +1,5 @@
 Package: ocean-gateway
-Version: 4.0.0-1+ocean1
+Version: 4.0.0-1+ocean2
 Architecture: all
 Depends: nodejs (>= 22), ca-certificates
 Maintainer: OceanStudio <maintainer@ocean.studio>

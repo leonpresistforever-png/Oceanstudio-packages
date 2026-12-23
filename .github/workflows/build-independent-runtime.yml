@@ -2,6 +2,17 @@ name: Build independent Ocean gateway and upstream dependencies
 
 on:
   workflow_dispatch:
+    inputs:
+      build_portable:
+        description: 'Build portable Python/npm/gateway packages'
+        required: false
+        default: true
+        type: boolean
+      build_native:
+        description: 'Build native Android mobile-runtime-additions packages'
+        required: false
+        default: true
+        type: boolean
   push:
     branches: [main]
     paths:
@@ -23,7 +34,64 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      portable: ${{ steps.detect.outputs.portable }}
+      native: ${{ steps.detect.outputs.native }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            .github/workflows/build-independent-runtime.yml
+      - id: detect
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          INPUT_PORTABLE: ${{ inputs.build_portable }}
+          INPUT_NATIVE: ${{ inputs.build_native }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            portable="${INPUT_PORTABLE:-true}"
+            native="${INPUT_NATIVE:-true}"
+          elif [ -z "$BEFORE_SHA" ] || [ "$BEFORE_SHA" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+            portable="true"
+            native="true"
+          else
+            changed="$(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA")"
+            echo "Changed files:"
+            echo "$changed"
+            portable="false"
+            native="false"
+            while IFS= read -r path; do
+              [ -z "$path" ] && continue
+              case "$path" in
+                .github/workflows/build-independent-runtime.yml)
+                  portable="true"
+                  native="true"
+                  ;;
+                packages/ocean-gateway/*|packages/ocean-runtime-compat/*|sources/runtime-dependencies/*|scripts/build-independent-runtime.py|tests/test-independent-gateway.mjs|tests/test-independent-runtime.py)
+                  portable="true"
+                  ;;
+                sources/mobile-runtime-additions/*|scripts/build-mobile-runtime-additions.py)
+                  native="true"
+                  ;;
+              esac
+            done <<< "$changed"
+          fi
+          echo "portable=$portable" >> "$GITHUB_OUTPUT"
+          echo "native=$native" >> "$GITHUB_OUTPUT"
+          echo "Selected portable=$portable native=$native"
+
   portable:
+    needs: changes
+    if: needs.changes.outputs.portable == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -60,6 +128,8 @@ jobs:
           path: /tmp/ocean-portable
 
   native:
+    needs: changes
+    if: needs.changes.outputs.native == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -91,7 +161,8 @@ jobs:
           path: /tmp/ocean-native
 
   stage:
-    needs: [portable, native]
+    needs: [changes, portable, native]
+    if: ${{ !cancelled() && needs.changes.result == 'success' && (needs.portable.result == 'success' || needs.native.result == 'success') && needs.portable.result != 'failure' && needs.native.result != 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -105,18 +176,28 @@ jobs:
             staging/mobile-runtime-additions
           filter: blob:none
       - uses: actions/download-artifact@v4
+        if: needs.portable.result == 'success'
         with:
           name: ocean-independent-portable
           path: staging/independent-runtime
       - uses: actions/download-artifact@v4
+        if: needs.native.result == 'success'
         with:
           name: ocean-independent-native
           path: staging/mobile-runtime-additions
       - name: Commit verified candidates without replacing historical pool archives
+        env:
+          PORTABLE_OK: ${{ needs.portable.result == 'success' }}
+          NATIVE_OK: ${{ needs.native.result == 'success' }}
         run: |
           git config user.name ocean-packages-ci
           git config user.email packages@ocean.studio
-          git add staging/independent-runtime staging/mobile-runtime-additions
+          if [ "$PORTABLE_OK" = "true" ]; then
+            git add staging/independent-runtime
+          fi
+          if [ "$NATIVE_OK" = "true" ]; then
+            git add staging/mobile-runtime-additions
+          fi
           if ! git diff --cached --quiet; then
             git commit -m 'build: stage independent Ocean gateway and verified upstream dependencies [skip ci]'
             git pull --rebase origin main

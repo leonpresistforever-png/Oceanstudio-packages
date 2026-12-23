@@ -21,7 +21,16 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = Path('data/data/studio.ocean.app/files/usr')
 VENDOR = PREFIX / 'lib/ocean-python/site-packages'
+SOURCE_DATE_EPOCH = '1760000000'
+SITE_VERSION = '1.0.0-1+ocean2'
 normalize = lambda text: re.sub(r'[-_.]+', '-', text).lower()
+
+def clamp_mtimes(root, timestamp):
+    ts = int(timestamp)
+    for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
+        os.utime(dirpath, (ts, ts), follow_symlinks=False)
+        for name in filenames:
+            os.utime(os.path.join(dirpath, name), (ts, ts), follow_symlinks=False)
 
 def fetch(item, cache):
     artifact = cache / item['artifact']
@@ -106,9 +115,11 @@ def package(stage, output, name, version, description, dependencies=(), homepage
         + (f'Homepage: {homepage}\n' if homepage else '')
         + relationships
         + 'Description: ' + ' '.join(description.split()) + '\n')
+    clamp_mtimes(stage, SOURCE_DATE_EPOCH)
     artifact = output / f'{name}_{version}_all.deb'
     temporary = stage.parent / (artifact.name + '.complete')
-    subprocess.run(['dpkg-deb', '--threads-max=1', '--root-owner-group', '-Zxz', '--build', str(stage), str(temporary)], check=True, stdout=subprocess.DEVNULL)
+    env = dict(os.environ, SOURCE_DATE_EPOCH=SOURCE_DATE_EPOCH)
+    subprocess.run(['dpkg-deb', '--threads-max=1', '--root-owner-group', '-Zxz', '--build', str(stage), str(temporary)], check=True, stdout=subprocess.DEVNULL, env=env)
     # Validate the data member before making an archive visible to a publisher.
     subprocess.run(['dpkg-deb', '--contents', str(temporary)], check=True, stdout=subprocess.DEVNULL)
     payload = temporary.read_bytes()
@@ -135,7 +146,7 @@ def main(args):
     duplicate = existing.intersection(p['package'] for p in entries)
     if duplicate and not args.allow_existing:
         raise RuntimeError('New package names already indexed: ' + ', '.join(sorted(duplicate)))
-    versions = {p['name']: p['version'] + '-1+ocean1' for p in entries}
+    versions = {p['name']: p['version'] + '-1+ocean2' for p in entries}
     receipts = []
     with tempfile.TemporaryDirectory(prefix='ocean-upstream-runtime-') as directory:
         work = Path(directory)
@@ -151,7 +162,7 @@ def main(args):
                 wheel_directory = work / ('wheel-' + item['name'])
                 wheel_directory.mkdir()
                 project = next(unpack.iterdir())
-                env = dict(os.environ, **item['build']['environment'], SOURCE_DATE_EPOCH='1760000000')
+                env = dict(os.environ, **item['build']['environment'], SOURCE_DATE_EPOCH=SOURCE_DATE_EPOCH)
                 subprocess.run([os.sys.executable, '-m', 'pip', 'wheel', '--no-deps', '--no-build-isolation', '--wheel-dir', str(wheel_directory), str(project)], check=True, env=env)
                 source = next(wheel_directory.glob('*.whl'))
             stage = work / item['package']
@@ -166,7 +177,7 @@ def main(args):
             doc = stage / PREFIX / 'share/doc' / item['package']
             doc.mkdir(parents=True)
             (doc / 'upstream.json').write_text(json.dumps(item, indent=2) + '\n')
-            deps = ['ocean-python-site (= 1.0.0-1+ocean1)'] + [f'python-{d} (= {versions[d]})'
+            deps = [f'ocean-python-site (= {SITE_VERSION})'] + [f'python-{d} (= {versions[d]})'
                 for d in sorted(set(item['dependencies'] + item.get('oceanExtraDependencies', [])))]
             receipt = package(stage, args.output, item['package'], versions[item['name']], item['summary'], deps, 'https://pypi.org/project/' + item['name'] + '/')
             receipt.update(upstreamSha256=item['sha256'], upstreamUrl=item['url'], distribution=item['name'])
@@ -181,7 +192,7 @@ def main(args):
         dispatch.write_text('import sys\nfrom importlib.metadata import distribution\n'
             'name, command = sys.argv[1:3]\nentry = next(e for e in distribution(name).entry_points if e.group == "console_scripts" and e.name == command)\n'
             'sys.argv = [command] + sys.argv[3:]\nraise SystemExit(entry.load()())\n')
-        receipts.append(package(site, args.output, 'ocean-python-site', '1.0.0-1+ocean1', 'Shared additive import path and entry point loader for upstream Python libraries', ['python (>= 3.14.6)']))
+        receipts.append(package(site, args.output, 'ocean-python-site', SITE_VERSION, 'Shared additive import path and entry point loader for upstream Python libraries', ['python (>= 3.14.6)']))
         npm_source = fetch(npm, args.cache)
         npm_stage = work / 'npm'
         npm_stage.mkdir()
@@ -205,7 +216,7 @@ def main(args):
         for command in ['npm', 'npx']:
             launcher(npm_stage, command, '#!/system/bin/sh\nexec "${PREFIX:-/data/data/studio.ocean.app/files/usr}/bin/node" '
                      '"${PREFIX:-/data/data/studio.ocean.app/files/usr}/lib/node_modules/npm/bin/' + command + '-cli.js" "$@"\n')
-        receipts.append(package(npm_stage, args.output, 'npm', npm['version'] + '-2+ocean1', 'Official npm CLI with relocation-safe Ocean Android launchers', ['nodejs (>= 20.17)'], 'https://github.com/npm/cli', 'devel',
+        receipts.append(package(npm_stage, args.output, 'npm', npm['version'] + '-2+ocean2', 'Official npm CLI with relocation-safe Ocean Android launchers', ['nodejs (>= 20.17)'], 'https://github.com/npm/cli', 'devel',
                                 'Replaces: npx (<< 11.19.1)\nBreaks: npx (<< 11.19.1)\nProvides: npx (= 11.19.1)\n'))
         gateway = work / 'ocean-gateway'
         gateway.mkdir()
@@ -215,7 +226,7 @@ def main(args):
             if path.suffix == '.mjs' or path.name in ['README.md', 'LICENSE']:
                 shutil.copy2(path, code / path.name)
         launcher(gateway, 'ocean-gateway', (ROOT / 'packages/ocean-gateway/ocean-gateway').read_text())
-        receipts.append(package(gateway, args.output, 'ocean-gateway', '4.0.0-1+ocean1', 'Independent Ocean encrypted account gateway with browser authorization and OpenAI-compatible inference', ['nodejs (>= 22)', 'ca-certificates'], 'https://github.com/leonpresistforever-png/Oceanstudio-packages', 'net'))
+        receipts.append(package(gateway, args.output, 'ocean-gateway', '4.0.0-1+ocean2', 'Independent Ocean encrypted account gateway with browser authorization and OpenAI-compatible inference', ['nodejs (>= 22)', 'ca-certificates'], 'https://github.com/leonpresistforever-png/Oceanstudio-packages', 'net'))
         compat = work / 'ocean-runtime-compat'
         compat.mkdir()
         doctor = compat / PREFIX / 'share/ocean-runtime-compat/doctor.py'
@@ -226,7 +237,7 @@ def main(args):
         shutil.copy2(ROOT / 'scripts/fix-runtime-shebangs.py', shebang)
         launcher(compat, 'ocean-runtime-doctor', '#!/system/bin/sh\nexec "${PREFIX:-/data/data/studio.ocean.app/files/usr}/bin/python" '
                  '"${PREFIX:-/data/data/studio.ocean.app/files/usr}/share/ocean-runtime-compat/doctor.py" "$@"\n')
-        receipts.append(package(compat, args.output, 'ocean-runtime-compat', '1.0.1-1+ocean1', 'Inspect runtime compatibility, repair npm launchers and provide the missing Ocean shebang helper', ['python'], section='utils'))
+        receipts.append(package(compat, args.output, 'ocean-runtime-compat', '1.0.1-1+ocean2', 'Inspect runtime compatibility, repair npm launchers and provide the missing Ocean shebang helper', ['python'], section='utils'))
     (args.output / 'build-receipts.json').write_text(json.dumps(receipts, indent=2) + '\n')
     print(f'Built {len(receipts)} verified packages; {len(entries)} distinct upstream Python distributions')
 

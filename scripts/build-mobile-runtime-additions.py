@@ -250,12 +250,17 @@ def build(args):
                 dependency_field = ('Depends: ' + ', '.join(depends) + '\n') if depends else ''
                 relations = 'Provides: ollama\n' if package == 'ollama-cli' else ''
                 (control / 'control').write_text(
-                    f"Package: {package}\nVersion: {item['version']}-1+ocean1\nArchitecture: aarch64\n"
+                    f"Package: {package}\nVersion: {item['version']}-1+ocean2\nArchitecture: aarch64\n"
                     'Maintainer: OceanStudio <packages@ocean.studio>\nSection: libs\nPriority: optional\n'
                     + dependency_field + relations + f"Homepage: {item['url'].removesuffix('.git')}\n"
                     + f"Description: Upstream Android API 28 build of {package}\n")
-                artifact = args.output / f"{package}_{item['version']}-1+ocean1_aarch64.deb"
-                run(['dpkg-deb', '--root-owner-group', '-Zxz', '--build', stage, artifact])
+                for dirpath, _, filenames in os.walk(stage, followlinks=False):
+                    os.utime(dirpath, (1760000000, 1760000000), follow_symlinks=False)
+                    for name in filenames:
+                        os.utime(os.path.join(dirpath, name), (1760000000, 1760000000), follow_symlinks=False)
+                artifact = args.output / f"{package}_{item['version']}-1+ocean2_aarch64.deb"
+                run(['dpkg-deb', '--root-owner-group', '-Zxz', '--build', stage, artifact],
+                    env=dict(os.environ, SOURCE_DATE_EPOCH='1760000000'))
                 receipt.update(artifact=artifact.name, sha256=hashlib.sha256(artifact.read_bytes()).hexdigest())
                 receipts.append(receipt)
     (args.output / 'build-receipts.json').write_text(json.dumps(receipts, indent=2) + '\n')
