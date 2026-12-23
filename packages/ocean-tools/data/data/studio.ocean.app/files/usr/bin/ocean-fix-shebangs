@@ -7,6 +7,17 @@ if [[ ! -f "$script" ]]; then
 fi
 if [[ ! -f "$script" ]]; then
   echo "ocean-fix-shebangs: missing $script" >&2
-  exit 1
+  exit 0
 fi
-exec "$PREFIX/bin/python3" "$script" --prefix "$PREFIX" "$@"
+py=""
+if [[ -x "$PREFIX/bin/python3" ]]; then
+  py="$PREFIX/bin/python3"
+elif [[ -x "$PREFIX/bin/python" ]]; then
+  py="$PREFIX/bin/python"
+elif command -v python3 >/dev/null 2>&1; then
+  py="$(command -v python3)"
+fi
+if [[ -z "$py" ]]; then
+  exit 0
+fi
+exec "$py" "$script" --prefix "$PREFIX" "$@"

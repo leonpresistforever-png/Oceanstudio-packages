@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-23",
+  "repository": "leonpresistforever-png/Oceanstudio-packages",
+  "liveIndexPackages": 6690,
+  "liveMetadataTermuxMentions": 0,
+  "maintainerScriptsScanned": 3446,
+  "maintainerScriptTermuxHits": 0,
+  "maintainerScriptBugs": [
+    {
+      "package": "openjdk-21",
+      "version": "21.0.12-1+ocean4",
+      "issues": [
+        "missing mkdir -p for etc/profile.d before update-alternatives",
+        "bogus /data/data/studio.ocean.app/$dir relocation symlink hack"
+      ]
+    },
+    {
+      "package": "openjdk-21-jre-headless",
+      "version": "21.0.12-1+ocean4",
+      "issues": [
+        "missing mkdir -p for etc/profile.d before update-alternatives",
+        "bogus /data/data/studio.ocean.app/$dir relocation symlink hack"
+      ]
+    }
+  ],
+  "deepScannedPackages": 56,
+  "deepScanFlaggedPackages": 36,
+  "termuxPathPackagesInLiveScan": [
+    "apt",
+    "argp",
+    "dash",
+    "fish",
+    "fmt",
+    "git-cliff",
+    "guile",
+    "jujutsu",
+    "libdw",
+    "libelf",
+    "libgc",
+    "libthread-db",
+    "libtirpc",
+    "libzopfli",
+    "lsof",
+    "m4",
+    "ndk-sysroot",
+    "nmap",
+    "nuclei",
+    "ocean-apk",
+    "ocean-apksigner",
+    "oha",
+    "psmisc",
+    "quickjs",
+    "rust",
+    "rust-std-aarch64-linux-android",
+    "tcpdump",
+    "tealdeer",
+    "tree",
+    "unzip",
+    "vhs",
+    "wasmer",
+    "websocat",
+    "wireguard-tools",
+    "zsh"
+  ],
+  "termuxSymlinksInLiveScan": 0,
+  "corruptedPackages": [
+    {
+      "package": "openjdk-21-jre-headless",
+      "version": "21.0.12-1+ocean4",
+      "cause": "Previous repair-openjdk21.py NUL-scrubbed 'Termux' inside lib/modules (jimage offset 0x26120c) and NUL-padded 5 .so libraries (libawt_headless.so, libjaas.so, libjava.so, libnio.so, libjvm.so) of a relocated Termux binary (bin/java has grafted PT_LOAD at 0x10000). Also libjvm.so loads both libc++_shared.so (via libandroid-spawn.so) and /system/lib64/libc++.so (via liblog.so); libandroid-shmem.so and libandroid-spawn.so have empty SONAME.",
+      "symptom": "java -version and javac -version segfault on Android; update-alternatives fails with etc/profile.d/java.sh.dpkg-tmp ENOENT",
+      "requiredFix": "Rebuild OpenJDK 21 from official upstream source with Ocean prefix /data/data/studio.ocean.app/files/usr and clean postinst (no binary hex-patching, no relocation symlinks)"
+    }
+  ],
+  "patchesApplied": [
+    "packages/ocean-tools/data/data/studio.ocean.app/files/usr/bin/ocean-fix-shebangs: gracefully exit 0 when python3 is not installed yet",
+    "scripts/repair-openjdk21.py: removed destructive NUL-padding hex-patcher and bogus relocation symlink hack; added mkdir -p for bin, share/man/man1, and etc/profile.d; added fail-closed Termux/corruption check",
+    ".github/workflows/repair-openjdk21.yml: switched to workflow_dispatch requiring clean Ocean-independent --jre and --jdk inputs"
+  ],
+  "historicalBaselineNotes": {
+    "forensicCommit": "45bd61a0",
+    "readyMessageStubs": {
+      "packages": 252,
+      "stubs": 305
+    },
+    "ciPublishBlocker": "run 38741712958 failed on conflicting bytes for ('npm', 'all') 11.19.1-2+ocean1 (176 same-version rebuilt debs in staging/independent-runtime and staging/mobile-runtime-additions)"
+  }
+}
