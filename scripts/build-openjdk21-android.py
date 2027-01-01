@@ -138,6 +138,18 @@ def apply_ocean_android_patches(jdk_src: Path) -> None:
         "#if (!defined(_ALLBSD_SOURCE) || defined(__APPLE__)) && !defined(__ANDROID__)\n#define ELF_ST_TYPE ELF64_ST_TYPE\n#endif",
     )
 
+    # Android Bionic omits glibc confstr(_CS_GNU_LIBC_VERSION/_CS_GNU_LIBPTHREAD_VERSION) and dlinfo().
+    replace_once(
+        os_linux,
+        '#if !defined(_CS_GNU_LIBC_VERSION) || \\\n    !defined(_CS_GNU_LIBPTHREAD_VERSION)\n  #error "glibc too old (< 2.3.2)"\n#endif\n\n#ifdef MUSL_LIBC\n  // confstr() from musl libc returns EINVAL for\n  // _CS_GNU_LIBC_VERSION and _CS_GNU_LIBPTHREAD_VERSION\n  os::Linux::set_libc_version("musl - unknown");\n  os::Linux::set_libpthread_version("musl - unknown");\n#else',
+        '#ifdef __ANDROID__\n  os::Linux::set_libc_version("bionic");\n  os::Linux::set_libpthread_version("bionic-pthread");\n#elif defined(MUSL_LIBC)\n  // confstr() from musl libc returns EINVAL for\n  // _CS_GNU_LIBC_VERSION and _CS_GNU_LIBPTHREAD_VERSION\n  os::Linux::set_libc_version("musl - unknown");\n  os::Linux::set_libpthread_version("musl - unknown");\n#else\n#if !defined(_CS_GNU_LIBC_VERSION) || \\\n    !defined(_CS_GNU_LIBPTHREAD_VERSION)\n  #error "glibc too old (< 2.3.2)"\n#endif',
+    )
+    replace_once(
+        os_linux,
+        "  int res_dli = ::dlinfo(lib, RTLD_DI_LINKMAP, &lmap);\n  if (res_dli == 0) {\n    l_path = lmap->l_name;\n  }",
+        "#ifdef __ANDROID__\n  (void)lmap;\n#else\n  int res_dli = ::dlinfo(lib, RTLD_DI_LINKMAP, &lmap);\n  if (res_dli == 0) {\n    l_path = lmap->l_name;\n  }\n#endif",
+    )
+
 
 def write_wrappers(work: Path, tools: Path, target: str) -> tuple[Path, Path]:
     wrap_dir = work / "wrappers"
