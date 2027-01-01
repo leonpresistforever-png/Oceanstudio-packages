@@ -1,0 +1,14 @@
+[
+  {
+    "package": "ocean-flare",
+    "version": "1.0.0-1+ocean1",
+    "deb": "ocean-flare_1.0.0-1+ocean1_all.deb",
+    "sha256": "0af0e4d0ccb45f39eeb5280e7d20b2a2d6c7805348abb61047d65f0d7be536f4"
+  },
+  {
+    "package": "ocean-mcp-server",
+    "version": "1.0.0-1+ocean1",
+    "deb": "ocean-mcp-server_1.0.0-1+ocean1_all.deb",
+    "sha256": "c97d65ceb5821fa49676993afefca3fa7b0e8d1861e71fef4f875e9c1015a9a6"
+  }
+]

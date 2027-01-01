@@ -1,0 +1,160 @@
+#!/data/data/studio.ocean.app/files/usr/bin/sh
+set -eu
+PREFIX="${PREFIX:-/data/data/studio.ocean.app/files/usr}"
+PY="$(command -v python3 || command -v python || echo "$PREFIX/bin/python3")"
+[ -x "$PY" ] || { echo "ocean-lib: python3 is required" >&2; exit 1; }
+exec "$PY" - "$@" <<'PY'
+import hashlib, json, os, pathlib, re, shutil, struct, sys, time
+
+HOME = pathlib.Path(os.environ.get("HOME", str(pathlib.Path.home())))
+LIB_DIR = pathlib.Path(os.environ.get("OCEAN_LIBRARY_DIR", str(HOME / "library")))
+INDEX = LIB_DIR / "index.json"
+
+
+def categorize(name: str) -> str:
+    low = name.lower()
+    if low.endswith((".png", ".jpg", ".jpeg", ".webp", ".avif")):
+        return "2d-texture"
+    if low.endswith((".obj", ".glb", ".gltf", ".stl", ".fbx")):
+        return "3d-mesh"
+    if low.endswith((".luau", ".lua")):
+        return "vfx-script"
+    if low.endswith((".mp4", ".webm", ".gif")):
+        return "media"
+    return "other"
+
+
+def load_index() -> list:
+    if not INDEX.is_file():
+        return []
+    try:
+        data = json.loads(INDEX.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def save_index(items: list) -> None:
+    LIB_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = LIB_DIR / "index.json.tmp"
+    tmp.write_text(json.dumps(items, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, INDEX)
+
+
+def png_dims(data: bytes):
+    if len(data) >= 24 and data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR":
+        return struct.unpack(">II", data[16:24])
+    return None
+
+
+def obj_counts(path: pathlib.Path):
+    verts = tris = 0
+    with path.open("r", encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            if line.startswith("v "):
+                verts += 1
+            elif line.startswith("f "):
+                parts = line[2:].strip().split()
+                if len(parts) >= 3:
+                    tris += len(parts) - 2
+    return verts, tris
+
+
+def main(argv: list[str]) -> int:
+    if not argv or argv[0] in ("-h", "--help"):
+        print("Usage: ocean-lib <save <path> [--name NAME] [--category CAT] [--tag TAG]... | list [CATEGORY] | get <id> | delete <id>>")
+        return 0
+    cmd = argv[0]
+    if cmd == "save":
+        if len(argv) < 2:
+            print("ocean-lib save requires a file path", file=sys.stderr)
+            return 2
+        src = pathlib.Path(argv[1]).expanduser().resolve()
+        if not src.is_file():
+            print(f"File not found: {src}", file=sys.stderr)
+            return 1
+        name = None
+        cat = None
+        tags = []
+        i = 2
+        while i < len(argv):
+            if argv[i] == "--name" and i + 1 < len(argv):
+                name = argv[i + 1]; i += 2
+            elif argv[i] == "--category" and i + 1 < len(argv):
+                cat = argv[i + 1]; i += 2
+            elif argv[i] == "--tag" and i + 1 < len(argv):
+                tags.append(argv[i + 1]); i += 2
+            else:
+                print(f"Unknown flag: {argv[i]}", file=sys.stderr)
+                return 2
+        raw = src.read_bytes()
+        sha = hashlib.sha256(raw).hexdigest()
+        ext = src.suffix.lower() or ".bin"
+        base = name or src.stem
+        safe = re.sub(r"[^A-Za-z0-9._-]+", "_", base)[:48] or "asset"
+        asset_id = f"asset-{int(time.time() * 1000)}-{sha[:8]}"
+        stored_name = f"{asset_id}_{safe}{ext}"
+        LIB_DIR.mkdir(parents=True, exist_ok=True)
+        dest = LIB_DIR / stored_name
+        shutil.copy2(src, dest)
+        resolved_cat = cat or categorize(src.name)
+        rec = {
+            "id": asset_id,
+            "name": name or src.name,
+            "category": resolved_cat,
+            "filename": stored_name,
+            "path": str(dest),
+            "sourcePath": str(src),
+            "size": len(raw),
+            "sha256": sha,
+            "tags": tags,
+            "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        }
+        if ext == ".png":
+            dims = png_dims(raw)
+            if dims:
+                rec["width"], rec["height"] = dims
+        elif ext == ".obj":
+            rec["vertices"], rec["triangles"] = obj_counts(dest)
+        items = load_index()
+        items.insert(0, rec)
+        save_index(items)
+        print(json.dumps(rec, indent=2))
+        return 0
+    if cmd == "list":
+        flt = argv[1] if len(argv) > 1 else "all"
+        items = [x for x in load_index() if flt in ("", "all") or x.get("category") == flt]
+        print(json.dumps({"count": len(items), "items": items}, indent=2))
+        return 0
+    if cmd == "get" and len(argv) >= 2:
+        for x in load_index():
+            if x.get("id") == argv[1]:
+                print(json.dumps(x, indent=2))
+                return 0
+        print(json.dumps({"error": "Asset not found"}), file=sys.stderr)
+        return 1
+    if cmd == "delete" and len(argv) >= 2:
+        items = load_index()
+        kept = []
+        removed = False
+        for x in items:
+            if x.get("id") == argv[1]:
+                p = pathlib.Path(x.get("path", ""))
+                try:
+                    if p.parent.resolve() == LIB_DIR.resolve() and p.is_file():
+                        p.unlink()
+                except Exception:
+                    pass
+                removed = True
+            else:
+                kept.append(x)
+        if removed:
+            save_index(kept)
+        print(json.dumps({"deleted": removed, "id": argv[1]}))
+        return 0 if removed else 1
+    print(f"Unknown command: {' '.join(argv)}", file=sys.stderr)
+    return 2
+
+
+raise SystemExit(main(sys.argv[1:]))
+PY

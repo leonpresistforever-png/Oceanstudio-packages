@@ -1,0 +1,12 @@
+Package: ocean-mcp-server
+Version: 1.0.0-1+ocean1
+Architecture: all
+Maintainer: OceanStudio <packages@ocean.studio>
+Depends: nodejs (>= 20)
+Recommends: cloudflared, ocean-flare
+Section: net
+Priority: optional
+Homepage: https://github.com/leonpresistforever-png/Oceanstudio-packages
+Description: Streamable HTTP MCP server for Ocean Terminal, Asset Library, Flare VFX, and Viewport
+ Exposes terminal batch execution, filesystem, Library, Ocean Flare 2D/3D baking,
+ and live viewport screenshot hooks with bearer auth and optional Cloudflare HTTPS tunnel.

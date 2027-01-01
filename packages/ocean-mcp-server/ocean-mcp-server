@@ -1,0 +1,14 @@
+#!/data/data/studio.ocean.app/files/usr/bin/sh
+set -eu
+PREFIX="${PREFIX:-/data/data/studio.ocean.app/files/usr}"
+SCRIPT="$PREFIX/share/ocean-mcp-server/server.mjs"
+if [ ! -f "$SCRIPT" ]; then
+  SCRIPT="$(dirname "$0")/server.mjs"
+fi
+if [ -x "$PREFIX/bin/node" ]; then
+  exec "$PREFIX/bin/node" "$SCRIPT" "$@"
+elif command -v node >/dev/null 2>&1; then
+  exec "$(command -v node)" "$SCRIPT" "$@"
+fi
+echo "ocean-mcp-server: nodejs is required" >&2
+exit 1

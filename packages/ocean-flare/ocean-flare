@@ -1,0 +1,16 @@
+#!/data/data/studio.ocean.app/files/usr/bin/sh
+set -eu
+PREFIX="${PREFIX:-/data/data/studio.ocean.app/files/usr}"
+ENGINE="$PREFIX/share/ocean-flare/flare_engine.py"
+if [ ! -f "$ENGINE" ]; then
+  ENGINE="$(dirname "$0")/../share/ocean-flare/flare_engine.py"
+fi
+if [ -x "$PREFIX/bin/python3" ]; then
+  exec "$PREFIX/bin/python3" "$ENGINE" "$@"
+elif [ -x "$PREFIX/bin/python" ]; then
+  exec "$PREFIX/bin/python" "$ENGINE" "$@"
+elif command -v python3 >/dev/null 2>&1; then
+  exec "$(command -v python3)" "$ENGINE" "$@"
+fi
+echo "ocean-flare: python3 is required" >&2
+exit 1

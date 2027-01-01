@@ -1,0 +1,11 @@
+Package: ocean-flare
+Version: 1.0.0-1+ocean1
+Architecture: all
+Maintainer: OceanStudio <packages@ocean.studio>
+Depends: python
+Section: graphics
+Priority: optional
+Homepage: https://github.com/leonpresistforever-png/Oceanstudio-packages
+Description: Procedural 2D VFX texture, flipbook, alpha extractor, and 3D OBJ/GLB mesh studio
+ Zero-dependency procedural VFX asset generator with Roblox Luau assembly export,
+ optional Roblox Open Cloud upload, and capability reporting for AI agents.
