@@ -39,7 +39,18 @@
   {
     "package": "dash",
     "version": "0.5.12-1+ocean1",
-    "error": "Command '['make', '-j4']' returned non-zero exit status 2."
+    "deb": "dash_0.5.12-1+ocean1_aarch64.deb",
+    "size": 48892,
+    "sha256": "d7aa78983bce92f6d0e6cc5f8482d6e8e34193a22006707a97c54c0607703d9c",
+    "replaces": "termux-flagged-elf",
+    "elfCount": 1,
+    "elfs": [
+      {
+        "file": "bin/dash",
+        "size": 126272,
+        "minLoadAlign": 16384
+      }
+    ]
   },
   {
     "package": "libzopfli",
@@ -100,6 +111,27 @@
       {
         "file": "bin/tcc",
         "size": 265296,
+        "minLoadAlign": 16384
+      }
+    ]
+  },
+  {
+    "package": "luau",
+    "version": "0.751-1+ocean1",
+    "deb": "luau_0.751-1+ocean1_aarch64.deb",
+    "size": 1887204,
+    "sha256": "ae1390fe1218eb5a037b0dfc9fae531086b19f5c1d0fdad13a30a0d67d68acd3",
+    "replaces": "new-package",
+    "elfCount": 2,
+    "elfs": [
+      {
+        "file": "bin/luau",
+        "size": 2801136,
+        "minLoadAlign": 16384
+      },
+      {
+        "file": "bin/luau-analyze",
+        "size": 5278048,
         "minLoadAlign": 16384
       }
     ]
