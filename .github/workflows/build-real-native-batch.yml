@@ -1,0 +1,83 @@
+name: Build real Ocean-independent native replacement batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage_output:
+        description: 'Stage verified .deb outputs into staging/real-native-batch/ on main'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ocean-real-native-batch
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            scripts
+            sources/real-native-batch
+          filter: blob:none
+
+      - uses: android-actions/setup-android@v3
+        with:
+          log-accepted-android-sdk-licenses: false
+          packages: platform-tools
+
+      - name: Install pinned NDK and build tools
+        run: |
+          sdkmanager 'ndk;27.2.12479018'
+          sudo apt-get update -q
+          sudo apt-get install -y autoconf automake cmake ninja-build make pkg-config bzip2 xz-utils
+
+      - name: Cross-compile and verify real upstream native packages
+        run: |
+          python3 scripts/build-real-native-batch.py \
+            --ndk "$ANDROID_HOME/ndk/27.2.12479018" \
+            --jobs "$(nproc)" \
+            --output staging/real-native-batch
+
+      - name: Upload built native replacement batch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocean-real-native-batch
+          path: staging/real-native-batch/
+
+  stage:
+    needs: build
+    if: inputs.stage_output == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: |
+            staging/real-native-batch
+          filter: blob:none
+      - uses: actions/download-artifact@v4
+        with:
+          name: ocean-real-native-batch
+          path: staging/real-native-batch
+      - name: Commit verified native replacement .debs
+        run: |
+          git config user.name ocean-packages-ci
+          git config user.email packages@ocean.studio
+          git add staging/real-native-batch
+          if ! git diff --cached --quiet; then
+            git commit -m 'build(native): stage real upstream lua, tree, dash, libzopfli, fmt, tinycc [skip ci]'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

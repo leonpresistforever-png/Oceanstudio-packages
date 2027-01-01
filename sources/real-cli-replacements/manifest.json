@@ -1,0 +1,880 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "package": "asciinema",
+      "pypi": "asciinema",
+      "debVersion": "2.4.0-1+ocean1",
+      "liveVersionBefore": "2.4.0",
+      "summary": "Terminal session recorder",
+      "homepage": "https://asciinema.org",
+      "consoleScripts": {
+        "asciinema": "asciinema.__main__:main"
+      }
+    },
+    {
+      "package": "black",
+      "pypi": "black",
+      "debVersion": "26.12.0-1+ocean1",
+      "liveVersionBefore": "24.2.0",
+      "summary": "The uncompromising code formatter.",
+      "homepage": "https://pypi.org/project/black/",
+      "consoleScripts": {
+        "black": "black:patched_main",
+        "blackd": "blackd:patched_main [d]",
+        "blackd-format": "blackd_format:main"
+      }
+    },
+    {
+      "package": "cowsay",
+      "pypi": "cowsay",
+      "debVersion": "6.1-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "The famous cowsay for GNU/Linux is now available for python",
+      "homepage": "https://github.com/VaasuDevanS/cowsay-python",
+      "consoleScripts": {
+        "cowsay": "cowsay.__main__:cli"
+      }
+    },
+    {
+      "package": "ddgr",
+      "pypi": "ddgr",
+      "debVersion": "2.3-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "DuckDuckGo from the terminal",
+      "homepage": "https://github.com/jarun/ddgr",
+      "consoleScripts": {
+        "ddgr": "ddgr:main"
+      }
+    },
+    {
+      "package": "dispass",
+      "pypi": "DisPass",
+      "debVersion": "0.4.0-1+ocean1",
+      "liveVersionBefore": "0.4.0",
+      "summary": "Disperse and dispell passwords with a free alternative manager.",
+      "homepage": "http://dispass.org/",
+      "consoleScripts": {
+        "dispass": "dispass.main:console"
+      }
+    },
+    {
+      "package": "dnstwist",
+      "pypi": "dnstwist",
+      "debVersion": "20250130-1+ocean1",
+      "liveVersionBefore": "20240101",
+      "summary": "Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation",
+      "homepage": "https://github.com/elceef/dnstwist",
+      "consoleScripts": {
+        "dnstwist": "dnstwist:run"
+      }
+    },
+    {
+      "package": "fierce",
+      "pypi": "fierce",
+      "debVersion": "1.6.0-1+ocean1",
+      "liveVersionBefore": "1.5.0",
+      "summary": "A DNS reconnaissance tool for locating non-contiguous IP space.",
+      "homepage": "https://github.com/mschwager/fierce",
+      "consoleScripts": {
+        "fierce": "fierce.fierce:main"
+      }
+    },
+    {
+      "package": "flake8",
+      "pypi": "flake8",
+      "debVersion": "7.5.0-1+ocean1",
+      "liveVersionBefore": "7.0.0",
+      "summary": "the modular source code checker: pep8 pyflakes and co",
+      "homepage": "https://github.com/pycqa/flake8",
+      "consoleScripts": {
+        "flake8": "flake8.main.cli:main"
+      }
+    },
+    {
+      "package": "git-filter-repo",
+      "pypi": "git-filter-repo",
+      "debVersion": "2.47.0-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "Quickly rewrite git repository history",
+      "homepage": "https://github.com/newren/git-filter-repo",
+      "consoleScripts": {
+        "git-filter-repo": "git_filter_repo:main"
+      }
+    },
+    {
+      "package": "httpstat",
+      "pypi": "httpstat",
+      "debVersion": "2.0.0-1+ocean1",
+      "liveVersionBefore": "1.3.1",
+      "summary": "curl statistics made simple",
+      "homepage": "https://github.com/reorx/httpstat",
+      "consoleScripts": {
+        "httpstat": "httpstat:main"
+      }
+    },
+    {
+      "package": "invoke",
+      "pypi": "invoke",
+      "debVersion": "3.0.4-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "Pythonic task execution",
+      "homepage": "https://pypi.org/project/invoke/",
+      "consoleScripts": {
+        "inv": "invoke.main:program.run",
+        "invoke": "invoke.main:program.run"
+      }
+    },
+    {
+      "package": "iredis",
+      "pypi": "iredis",
+      "debVersion": "1.16.1-1+ocean1",
+      "liveVersionBefore": "1.15.0",
+      "summary": "Terminal client for Redis with auto-completion and syntax highlighting.",
+      "homepage": "https://github.com/laixintao/iredis",
+      "consoleScripts": {
+        "iredis": "iredis.entry:main"
+      }
+    },
+    {
+      "package": "isort",
+      "pypi": "isort",
+      "debVersion": "9.0.2-1+ocean1",
+      "liveVersionBefore": "5.13.2",
+      "summary": "A Python utility / library to sort Python imports.",
+      "homepage": "https://isort.readthedocs.io/",
+      "consoleScripts": {
+        "isort": "isort.main:main",
+        "isort-identify-imports": "isort.main:identify_imports_main"
+      }
+    },
+    {
+      "package": "linkchecker",
+      "pypi": "LinkChecker",
+      "debVersion": "10.6.0-1+ocean1",
+      "liveVersionBefore": "10.4.0",
+      "summary": "check links in web documents or full websites",
+      "homepage": "https://linkchecker.github.io/linkchecker/",
+      "consoleScripts": {
+        "linkchecker": "linkcheck.command.linkchecker:linkchecker"
+      }
+    },
+    {
+      "package": "patchutils",
+      "pypi": "patchutils",
+      "debVersion": "1.2.0-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "Work on patches based on files and directories",
+      "homepage": "https://github.com/xcodz-dot/patchutils",
+      "consoleScripts": {
+        "patchutils": "patchutils_cli:main"
+      },
+      "skip": true
+    },
+    {
+      "package": "speedtest-cli",
+      "pypi": "speedtest-cli",
+      "debVersion": "2.1.3-1+ocean1",
+      "liveVersionBefore": "2.1.3",
+      "summary": "Command line interface for testing internet bandwidth using speedtest.net",
+      "homepage": "https://github.com/sivel/speedtest-cli",
+      "consoleScripts": {
+        "speedtest": "speedtest:main",
+        "speedtest-cli": "speedtest:main"
+      }
+    },
+    {
+      "package": "supervisor",
+      "pypi": "supervisor",
+      "debVersion": "4.3.0-1+ocean1",
+      "liveVersionBefore": "1.0.0-1",
+      "summary": "A system for controlling process state under UNIX",
+      "homepage": "http://supervisord.org/",
+      "consoleScripts": {
+        "echo_supervisord_conf": "supervisor.confecho:main",
+        "pidproxy": "supervisor.pidproxy:main",
+        "supervisorctl": "supervisor.supervisorctl:main",
+        "supervisord": "supervisor.supervisord:main"
+      }
+    },
+    {
+      "package": "wafw00f",
+      "pypi": "wafw00f",
+      "debVersion": "2.4.2-1+ocean1",
+      "liveVersionBefore": "2.2.0",
+      "summary": "The Web Application Firewall Fingerprinting Toolkit",
+      "homepage": "https://github.com/enablesecurity/wafw00f",
+      "consoleScripts": {
+        "wafw00f": "wafw00f.main:main"
+      }
+    }
+  ],
+  "wheels": {
+    "asciinema": {
+      "name": "asciinema",
+      "key": "asciinema",
+      "version": "2.4.0",
+      "filename": "asciinema-2.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/55/72/d79812aa210d411f7659fde4bbb1d5ef0e80950ff70f98bfdc57e12787dc/asciinema-2.4.0-py3-none-any.whl",
+      "sha256": "249ccf108509d643ddaf38979dac48c99e9e251f597173d8553a30d7a6423104",
+      "summary": "Terminal session recorder",
+      "homepage": "https://asciinema.org",
+      "consoleScripts": {
+        "asciinema": "asciinema.__main__:main"
+      },
+      "deps": []
+    },
+    "async-timeout": {
+      "name": "async-timeout",
+      "key": "async-timeout",
+      "version": "5.0.1",
+      "filename": "async_timeout-5.0.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fe/ba/e2081de779ca30d473f21f5b30e0e737c438205440784c7dfc81efc2b029/async_timeout-5.0.1-py3-none-any.whl",
+      "sha256": "39e3809566ff85354557ec2398b55e096c8364bacac9405a7a1fa429e77fe76c",
+      "summary": "Timeout context manager for asyncio programs",
+      "homepage": "https://github.com/aio-libs/async-timeout",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "beautifulsoup4": {
+      "name": "beautifulsoup4",
+      "key": "beautifulsoup4",
+      "version": "4.15.0",
+      "filename": "beautifulsoup4-4.15.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl",
+      "sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+      "summary": "Screen-scraping library",
+      "homepage": "https://www.crummy.com/software/BeautifulSoup/bs4/",
+      "consoleScripts": {},
+      "deps": [
+        "soupsieve",
+        "typing-extensions"
+      ]
+    },
+    "black": {
+      "name": "black",
+      "key": "black",
+      "version": "26.12.0",
+      "filename": "black-26.12.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/20/47/de6871305f4636f4be813066347f3f3413a66060d821086f67a5f9c0d5e2/black-26.12.0-py3-none-any.whl",
+      "sha256": "d32b0d93fc87c254d8e6697eb17d1704ccd15447694f1391b2c27795de7c6192",
+      "summary": "The uncompromising code formatter.",
+      "homepage": "https://pypi.org/project/black/",
+      "consoleScripts": {
+        "black": "black:patched_main",
+        "blackd": "blackd:patched_main [d]",
+        "blackd-format": "blackd_format:main"
+      },
+      "deps": [
+        "click",
+        "mypy-extensions",
+        "packaging",
+        "pathspec",
+        "platformdirs",
+        "pytokens"
+      ]
+    },
+    "certifi": {
+      "name": "certifi",
+      "key": "certifi",
+      "version": "2026.11.20",
+      "filename": "certifi-2026.11.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "summary": "Python package for providing Mozilla's CA Bundle.",
+      "homepage": "https://github.com/certifi/python-certifi",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "charset-normalizer": {
+      "name": "charset-normalizer",
+      "key": "charset-normalizer",
+      "version": "3.5.3",
+      "filename": "charset_normalizer-3.5.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d2/0d/07ab8eb9b7015274353eac2add4067bde1ab1b51912bbae505392905eedd/charset_normalizer-3.5.3-py3-none-any.whl",
+      "sha256": "96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
+      "summary": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.",
+      "homepage": "https://pypi.org/project/charset-normalizer/",
+      "consoleScripts": {
+        "normalizer": "charset_normalizer.cli:cli_detect"
+      },
+      "deps": []
+    },
+    "click": {
+      "name": "click",
+      "key": "click",
+      "version": "8.5.1",
+      "filename": "click-8.5.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "summary": "Composable command line interface toolkit",
+      "homepage": "https://pypi.org/project/click/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "configobj": {
+      "name": "configobj",
+      "key": "configobj",
+      "version": "5.0.9",
+      "filename": "configobj-5.0.9-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a6/c4/0679472c60052c27efa612b4cd3ddd2a23e885dcdc73461781d2c802d39e/configobj-5.0.9-py2.py3-none-any.whl",
+      "sha256": "1ba10c5b6ee16229c79a05047aeda2b55eb4e80d7c7d8ecf17ec1ca600c79882",
+      "summary": "Config file reading, writing and validation.",
+      "homepage": "https://github.com/DiffSK/configobj",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "cowsay": {
+      "name": "cowsay",
+      "key": "cowsay",
+      "version": "6.1",
+      "filename": "cowsay-6.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f1/13/63c0a02c44024ee16f664e0b36eefeb22d54e93531630bd99e237986f534/cowsay-6.1-py3-none-any.whl",
+      "sha256": "274b1e6fc1b966d53976333eb90ac94cb07a450a700b455af9fbdf882244b30a",
+      "summary": "The famous cowsay for GNU/Linux is now available for python",
+      "homepage": "https://github.com/VaasuDevanS/cowsay-python",
+      "consoleScripts": {
+        "cowsay": "cowsay.__main__:cli"
+      },
+      "deps": []
+    },
+    "ddgr": {
+      "name": "ddgr",
+      "key": "ddgr",
+      "version": "2.3",
+      "filename": "ddgr-2.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d0/05/ee6df5fc5f853fab1307d3165790f589f3c4961483f845d3c1594c972a92/ddgr-2.3-py3-none-any.whl",
+      "sha256": "94023251814df3102a744e289d2350e4cee37ea6c117636dc21b14a010046a04",
+      "summary": "DuckDuckGo from the terminal",
+      "homepage": "https://github.com/jarun/ddgr",
+      "consoleScripts": {
+        "ddgr": "ddgr:main"
+      },
+      "deps": []
+    },
+    "dispass": {
+      "name": "DisPass",
+      "key": "dispass",
+      "version": "0.4.0",
+      "filename": "DisPass-0.4.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/e6/175746590ab216917590edaee8caafeb248c4a7f7cea2de3ecd291b5d829/DisPass-0.4.0-py2.py3-none-any.whl",
+      "sha256": "1a60950afbb4ec4877dc77029995d989945549712bd7b71a0c7ee60740d7dae9",
+      "summary": "Disperse and dispell passwords with a free alternative manager.",
+      "homepage": "http://dispass.org/",
+      "consoleScripts": {
+        "dispass": "dispass.main:console"
+      },
+      "deps": [
+        "pycommand"
+      ]
+    },
+    "dnspython": {
+      "name": "dnspython",
+      "key": "dnspython",
+      "version": "2.9.2",
+      "filename": "dnspython-2.9.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl",
+      "sha256": "af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8",
+      "summary": "DNS toolkit",
+      "homepage": "https://pypi.org/project/dnspython/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "dnstwist": {
+      "name": "dnstwist",
+      "key": "dnstwist",
+      "version": "20250130",
+      "filename": "dnstwist-20250130-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5e/ce/46904c85804952c8d42c67603e7a14b7bf26f0277fc4ea1fd6048308b82a/dnstwist-20250130-py3-none-any.whl",
+      "sha256": "41dbe883097696b07f293069cf4c88cca52279d7881d90e53017062cece2ce34",
+      "summary": "Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation",
+      "homepage": "https://github.com/elceef/dnstwist",
+      "consoleScripts": {
+        "dnstwist": "dnstwist:run"
+      },
+      "deps": []
+    },
+    "fierce": {
+      "name": "fierce",
+      "key": "fierce",
+      "version": "1.6.0",
+      "filename": "fierce-1.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d7/8a/93e8aa8bf6ed5573b2daf269365bf3ef411f576f4c424a359b4a43a6c844/fierce-1.6.0-py3-none-any.whl",
+      "sha256": "76d8f5072d0af300fd4436eca0caeb37fd58c0cedbf0f00828d644c507e33b39",
+      "summary": "A DNS reconnaissance tool for locating non-contiguous IP space.",
+      "homepage": "https://github.com/mschwager/fierce",
+      "consoleScripts": {
+        "fierce": "fierce.fierce:main"
+      },
+      "deps": [
+        "dnspython"
+      ]
+    },
+    "flake8": {
+      "name": "flake8",
+      "key": "flake8",
+      "version": "7.5.0",
+      "filename": "flake8-7.5.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5d/57/a3adc5f380f50ef3d01014cb9d3b8c17b25de9b89def20d559def4fc3c4e/flake8-7.5.0-py2.py3-none-any.whl",
+      "sha256": "637ea1a443a78ed6ee461725cdf71ca93bc5cde0abf25436dbebdc3880b4e078",
+      "summary": "the modular source code checker: pep8 pyflakes and co",
+      "homepage": "https://github.com/pycqa/flake8",
+      "consoleScripts": {
+        "flake8": "flake8.main.cli:main"
+      },
+      "deps": [
+        "mccabe",
+        "pycodestyle",
+        "pyflakes"
+      ]
+    },
+    "git-filter-repo": {
+      "name": "git-filter-repo",
+      "key": "git-filter-repo",
+      "version": "2.47.0",
+      "filename": "git_filter_repo-2.47.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/60/60/d3943f0880ebcb7e0bdf79254d10dddd39c7b656eeecae32b8806ff66dec/git_filter_repo-2.47.0-py3-none-any.whl",
+      "sha256": "2cd04929b9024e83e65db571cbe36aec65ead0cb5f9ec5abe42158654af5ad83",
+      "summary": "Quickly rewrite git repository history",
+      "homepage": "https://github.com/newren/git-filter-repo",
+      "consoleScripts": {
+        "git-filter-repo": "git_filter_repo:main"
+      },
+      "deps": []
+    },
+    "httpstat": {
+      "name": "httpstat",
+      "key": "httpstat",
+      "version": "2.0.0",
+      "filename": "httpstat-2.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7a/02/d51394d55e438da535743ed0650fa81dc23d2c8b86cc18a5ecb3199d4c32/httpstat-2.0.0-py3-none-any.whl",
+      "sha256": "37fcac6888dde9d34e99d5d486cb50225c8359daad931c36f1eb92838893f89c",
+      "summary": "curl statistics made simple",
+      "homepage": "https://github.com/reorx/httpstat",
+      "consoleScripts": {
+        "httpstat": "httpstat:main"
+      },
+      "deps": []
+    },
+    "idna": {
+      "name": "idna",
+      "key": "idna",
+      "version": "3.22",
+      "filename": "idna-3.22-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+      "summary": "Internationalized Domain Names in Applications (IDNA)",
+      "homepage": "https://pypi.org/project/idna/",
+      "consoleScripts": {
+        "idna": "idna.cli:main"
+      },
+      "deps": []
+    },
+    "invoke": {
+      "name": "invoke",
+      "key": "invoke",
+      "version": "3.0.4",
+      "filename": "invoke-3.0.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/78/5a/7a30f72a1d9a85fc90c9881edb149463f0b19dcf7904e256e7feb2e532d5/invoke-3.0.4-py3-none-any.whl",
+      "sha256": "cc0ccc3e4a49f14532a0ae27a37ce0fbfdf0589e6e4124c525b154e7fbd4b6ce",
+      "summary": "Pythonic task execution",
+      "homepage": "https://pypi.org/project/invoke/",
+      "consoleScripts": {
+        "inv": "invoke.main:program.run",
+        "invoke": "invoke.main:program.run"
+      },
+      "deps": []
+    },
+    "iredis": {
+      "name": "iredis",
+      "key": "iredis",
+      "version": "1.16.1",
+      "filename": "iredis-1.16.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/85/69/428c6f8c42d324e7d0d1d6e243577b2db6c5695d343ed0d84e7c4dd614cb/iredis-1.16.1-py3-none-any.whl",
+      "sha256": "8c3546e4708e6004b4ccc2b61d588ea68ffcb883cb53b16de443b2f81fb8a5e4",
+      "summary": "Terminal client for Redis with auto-completion and syntax highlighting.",
+      "homepage": "https://github.com/laixintao/iredis",
+      "consoleScripts": {
+        "iredis": "iredis.entry:main"
+      },
+      "deps": [
+        "click",
+        "configobj",
+        "mistune",
+        "packaging",
+        "prompt-toolkit",
+        "pygments",
+        "python-dateutil",
+        "redis"
+      ]
+    },
+    "isort": {
+      "name": "isort",
+      "key": "isort",
+      "version": "9.0.2",
+      "filename": "isort-9.0.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/8b/c9/0849e74b868ef10312eecfc24278710e97dd14bc49c1df629d7df142d318/isort-9.0.2-py3-none-any.whl",
+      "sha256": "6c29deeb39698a8717823b7f75b2ac58c5e8ab8dcf6cf31205a72a6617fb454e",
+      "summary": "A Python utility / library to sort Python imports.",
+      "homepage": "https://isort.readthedocs.io/",
+      "consoleScripts": {
+        "isort": "isort.main:main",
+        "isort-identify-imports": "isort.main:identify_imports_main"
+      },
+      "deps": [
+        "mypy-extensions"
+      ]
+    },
+    "linkchecker": {
+      "name": "LinkChecker",
+      "key": "linkchecker",
+      "version": "10.6.0",
+      "filename": "LinkChecker-10.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d2/07/ff8a29330fa35483a19221fd89e102e7ebf700acda8f0ba0b66ef14bcd48/LinkChecker-10.6.0-py3-none-any.whl",
+      "sha256": "5268587ed0b0f7e7521b75905128c96856f30f67dad49f66e2c963bc174ca92d",
+      "summary": "check links in web documents or full websites",
+      "homepage": "https://linkchecker.github.io/linkchecker/",
+      "consoleScripts": {
+        "linkchecker": "linkcheck.command.linkchecker:linkchecker"
+      },
+      "deps": [
+        "beautifulsoup4",
+        "dnspython",
+        "requests"
+      ]
+    },
+    "mccabe": {
+      "name": "mccabe",
+      "key": "mccabe",
+      "version": "0.7.0",
+      "filename": "mccabe-0.7.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/27/1a/1f68f9ba0c207934b35b86a8ca3aad8395a3d6dd7921c0686e23853ff5a9/mccabe-0.7.0-py2.py3-none-any.whl",
+      "sha256": "6c2d30ab6be0e4a46919781807b4f0d834ebdd6c6e3dca0bda5a15f863427b6e",
+      "summary": "McCabe checker, plugin for flake8",
+      "homepage": "https://github.com/pycqa/mccabe",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "mistune": {
+      "name": "mistune",
+      "key": "mistune",
+      "version": "3.4.0",
+      "filename": "mistune-3.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2c/f7/021d590d52c1ac28e3290311776854c6a1c927fa3fb4b25ce74caf937a3d/mistune-3.4.0-py3-none-any.whl",
+      "sha256": "d03cec4c8620f21517a996d82d14f3b59c30d79bda2cc6c56bd32b839f18ce6b",
+      "summary": "A sane and fast Markdown parser with useful plugins and renderers",
+      "homepage": "https://pypi.org/project/mistune/",
+      "consoleScripts": {
+        "mistune": "mistune.__main__:cli"
+      },
+      "deps": []
+    },
+    "mypy-extensions": {
+      "name": "mypy-extensions",
+      "key": "mypy-extensions",
+      "version": "1.2.0",
+      "filename": "mypy_extensions-1.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b5/99/7b1adac7e97ce7bbda34792dc6e9b2f5cc5cffd1875883f78a818b2a2687/mypy_extensions-1.2.0-py3-none-any.whl",
+      "sha256": "993e7a20aa5671eb41a7132cf555af30062da99729601601b9a8382b11cae768",
+      "summary": "Type system extensions for programs checked with the mypy type checker.",
+      "homepage": "https://github.com/python/mypy_extensions",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "packaging": {
+      "name": "packaging",
+      "key": "packaging",
+      "version": "26.4",
+      "filename": "packaging-26.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "summary": "Core utilities for Python packages",
+      "homepage": "https://pypi.org/project/packaging/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "patchutils": {
+      "name": "patchutils",
+      "key": "patchutils",
+      "version": "1.2.0",
+      "filename": "patchutils-1.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/2e/9c73de79ec8c66c9946d46778e99ff6880626a7db43a80cefdb5086f38ac/patchutils-1.2.0-py3-none-any.whl",
+      "sha256": "613a36f0d2501871aa3ade48a13f8d127e10897c75d4cfa5f6d27225b309565b",
+      "summary": "Work on patches based on files and directories",
+      "homepage": "https://github.com/xcodz-dot/patchutils",
+      "consoleScripts": {
+        "patchutils": "patchutils_cli:main"
+      },
+      "deps": []
+    },
+    "pathspec": {
+      "name": "pathspec",
+      "key": "pathspec",
+      "version": "1.1.1",
+      "filename": "pathspec-1.1.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f1/d9/7fb5aa316bc299258e68c73ba3bddbc499654a07f151cba08f6153988714/pathspec-1.1.1-py3-none-any.whl",
+      "sha256": "a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189",
+      "summary": "Utility library for gitignore style pattern matching of file paths.",
+      "homepage": "https://pypi.org/project/pathspec/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "platformdirs": {
+      "name": "platformdirs",
+      "key": "platformdirs",
+      "version": "4.16.0",
+      "filename": "platformdirs-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f3/6a/0fa5bfa0587d7d9285b6d07bfbd1b27bd73cfd934119bd58998e77550c4d/platformdirs-4.16.0-py3-none-any.whl",
+      "sha256": "b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18",
+      "summary": "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.",
+      "homepage": "https://github.com/tox-dev/platformdirs",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "prompt-toolkit": {
+      "name": "prompt_toolkit",
+      "key": "prompt-toolkit",
+      "version": "3.0.53",
+      "filename": "prompt_toolkit-3.0.53-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/6f/84908cad2d6aa5144abcf7b42709fe4fdb459bc640ec7ac5786e7693dabc/prompt_toolkit-3.0.53-py3-none-any.whl",
+      "sha256": "01c0891d7f9237d5e339f7d3e42cdae80b7534abb1c7c0e3352efba6231492f2",
+      "summary": "Library for building powerful interactive command lines in Python",
+      "homepage": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+      "consoleScripts": {},
+      "deps": [
+        "wcwidth"
+      ]
+    },
+    "pycodestyle": {
+      "name": "pycodestyle",
+      "key": "pycodestyle",
+      "version": "2.15.0",
+      "filename": "pycodestyle-2.15.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/56/e2/480bcdb153feecde4d736b18c908c7eee4846f11d7547d2e0c71499af630/pycodestyle-2.15.0-py2.py3-none-any.whl",
+      "sha256": "12fd2f73c7b8ee8845a0431111df8faf4c1a07d6e64e2ee7f0c74014dab14181",
+      "summary": "Python style guide checker",
+      "homepage": "https://pycodestyle.pycqa.org/",
+      "consoleScripts": {
+        "pycodestyle": "pycodestyle:_main"
+      },
+      "deps": []
+    },
+    "pycommand": {
+      "name": "pycommand",
+      "key": "pycommand",
+      "version": "0.4.0",
+      "filename": "pycommand-0.4.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e9/91/fbd189f4a1907dad37f28e4cae80bec74a034943c0f7d327289a28d4e616/pycommand-0.4.0-py2.py3-none-any.whl",
+      "sha256": "e068d5c4a15101a6091e7fd2eedbed6f1e27464dde61da8c6644d6ead2b1d844",
+      "summary": "Library / toolkit for creating command line programs with minimal effort.",
+      "homepage": "https://babab.github.io/pycommand/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "pyflakes": {
+      "name": "pyflakes",
+      "key": "pyflakes",
+      "version": "4.1.0",
+      "filename": "pyflakes-4.1.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fd/52/98c9a0e4718abe887121279457bc7140115df22d714b7183880eb61e359f/pyflakes-4.1.0-py2.py3-none-any.whl",
+      "sha256": "b2e05e6bac8e49b67be2a6ffa63422c60f7193fc72e8180255907b41ec997dc1",
+      "summary": "passive checker of Python programs",
+      "homepage": "https://github.com/PyCQA/pyflakes",
+      "consoleScripts": {
+        "pyflakes": "pyflakes.api:main"
+      },
+      "deps": []
+    },
+    "pygments": {
+      "name": "Pygments",
+      "key": "pygments",
+      "version": "2.21.1",
+      "filename": "pygments-2.21.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl",
+      "sha256": "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6",
+      "summary": "Pygments is a syntax highlighting package written in Python.",
+      "homepage": "https://pygments.org",
+      "consoleScripts": {
+        "pygmentize": "pygments.cmdline:main"
+      },
+      "deps": []
+    },
+    "python-dateutil": {
+      "name": "python-dateutil",
+      "key": "python-dateutil",
+      "version": "4.0.0",
+      "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "summary": "Extensions to the standard Python datetime module",
+      "homepage": "https://github.com/dateutil/dateutil",
+      "consoleScripts": {},
+      "deps": [
+        "tzdata"
+      ]
+    },
+    "pytokens": {
+      "name": "pytokens",
+      "key": "pytokens",
+      "version": "0.4.1",
+      "filename": "pytokens-0.4.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c6/78/397db326746f0a342855b81216ae1f0a32965deccfd7c830a2dbc66d2483/pytokens-0.4.1-py3-none-any.whl",
+      "sha256": "26cef14744a8385f35d0e095dc8b3a7583f6c953c2e3d269c7f82484bf5ad2de",
+      "summary": "A Fast, spec compliant Python 3.14+ tokenizer that runs on older Pythons.",
+      "homepage": "https://github.com/tusharsadhwani/pytokens",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "redis": {
+      "name": "redis",
+      "key": "redis",
+      "version": "8.2.1",
+      "filename": "redis-8.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e4/ac/32e3a507056214c5432fd1912784d1ba69330b0eef434873531c5b467994/redis-8.2.1-py3-none-any.whl",
+      "sha256": "950fa56fe0e16d12f82ab793875f7516dcb3d0d42151accbdfed5a8775c971b1",
+      "summary": "Python client for Redis database and key-value store",
+      "homepage": "https://github.com/redis/redis-py",
+      "consoleScripts": {},
+      "deps": [
+        "async-timeout"
+      ]
+    },
+    "requests": {
+      "name": "requests",
+      "key": "requests",
+      "version": "2.34.2",
+      "filename": "requests-2.34.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "summary": "Python HTTP for Humans.",
+      "homepage": "https://pypi.org/project/requests/",
+      "consoleScripts": {},
+      "deps": [
+        "certifi",
+        "charset-normalizer",
+        "idna",
+        "urllib3"
+      ]
+    },
+    "soupsieve": {
+      "name": "soupsieve",
+      "key": "soupsieve",
+      "version": "4.1.6",
+      "filename": "soupsieve-4.1.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/68/61/738a07f9d9db838bb0b81d3c99f3e0c812cbff141863174fcd6d5dea5517/soupsieve-4.1.6-py3-none-any.whl",
+      "sha256": "85558f511c7d71e6695637939f3ff5997d54100abeca44df0d02903fe9368808",
+      "summary": "A modern CSS selector implementation for Beautiful Soup.",
+      "homepage": "https://github.com/facelessuser/soupsieve",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "speedtest-cli": {
+      "name": "speedtest-cli",
+      "key": "speedtest-cli",
+      "version": "2.1.3",
+      "filename": "speedtest_cli-2.1.3-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9f/39/65259b7054368b370d3183762484fa2c779ddc41633894d895f9d1720f45/speedtest_cli-2.1.3-py2.py3-none-any.whl",
+      "sha256": "75ff32c91af9ac1ce2b905476d6e92bd9eb2c0783f9e7d1939d74605c7d0b9ea",
+      "summary": "Command line interface for testing internet bandwidth using speedtest.net",
+      "homepage": "https://github.com/sivel/speedtest-cli",
+      "consoleScripts": {
+        "speedtest": "speedtest:main",
+        "speedtest-cli": "speedtest:main"
+      },
+      "deps": []
+    },
+    "supervisor": {
+      "name": "supervisor",
+      "key": "supervisor",
+      "version": "4.3.0",
+      "filename": "supervisor-4.3.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0e/65/5e726c372da8a5e35022a94388b12252710aad0c2351699c3d76ae8dba78/supervisor-4.3.0-py2.py3-none-any.whl",
+      "sha256": "0bcb763fddafba410f35cbde226aa7f8514b9fb82eb05a0c85f6588d1c13f8db",
+      "summary": "A system for controlling process state under UNIX",
+      "homepage": "http://supervisord.org/",
+      "consoleScripts": {
+        "echo_supervisord_conf": "supervisor.confecho:main",
+        "pidproxy": "supervisor.pidproxy:main",
+        "supervisorctl": "supervisor.supervisorctl:main",
+        "supervisord": "supervisor.supervisord:main"
+      },
+      "deps": []
+    },
+    "typing-extensions": {
+      "name": "typing-extensions",
+      "key": "typing-extensions",
+      "version": "4.16.0",
+      "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "summary": "Backported and Experimental Type Hints for Python 3.9+",
+      "homepage": "https://pypi.org/project/typing-extensions/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "tzdata": {
+      "name": "tzdata",
+      "key": "tzdata",
+      "version": "2026.6",
+      "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "summary": "Provider of IANA time zone data",
+      "homepage": "https://github.com/python/tzdata",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "urllib3": {
+      "name": "urllib3",
+      "key": "urllib3",
+      "version": "2.8.1",
+      "filename": "urllib3-2.8.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+      "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+      "summary": "HTTP library with thread-safe connection pooling, file post, and more.",
+      "homepage": "https://pypi.org/project/urllib3/",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "wafw00f": {
+      "name": "wafw00f",
+      "key": "wafw00f",
+      "version": "2.4.2",
+      "filename": "wafw00f-2.4.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/aa/7d/bfa88180b9a1163d467ec11e0c9c2d7eb09ad47be048009360fae34f22fc/wafw00f-2.4.2-py3-none-any.whl",
+      "sha256": "c9a3df6e49b3ca913bd3a1a52dc7112ae0bc08c2bc0cfc0fd90e5982a202c05a",
+      "summary": "The Web Application Firewall Fingerprinting Toolkit",
+      "homepage": "https://github.com/enablesecurity/wafw00f",
+      "consoleScripts": {
+        "wafw00f": "wafw00f.main:main"
+      },
+      "deps": [
+        "requests"
+      ]
+    },
+    "wcwidth": {
+      "name": "wcwidth",
+      "key": "wcwidth",
+      "version": "0.9.7",
+      "filename": "wcwidth-0.9.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/33/e5/74c041fe5fb7f3fa4bce933cafd4a952d7c13f8d64d373d3257579ac6baf/wcwidth-0.9.7-py3-none-any.whl",
+      "sha256": "356889beb7130574ee3c3aa84a863cd9b2de1a7d166c40a9c106165ff9b661b4",
+      "summary": "Measures the displayed width of unicode strings in a terminal",
+      "homepage": "https://github.com/jquast/wcwidth",
+      "consoleScripts": {},
+      "deps": []
+    },
+    "whois": {
+      "name": "whois",
+      "key": "whois",
+      "version": "1.20240129.2",
+      "filename": "whois-1.20240129.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/d0/9159c4c27de3ba76b5e253b8d9119d3fc2cb4617e1e5bd0cd0302b7a27a7/whois-1.20240129.2-py3-none-any.whl",
+      "sha256": "1a7924e8ac1c534c326e5f1f3bd7975197d1a84dc968a9ce972b437cee494ba7",
+      "summary": "Python package for retrieving WHOIS information of domains.",
+      "homepage": "https://pypi.org/project/whois/",
+      "consoleScripts": {},
+      "deps": []
+    }
+  }
+}

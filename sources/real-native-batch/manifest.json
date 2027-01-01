@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "api": 28,
+  "arch": "aarch64",
+  "packages": [
+    {
+      "name": "lua",
+      "version": "5.4.7-1+ocean1",
+      "url": "https://www.lua.org/ftp/lua-5.4.7.tar.gz",
+      "sha256": "9fbf5e28ef86c69858f6d3d34eccc32e911c1a28b4120ff3e84aaa70cfbf1e30",
+      "homepage": "https://www.lua.org/",
+      "section": "interpreters",
+      "replaces": "nix-lazy-stub",
+      "description": "Lua 5.4.7 embeddable scripting language interpreter and bytecode compiler"
+    },
+    {
+      "name": "tree",
+      "version": "2.2.1-1+ocean1",
+      "url": "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/2.2.1/unix-tree-2.2.1.tar.gz",
+      "sha256": "70d9c6fc7c5f4cb1f7560b43e2785194594b9b8f6855ab53376f6bd88667ee04",
+      "homepage": "https://gitlab.com/OldManProgrammer/unix-tree",
+      "section": "utils",
+      "replaces": "termux-flagged-elf",
+      "description": "Recursive directory listing command producing indented depth trees"
+    },
+    {
+      "name": "dash",
+      "version": "0.5.12-1+ocean1",
+      "url": "https://git.kernel.org/pub/scm/utils/dash/dash.git/snapshot/dash-0.5.12.tar.gz",
+      "sha256": "0d632f6b945058d84809cac7805326775bd60cb4a316907d0bd4228ff7107154",
+      "homepage": "http://gondor.apana.org.au/~herbert/dash/",
+      "section": "shells",
+      "replaces": "termux-flagged-elf",
+      "description": "POSIX-compliant Debian Almquist Shell compiled cleanly for Android Bionic"
+    },
+    {
+      "name": "libzopfli",
+      "version": "1.0.3-6+ocean1",
+      "url": "https://github.com/google/zopfli/archive/refs/tags/zopfli-1.0.3.tar.gz",
+      "sha256": "e955a7739f71af37ef3349c4fa141c648e8775bceb2195be07e86f8e638814bd",
+      "homepage": "https://github.com/google/zopfli",
+      "section": "libs",
+      "replaces": "termux-flagged-elf",
+      "description": "Google Zopfli zlib/gzip/deflate compression library and tools"
+    },
+    {
+      "name": "fmt",
+      "version": "1:11.2.0-1+ocean1",
+      "url": "https://github.com/fmtlib/fmt/archive/refs/tags/11.2.0.tar.gz",
+      "sha256": "bc23066d87ab3168f27cef3e97d545fa63314f5c79df5ea444d41d56f962c6af",
+      "homepage": "https://fmt.dev/",
+      "section": "libs",
+      "replaces": "termux-flagged-elf",
+      "description": "Open-source modern C++ formatting library (libfmt)"
+    },
+    {
+      "name": "tinycc",
+      "version": "0.9.27-1+ocean1",
+      "url": "https://download.savannah.gnu.org/releases/tinycc/tcc-0.9.27.tar.bz2",
+      "sha256": "de23af78fca90ce32dff2dd45b3432b2334740bb9bb7b05bf60fdbfc396ceb9c",
+      "homepage": "https://bellard.org/tcc/",
+      "section": "devel",
+      "replaces": "dummy-echo-stub",
+      "description": "Tiny C Compiler (tcc) compiled cleanly for Android aarch64"
+    }
+  ]
+}

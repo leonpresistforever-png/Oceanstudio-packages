@@ -1,0 +1,231 @@
+[
+  {
+    "package": "asciinema",
+    "pypi": "asciinema",
+    "version": "2.4.0-1+ocean1",
+    "deb": "asciinema_2.4.0-1+ocean1_all.deb",
+    "size": 73232,
+    "sha256": "5017d041d20bab33d57bf956c1be25286bc6eea1e795dcb6188a11e10e1727a6",
+    "commands": [
+      "asciinema"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "black",
+    "pypi": "black",
+    "version": "26.12.0-1+ocean1",
+    "deb": "black_26.12.0-1+ocean1_all.deb",
+    "size": 488884,
+    "sha256": "2083c7345dbcce7f087a11a7aada3c2d4af40508350fb2be19a0e82b5e99d0ad",
+    "commands": [
+      "black",
+      "blackd",
+      "blackd-format"
+    ],
+    "wheelCount": 7,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "cowsay",
+    "pypi": "cowsay",
+    "version": "6.1-1+ocean1",
+    "deb": "cowsay_6.1-1+ocean1_all.deb",
+    "size": 21236,
+    "sha256": "a94a132c086a45fbe632134eb545722cb7eef8a84f912ff920c55f75caf5e808",
+    "commands": [
+      "cowsay"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "ddgr",
+    "pypi": "ddgr",
+    "version": "2.3-1+ocean1",
+    "deb": "ddgr_2.3-1+ocean1_all.deb",
+    "size": 35656,
+    "sha256": "d7e59803351bd97bdaebe260471b918b30716f983cff077e5c43c09878320f3f",
+    "commands": [
+      "ddgr"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "dispass",
+    "pypi": "DisPass",
+    "version": "0.4.0-1+ocean1",
+    "deb": "dispass_0.4.0-1+ocean1_all.deb",
+    "size": 25452,
+    "sha256": "d55f1d531f245423c318b367179633ded844ca4e18f3d688a84f23f6fe36bae0",
+    "commands": [
+      "dispass"
+    ],
+    "wheelCount": 2,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "dnstwist",
+    "pypi": "dnstwist",
+    "version": "20250130-1+ocean1",
+    "deb": "dnstwist_20250130-1+ocean1_all.deb",
+    "size": 20336,
+    "sha256": "bede73543f28227a4fef8d2a9e274a54218f6f2921554dc305ad48b15ea50fc0",
+    "commands": [
+      "dnstwist"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "fierce",
+    "pypi": "fierce",
+    "version": "1.6.0-1+ocean1",
+    "deb": "fierce_1.6.0-1+ocean1_all.deb",
+    "size": 260696,
+    "sha256": "b9554d51c3ce3c8b58b7d29d1ea758a2c726818a230be8bf13313356ce91b38c",
+    "commands": [
+      "fierce"
+    ],
+    "wheelCount": 2,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "flake8",
+    "pypi": "flake8",
+    "version": "7.5.0-1+ocean1",
+    "deb": "flake8_7.5.0-1+ocean1_all.deb",
+    "size": 115688,
+    "sha256": "6f96fcd512b0f25c93c14eed113d302dcc59d88beaca3d7217bd84e5a304c320",
+    "commands": [
+      "flake8"
+    ],
+    "wheelCount": 4,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "git-filter-repo",
+    "pypi": "git-filter-repo",
+    "version": "2.47.0-1+ocean1",
+    "deb": "git-filter-repo_2.47.0-1+ocean1_all.deb",
+    "size": 65264,
+    "sha256": "451c58791eb8cd64047673b404592dadc73acea0be85179ecd11b3e175b4a1f6",
+    "commands": [
+      "git-filter-repo"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "httpstat",
+    "pypi": "httpstat",
+    "version": "2.0.0-1+ocean1",
+    "deb": "httpstat_2.0.0-1+ocean1_all.deb",
+    "size": 10876,
+    "sha256": "a3a4d860d6e7f9459d4856fb393b27c2ccbad7c5e04a21e59d62787b6831dcb4",
+    "commands": [
+      "httpstat"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "invoke",
+    "pypi": "invoke",
+    "version": "3.0.4-1+ocean1",
+    "deb": "invoke_3.0.4-1+ocean1_all.deb",
+    "size": 120968,
+    "sha256": "97f258fc1aeff781d584e8c22e9ce7ffc942f7d6900a116cbe790c5f6c8dc552",
+    "commands": [
+      "inv",
+      "invoke"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "iredis",
+    "pypi": "iredis",
+    "version": "1.16.1-1+ocean1",
+    "deb": "iredis_1.16.1-1+ocean1_all.deb",
+    "size": 2263904,
+    "sha256": "aad13ade5d5b70e24eadd9597d23e1cd0d5ba8244d8f6b0ca94f31fb010ecfc1",
+    "commands": [
+      "iredis"
+    ],
+    "wheelCount": 12,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "isort",
+    "pypi": "isort",
+    "version": "9.0.2-1+ocean1",
+    "deb": "isort_9.0.2-1+ocean1_all.deb",
+    "size": 71548,
+    "sha256": "a47ed1e731502e8923aba29726f38112d41512072a8a41a04d39a5657777c65a",
+    "commands": [
+      "isort",
+      "isort-identify-imports"
+    ],
+    "wheelCount": 2,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "linkchecker",
+    "pypi": "LinkChecker",
+    "version": "10.6.0-1+ocean1",
+    "deb": "linkchecker_10.6.0-1+ocean1_all.deb",
+    "size": 816308,
+    "sha256": "43c38b78fe2ab3595f720a4f1664498b10e8600d47c631e7a7b873924a272bbd",
+    "commands": [
+      "linkchecker"
+    ],
+    "wheelCount": 10,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "speedtest-cli",
+    "pypi": "speedtest-cli",
+    "version": "2.1.3-1+ocean1",
+    "deb": "speedtest-cli_2.1.3-1+ocean1_all.deb",
+    "size": 21296,
+    "sha256": "6ebb94a5be2e9ebdce9bd49f644046a35a274615544399c13f93373ab03cc803",
+    "commands": [
+      "speedtest",
+      "speedtest-cli"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "supervisor",
+    "pypi": "supervisor",
+    "version": "4.3.0-1+ocean1",
+    "deb": "supervisor_4.3.0-1+ocean1_all.deb",
+    "size": 226936,
+    "sha256": "2387dff51487a122d54907024adf7233338efd0717315351d629756d0ca28e90",
+    "commands": [
+      "echo_supervisord_conf",
+      "pidproxy",
+      "supervisorctl",
+      "supervisord"
+    ],
+    "wheelCount": 1,
+    "smokeHelpExit": 0
+  },
+  {
+    "package": "wafw00f",
+    "pypi": "wafw00f",
+    "version": "2.4.2-1+ocean1",
+    "deb": "wafw00f_2.4.2-1+ocean1_all.deb",
+    "size": 377280,
+    "sha256": "bc54d74c32d1538615c0f6f6bcbe3df58c57f259f196d6cd3379e09bfb51c8fa",
+    "commands": [
+      "wafw00f"
+    ],
+    "wheelCount": 6,
+    "smokeHelpExit": 0
+  }
+]

@@ -1,0 +1,1600 @@
+{
+  "readyZeroMissing": [
+    {
+      "package": "argocd",
+      "category": "nix-lazy-stub",
+      "pypi": "argocd",
+      "version": "0.5.0",
+      "summary": "Python client for ArgoCD",
+      "deps": [
+        "requests"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/b6/8b/42de9a1f1a971d5464ae8629ce8a7b97fe4f29f4370cfaa2b520f571f81f/argocd-0.5.0-py3-none-any.whl",
+      "sha256": "35450a621418fe65570a70ac0f5ebad652714bcadc9aa0ca338d307c11f88141"
+    },
+    {
+      "package": "asciinema",
+      "category": "dummy-echo-stub",
+      "pypi": "asciinema",
+      "version": "2.4.0",
+      "summary": "Terminal session recorder",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/55/72/d79812aa210d411f7659fde4bbb1d5ef0e80950ff70f98bfdc57e12787dc/asciinema-2.4.0-py3-none-any.whl",
+      "sha256": "249ccf108509d643ddaf38979dac48c99e9e251f597173d8553a30d7a6423104"
+    },
+    {
+      "package": "cowsay",
+      "category": "nix-lazy-stub",
+      "pypi": "cowsay",
+      "version": "6.1",
+      "summary": "The famous cowsay for GNU/Linux is now available for python",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/f1/13/63c0a02c44024ee16f664e0b36eefeb22d54e93531630bd99e237986f534/cowsay-6.1-py3-none-any.whl",
+      "sha256": "274b1e6fc1b966d53976333eb90ac94cb07a450a700b455af9fbdf882244b30a"
+    },
+    {
+      "package": "ddgr",
+      "category": "nix-lazy-stub",
+      "pypi": "ddgr",
+      "version": "2.3",
+      "summary": "DuckDuckGo from the terminal",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/d0/05/ee6df5fc5f853fab1307d3165790f589f3c4961483f845d3c1594c972a92/ddgr-2.3-py3-none-any.whl",
+      "sha256": "94023251814df3102a744e289d2350e4cee37ea6c117636dc21b14a010046a04"
+    },
+    {
+      "package": "dnstwist",
+      "category": "dummy-echo-stub",
+      "pypi": "dnstwist",
+      "version": "20250130",
+      "summary": "Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand i",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/5e/ce/46904c85804952c8d42c67603e7a14b7bf26f0277fc4ea1fd6048308b82a/dnstwist-20250130-py3-none-any.whl",
+      "sha256": "41dbe883097696b07f293069cf4c88cca52279d7881d90e53017062cece2ce34"
+    },
+    {
+      "package": "ghc",
+      "category": "dummy-echo-stub",
+      "pypi": "ghc",
+      "version": "0.2.0",
+      "summary": "List up GitHub user / org repositories filtered by topics (ghc = GitHub Collector)",
+      "deps": [
+        "jinja2",
+        "requests"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/55/25/fefe960df5012a73b793f67809bb3c102b4bf77604c423d5d65368786c13/ghc-0.2.0-py3-none-any.whl",
+      "sha256": "0dd502b740760c648a3bf4a82d67457662a64bf19849ca592aa7e6fa980c2b3c"
+    },
+    {
+      "package": "git-filter-repo",
+      "category": "nix-lazy-stub",
+      "pypi": "git-filter-repo",
+      "version": "2.47.0",
+      "summary": "Quickly rewrite git repository history",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/60/60/d3943f0880ebcb7e0bdf79254d10dddd39c7b656eeecae32b8806ff66dec/git_filter_repo-2.47.0-py3-none-any.whl",
+      "sha256": "2cd04929b9024e83e65db571cbe36aec65ead0cb5f9ec5abe42158654af5ad83"
+    },
+    {
+      "package": "graphviz",
+      "category": "dummy-echo-stub",
+      "pypi": "graphviz",
+      "version": "0.21",
+      "summary": "Simple Python interface for Graphviz",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/91/4c/e0ce1ef95d4000ebc1c11801f9b944fa5910ecc15b5e351865763d8657f8/graphviz-0.21-py3-none-any.whl",
+      "sha256": "54f33de9f4f911d7e84e4191749cac8cc5653f815b06738c54db9a15ab8b1e42"
+    },
+    {
+      "package": "gsl",
+      "category": "dummy-echo-stub",
+      "pypi": "gsl",
+      "version": "0.0.3",
+      "summary": "General Scripting Library",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/ee/1e/14d4c4657bc7130b900c65033861ee0db508d2d9206f4223f5da7c855acc/gsl-0.0.3-py3-none-any.whl",
+      "sha256": "081c77375bf65cb759a3e5129275b8806be18648452f50f7c420f40dac60529a"
+    },
+    {
+      "package": "hping",
+      "category": "nix-lazy-stub",
+      "pypi": "hping",
+      "version": "0.8.0",
+      "summary": "A simple CLI tool to ping HTTP servers",
+      "deps": [
+        "httpx"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/81/52/f0e754eada7251d46863f81c669981fd1d2b4c3e628fad526381a1c9480f/hping-0.8.0-py3-none-any.whl",
+      "sha256": "793b8c7b687c5268cf4cdcc4f0514be792bf3a9195e2e4d80aa88500a0441846"
+    },
+    {
+      "package": "httpstat",
+      "category": "dummy-echo-stub",
+      "pypi": "httpstat",
+      "version": "2.0.0",
+      "summary": "curl statistics made simple",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/7a/02/d51394d55e438da535743ed0650fa81dc23d2c8b86cc18a5ecb3199d4c32/httpstat-2.0.0-py3-none-any.whl",
+      "sha256": "37fcac6888dde9d34e99d5d486cb50225c8359daad931c36f1eb92838893f89c"
+    },
+    {
+      "package": "innernet",
+      "category": "dummy-echo-stub",
+      "pypi": "innernet",
+      "version": "0.1.0",
+      "summary": "python client for innernet: memory for the agents you keep. no dependencies.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/c3/7f/bda55d4781e0d5c89fb757ff95901f9cd38c3e6f011bfebb56b8d81ddfa1/innernet-0.1.0-py3-none-any.whl",
+      "sha256": "a861aa626011a063a403306e641ff4cd57638f7330a4724fabf633529d66425b"
+    },
+    {
+      "package": "invoke",
+      "category": "pkg-manager-wrapper",
+      "pypi": "invoke",
+      "version": "3.0.4",
+      "summary": "Pythonic task execution",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/78/5a/7a30f72a1d9a85fc90c9881edb149463f0b19dcf7904e256e7feb2e532d5/invoke-3.0.4-py3-none-any.whl",
+      "sha256": "cc0ccc3e4a49f14532a0ae27a37ce0fbfdf0589e6e4124c525b154e7fbd4b6ce"
+    },
+    {
+      "package": "jed",
+      "category": "nix-lazy-stub",
+      "pypi": "jed",
+      "version": "0.0.3",
+      "summary": "My first fast package",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/15/38/4b52d0b62521ce7295174614db83f7fce8a1cd5befed2f04cf8f7962c0ab/jed-0.0.3-py3-none-any.whl",
+      "sha256": "40d7ded7e6aae626d9d45b0b5c107ee945d016f407919487aee969490a0496c2"
+    },
+    {
+      "package": "john",
+      "category": "dummy-echo-stub",
+      "pypi": "john",
+      "version": "0.1.6",
+      "summary": "Jeneral Outlying Helper Nuggetoids",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/b7/e7/8d27df1f4d37eb55dd06e3d839f5571ca03cd47e59130b470c88257141d2/john-0.1.6-py3-none-any.whl",
+      "sha256": "974a0d9df24a714c14beb64fc7eefbd743d16f3a9330450ecf7e2a05293d73db"
+    },
+    {
+      "package": "julia",
+      "category": "nix-lazy-stub",
+      "pypi": "julia",
+      "version": "0.6.2",
+      "summary": "Julia/Python bridge with IPython support.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/82/af/2e9a1a996f32b34249582392bb419cf8983b627a1d31412acbe9d6dea5b0/julia-0.6.2-py2.py3-none-any.whl",
+      "sha256": "90752f71376fdb9919439d20496c2dab24486dfa4fe8a831d6dd14a1bcbc04d1"
+    },
+    {
+      "package": "kustomize",
+      "category": "dummy-echo-stub",
+      "pypi": "kustomize",
+      "version": "0.6.0",
+      "summary": "Kustomize for Kubernetes, but in Python",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/77/53/a50ddd71075b9fb3803772fbe9b72db3d734a4e7f8056e968f4c150f0ab3/kustomize-0.6.0-py3-none-any.whl",
+      "sha256": "d63da5e4461d369d16dccb1e4754f2aefe17d506ec0a19aac6ead0924638ced9"
+    },
+    {
+      "package": "ledger",
+      "category": "nix-lazy-stub",
+      "pypi": "ledger",
+      "version": "1.0.1",
+      "summary": "Geektrust ledger problem",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/e3/b2/8eb6db0c63890403d109bf566eb92b3fa01a20814f24239da39b04e8e901/ledger-1.0.1-py3-none-any.whl",
+      "sha256": "3ea32985c1b3ae9fe5c409cf0d95644cfb7e7500281ae8f28642a0c7fcb937b3"
+    },
+    {
+      "package": "lolcat",
+      "category": "nix-lazy-stub",
+      "pypi": "lolcat",
+      "version": "1.4",
+      "summary": "Rainbows and unicorns!",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/a6/3c/21ad531378586799ecbb0fbf22ce106317548b5216a71fec5604ff5fef51/lolcat-1.4-py2-none-any.whl",
+      "sha256": "9b2fe5596c446d2fe449c40710c8f99d9866fb7dc5c2762d59dfe7f16f2d936c"
+    },
+    {
+      "package": "monolith",
+      "category": "dummy-echo-stub",
+      "pypi": "monolith",
+      "version": "0.3.3",
+      "summary": "monolith is an argparse based command line interface framework",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/d5/b0/49fed09aae1b38baf46257a755cf550bb607851dc096042116758de54a39/monolith-0.3.3-py2.py3-none-any.whl",
+      "sha256": "421a0492fa3b58c45d4b87dcc046737f32fbc6a4d872ae84a0f8dd522b9d430a"
+    },
+    {
+      "package": "notmuch",
+      "category": "nix-lazy-stub",
+      "pypi": "notmuch",
+      "version": "0.29.2",
+      "summary": "Python binding of the notmuch mail search and indexing library.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/c1/35/ed1aa4868179365367e4f76fc5f0bc45a0b6045623308aa613bdf74fb3f2/notmuch-0.29.2-py3-none-any.whl",
+      "sha256": "0f73e0802abaca646569e671b81e2600747c056184c7f6312a584d6d77a870d0"
+    },
+    {
+      "package": "ntp",
+      "category": "nix-lazy-stub",
+      "pypi": "ntp",
+      "version": "1.0.0a1",
+      "summary": "GCPDS: ntp",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/41/89/1196c1c4da5aedf9456798e8c3d6532932a4e7de6a609df242292d67186d/ntp-1.0.0a1-py3-none-any.whl",
+      "sha256": "bda86e0f2199faf9ac4bf7eed74e1d35e5fd5b5495b0da894556937f21bf3a88"
+    },
+    {
+      "package": "openocd",
+      "category": "dummy-echo-stub",
+      "pypi": "openocd",
+      "version": "0.6.0",
+      "summary": "Python interface library for OpenOCD",
+      "deps": [
+        "typing-extensions"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/ce/02/749e1aa94f335d08764f6318823cf185bcd54708eb1d23dd5e49c8dcfd74/openocd-0.6.0-py3-none-any.whl",
+      "sha256": "d78b3f24a3e4a22a88d9b3818ffa7e563fb9a5881c095f6eadbe9115e74e8226"
+    },
+    {
+      "package": "patchutils",
+      "category": "nix-lazy-stub",
+      "pypi": "patchutils",
+      "version": "1.2.0",
+      "summary": "Work on patches based on files and directories",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/54/2e/9c73de79ec8c66c9946d46778e99ff6880626a7db43a80cefdb5086f38ac/patchutils-1.2.0-py3-none-any.whl",
+      "sha256": "613a36f0d2501871aa3ade48a13f8d127e10897c75d4cfa5f6d27225b309565b"
+    },
+    {
+      "package": "pgformatter",
+      "category": "dummy-echo-stub",
+      "pypi": "pgformatter",
+      "version": "0.1.6",
+      "summary": "Thin Python wrapper for pgFormatter",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/ac/18/1aa84fbefbae2dff3c6e82cc25b4c70e6af57e0d0f1958a1afcb902b1b5e/pgformatter-0.1.6-py3-none-any.whl",
+      "sha256": "92fa3fd5319e871cb6124cb3a29aa2f09299671d13c1b428d1a4e38aba14db93"
+    },
+    {
+      "package": "plocate",
+      "category": "nix-lazy-stub",
+      "pypi": "plocate",
+      "version": "0.1.2",
+      "summary": "Locate implementation with extra filtering features, compatible with mlocate.db format.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/7b/82/247aa7f3b1d19ee3ad376333559dbbc3d955a4ca0d14638ecc6fa1a8932b/plocate-0.1.2-py2.py3-none-any.whl",
+      "sha256": "851a143dbb3fd07de54ed887d9c924766df27e57c1be9ec4ee456688ea965cfe"
+    },
+    {
+      "package": "podman",
+      "category": "nix-lazy-stub",
+      "pypi": "podman",
+      "version": "5.8.0",
+      "summary": "Bindings for Podman RESTful API",
+      "deps": [
+        "requests",
+        "tomli",
+        "urllib3"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/1e/0a/648704ca7f70a44a407b556eda86fccd8cafcb060de90c884d66a7389f36/podman-5.8.0-py3-none-any.whl",
+      "sha256": "0c0383386fc926e15b58890a727d8bb53b0c42730a5c610db391bfd20310ceeb"
+    },
+    {
+      "package": "prettier",
+      "category": "pkg-manager-wrapper",
+      "pypi": "prettier",
+      "version": "0.0.7",
+      "summary": "Properly pprint of nested objects",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/f2/cf/c401d2af75c2c271375bbe3654e408af2c296650f88b8b3d3942e3c8b63e/prettier-0.0.7-py3-none-any.whl",
+      "sha256": "20e76791de41cafe481328dd49552303f29ca192151cee1b120c26f66cae9bfc"
+    },
+    {
+      "package": "prettier-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "prettier",
+      "version": "0.0.7",
+      "summary": "Properly pprint of nested objects",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/f2/cf/c401d2af75c2c271375bbe3654e408af2c296650f88b8b3d3942e3c8b63e/prettier-0.0.7-py3-none-any.whl",
+      "sha256": "20e76791de41cafe481328dd49552303f29ca192151cee1b120c26f66cae9bfc"
+    },
+    {
+      "package": "progress",
+      "category": "nix-lazy-stub",
+      "pypi": "progress",
+      "version": "1.6.1",
+      "summary": "Easy to use progress bars",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/42/59/123aee44a039b212cfb8d90be1adf06496a99b313ee1683aadf90b3d9799/progress-1.6.1-py3-none-any.whl",
+      "sha256": "5239f22f305c12fdc8ce6e0e47f70f21622a935e16eafc4535617112e7c7ea0b"
+    },
+    {
+      "package": "recode",
+      "category": "nix-lazy-stub",
+      "pypi": "recode",
+      "version": "0.1.51",
+      "summary": "Tools to make codecs for time-series serialization and deserialization.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/86/7a/113eec7f0b22fb79252596e461fd5088056d21cf61f202a8bc72e8c62b74/recode-0.1.51-py3-none-any.whl",
+      "sha256": "cc7cbc4bf786ade7c7a8787f2d13d074f140d1b84e1b8b6b1fb8e3538a6fe0bf"
+    },
+    {
+      "package": "redis",
+      "category": "nix-lazy-stub",
+      "pypi": "redis",
+      "version": "8.2.1",
+      "summary": "Python client for Redis database and key-value store",
+      "deps": [
+        "async-timeout"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/e4/ac/32e3a507056214c5432fd1912784d1ba69330b0eef434873531c5b467994/redis-8.2.1-py3-none-any.whl",
+      "sha256": "950fa56fe0e16d12f82ab793875f7516dcb3d0d42151accbdfed5a8775c971b1"
+    },
+    {
+      "package": "revive",
+      "category": "dummy-echo-stub",
+      "pypi": "Revive",
+      "version": "1.0.0",
+      "summary": "A Cool Revive tool",
+      "deps": [
+        "click"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/06/13/5b29722635ec5a928853f13f432d43557a75dcf0bb3cfa960dd1a940cad7/Revive-1.0.0-py3-none-any.whl",
+      "sha256": "84a1bc23cc3144215b5cc59c22c486654b5f57cea242c3c27554d74c746900dd"
+    },
+    {
+      "package": "sd",
+      "category": "nix-lazy-stub",
+      "pypi": "sd",
+      "version": "0.1",
+      "summary": "A Docker and AWS utility package",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/1f/88/2c7f43bed07669ab7d4c569a915f97f768fa6ba5c0a18c61744ede9bac39/sd-0.1-py2-none-any.whl",
+      "sha256": "9bf96481da092eb6d7b80624bf86ccd3b5d8d2442e7795f4f20b8cb2a9e4ac44"
+    },
+    {
+      "package": "sherlock",
+      "category": "dummy-echo-stub",
+      "pypi": "sherlock",
+      "version": "0.5.1",
+      "summary": "Distributed inter-process locks with a choice of backend",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/df/58/c3d00ace29913e090b213ff60c381d9a1d54aa460738d50a8c73dd304434/sherlock-0.5.1-py3-none-any.whl",
+      "sha256": "52de234ebc0e9a2c17dce13ceb472836bf734485270cf97049b4f042be42c563"
+    },
+    {
+      "package": "speedtest-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "speedtest-cli",
+      "version": "2.1.3",
+      "summary": "Command line interface for testing internet bandwidth using speedtest.net",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/9f/39/65259b7054368b370d3183762484fa2c779ddc41633894d895f9d1720f45/speedtest_cli-2.1.3-py2.py3-none-any.whl",
+      "sha256": "75ff32c91af9ac1ce2b905476d6e92bd9eb2c0783f9e7d1939d74605c7d0b9ea"
+    },
+    {
+      "package": "statsd",
+      "category": "dummy-echo-stub",
+      "pypi": "statsd",
+      "version": "4.0.1",
+      "summary": "A simple statsd client.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/f4/d0/c9543b52c067a390ae6ae632d7fd1b97a35cdc8d69d40c0b7d334b326410/statsd-4.0.1-py2.py3-none-any.whl",
+      "sha256": "c2676519927f7afade3723aca9ca8ea986ef5b059556a980a867721ca69df093"
+    },
+    {
+      "package": "stunnel",
+      "category": "nix-lazy-stub",
+      "pypi": "stunnel",
+      "version": "0.0.3",
+      "summary": "SSL Tunnel Tool",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/1f/69/099a50c51cb1c55873155d27cea2cf7eecaf6d4d67cad601718fd53b678a/stunnel-0.0.3-py3-none-any.whl",
+      "sha256": "9d4165cf9b1871a3bb04b7026d6ed7e54b2548828c7d08dae7e63c82032c1ab1"
+    },
+    {
+      "package": "supervisor",
+      "category": "nix-lazy-stub",
+      "pypi": "supervisor",
+      "version": "4.3.0",
+      "summary": "A system for controlling process state under UNIX",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/0e/65/5e726c372da8a5e35022a94388b12252710aad0c2351699c3d76ae8dba78/supervisor-4.3.0-py2.py3-none-any.whl",
+      "sha256": "0bcb763fddafba410f35cbde226aa7f8514b9fb82eb05a0c85f6588d1c13f8db"
+    },
+    {
+      "package": "tini",
+      "category": "nix-lazy-stub",
+      "pypi": "tini",
+      "version": "4.0.0",
+      "summary": "Read simple .ini/configuration files.",
+      "deps": [
+        "configparser",
+        "six"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/91/a3/3de3e42f2d5494e2d9ebf71c9412bfc909bbbd56cfe5642aa72a116ea0ff/tini-4.0.0-py2.py3-none-any.whl",
+      "sha256": "cdb3da607abfcacdad4e3ce9dc9cf0cc593e4d4ec2d24229437148804221c5b8"
+    },
+    {
+      "package": "typesense-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "typesense",
+      "version": "2.2.0",
+      "summary": "Python client for Typesense, an open source and typo tolerant search engine.",
+      "deps": [
+        "httpx",
+        "typing-extensions"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/cc/c2/3f93427e0f8aed7b1db87c246d321b8c94ae180e1ce5bcfa92d0e2177049/typesense-2.2.0-py3-none-any.whl",
+      "sha256": "2b14cfaa284e89d183a3b9c76966f6dff62f7b430f8a822792e2287af6a1f2cb"
+    },
+    {
+      "package": "valkey",
+      "category": "nix-lazy-stub",
+      "pypi": "valkey",
+      "version": "6.2.0",
+      "summary": "Python client for Valkey forked from redis-py",
+      "deps": [
+        "async-timeout"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/da/10/84312ccb0d328702e27f2e79c18aa84004482dd1737dc58d2b352d7289e2/valkey-6.2.0-py3-none-any.whl",
+      "sha256": "94a12c87cd070e356b2c89e2946fa582d9f65ec2e003ab1867e987220e2beae8"
+    },
+    {
+      "package": "wafw00f",
+      "category": "dummy-echo-stub",
+      "pypi": "wafw00f",
+      "version": "2.4.2",
+      "summary": "The Web Application Firewall Fingerprinting Toolkit",
+      "deps": [
+        "requests"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/aa/7d/bfa88180b9a1163d467ec11e0c9c2d7eb09ad47be048009360fae34f22fc/wafw00f-2.4.2-py3-none-any.whl",
+      "sha256": "c9a3df6e49b3ca913bd3a1a52dc7112ae0bc08c2bc0cfc0fd90e5982a202c05a"
+    },
+    {
+      "package": "wget2",
+      "category": "nix-lazy-stub",
+      "pypi": "wget2",
+      "version": "2.0.1",
+      "summary": "Multi-connection HTTP/HTTPS downloader with pluggable backends, resume, retries and checksums",
+      "deps": [
+        "rich",
+        "typer"
+      ],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/43/d7/646156c23d98bb24a2c85b371683f9b630e8aaf2080ef4b64db585fcbe5d/wget2-2.0.1-py3-none-any.whl",
+      "sha256": "45575254fa892f0496e104c8d627cf38cb3a55d5cafcf9b54a81abed090c37c4"
+    },
+    {
+      "package": "whois",
+      "category": "nix-lazy-stub",
+      "pypi": "whois",
+      "version": "1.20240129.2",
+      "summary": "Python package for retrieving WHOIS information of domains.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/0b/d0/9159c4c27de3ba76b5e253b8d9119d3fc2cb4617e1e5bd0cd0302b7a27a7/whois-1.20240129.2-py3-none-any.whl",
+      "sha256": "1a7924e8ac1c534c326e5f1f3bd7975197d1a84dc968a9ce972b437cee494ba7"
+    },
+    {
+      "package": "xonsh",
+      "category": "nix-lazy-stub",
+      "pypi": "xonsh",
+      "version": "0.25.0",
+      "summary": "Python-powered shell. Full-featured, cross-platform and AI-friendly.",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/4a/47/b92992142549d9df59d2f0432fd8b723d5a7eee819c09126538524148797/xonsh-0.25.0-py311-none-any.whl",
+      "sha256": "421f4fd049e838f89b9863b1aca82525a63a7839ed21478d010dc0102aeb1490"
+    },
+    {
+      "package": "xray",
+      "category": "nix-lazy-stub",
+      "pypi": "xray",
+      "version": "0.7.0",
+      "summary": "N-D labeled arrays and datasets in Python",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/ce/32/8eef9df4b7cdb8660a789c507667bcf6d4bba4c4a7fd7c80a27638ea3bbb/xray-0.7.0-py2.py3-none-any.whl",
+      "sha256": "f7e91c181aa7d4b48b50e73f5adeaa3667a38d4269711c913593239ae4a5a26a"
+    },
+    {
+      "package": "yadm",
+      "category": "nix-lazy-stub",
+      "pypi": "yadm",
+      "version": "2.0.9",
+      "summary": "Yet Another Document Mapper (ODM) for MongoDB",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/ec/7c/c2096142bee99cb962324edb2a6464661a674d71410edcaf08153527f57d/yadm-2.0.9-py3-none-any.whl",
+      "sha256": "6d290307c689703ca1b28312695ca3af9e4a18f0263448d46ac203bd4b98d211"
+    },
+    {
+      "package": "yasm",
+      "category": "dummy-echo-stub",
+      "pypi": "yasm",
+      "version": "0.1.0a1",
+      "summary": "Python State Machines for Humans",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/e3/a2/3a9e6b11dad093dcd0232b565b06fefa97e8c40bf7b834bb123dd989dc46/yasm-0.1.0a1-py2.py3-none-any.whl",
+      "sha256": "268aaee7a0e35da90183687c8393a41cba6d2bccfaecd37905386ede9e81976c"
+    },
+    {
+      "package": "zenith",
+      "category": "dummy-echo-stub",
+      "pypi": "zenith",
+      "version": "0.0.4",
+      "summary": "A library with various functionality that can be useful in the processing of data in machine learnin",
+      "deps": [],
+      "missingDeps": [],
+      "url": "https://files.pythonhosted.org/packages/48/1a/a45b128070c5002f0f74744a01cfc5bd88386182682ad3b5ad43fadefc2c/zenith-0.0.4-py3-none-any.whl",
+      "sha256": "072d338806b40503e0e977c9336a70f8f958e9093d7d832e8078512428f277c7"
+    }
+  ],
+  "near1to3Missing": [
+    {
+      "package": "ansible",
+      "category": "nix-lazy-stub",
+      "pypi": "ansible",
+      "version": "15.1.0",
+      "summary": "Radically simple IT automation",
+      "deps": [
+        "ansible-core"
+      ],
+      "missingDeps": [
+        "ansible-core"
+      ],
+      "url": "https://files.pythonhosted.org/packages/7f/6a/2bc1c4ca6a70f3bfb113d5a4438ba919b8b0daae4248b50519f5cbb7ce63/ansible-15.1.0-py3-none-any.whl",
+      "sha256": "41746068bc0a87f9d574af37a2ad0666731e173ba6c92757643979db59c0f4d9"
+    },
+    {
+      "package": "black",
+      "category": "dummy-echo-stub",
+      "pypi": "black",
+      "version": "26.12.0",
+      "summary": "The uncompromising code formatter.",
+      "deps": [
+        "click",
+        "mypy-extensions",
+        "packaging",
+        "pathspec",
+        "platformdirs",
+        "pytokens"
+      ],
+      "missingDeps": [
+        "mypy-extensions",
+        "pytokens"
+      ],
+      "url": "https://files.pythonhosted.org/packages/20/47/de6871305f4636f4be813066347f3f3413a66060d821086f67a5f9c0d5e2/black-26.12.0-py3-none-any.whl",
+      "sha256": "d32b0d93fc87c254d8e6697eb17d1704ccd15447694f1391b2c27795de7c6192"
+    },
+    {
+      "package": "chdb",
+      "category": "dummy-echo-stub",
+      "pypi": "chdb",
+      "version": "4.6.0",
+      "summary": "chDB is an in-process OLAP SQL Engine powered by ClickHouse",
+      "deps": [
+        "chdb-core",
+        "pandas",
+        "pyarrow"
+      ],
+      "missingDeps": [
+        "chdb-core",
+        "pandas",
+        "pyarrow"
+      ],
+      "url": "https://files.pythonhosted.org/packages/1e/99/f3fbdc7dc08261d95700c10c62d51be8db92be4f3dc51298593f40a447d0/chdb-4.6.0-py3-none-any.whl",
+      "sha256": "372052a5598eac4d6f8d18c3f23d54fd827fd36e11c767c8044d566f466ae0a8"
+    },
+    {
+      "package": "claude-resume",
+      "category": "pkg-manager-wrapper",
+      "pypi": "claude-resume",
+      "version": "0.1.11",
+      "summary": "TUI session picker for Claude Code --resume",
+      "deps": [
+        "textual"
+      ],
+      "missingDeps": [
+        "textual"
+      ],
+      "url": "https://files.pythonhosted.org/packages/8b/d4/7c4296110094a18ee873a141ebaa8083e4d2dcd5f218508fe18febb9352b/claude_resume-0.1.11-py3-none-any.whl",
+      "sha256": "862281ff3b2c42e354539478d2041c4fe374a227fc9718065baa30c3a703c6ca"
+    },
+    {
+      "package": "codex-resume",
+      "category": "pkg-manager-wrapper",
+      "pypi": "codex-resume",
+      "version": "0.4.2",
+      "summary": "Textual-based TUI to browse and resume Codex CLI sessions",
+      "deps": [
+        "rich",
+        "textual"
+      ],
+      "missingDeps": [
+        "textual"
+      ],
+      "url": "https://files.pythonhosted.org/packages/6e/cb/80846c7c1f6c6c263475dbbd83cb88ab48b7ef76bb1ea7ce60428f688c4b/codex_resume-0.4.2-py3-none-any.whl",
+      "sha256": "53d17a1fcf94db7839e56fa51256fe3ac8c28a4911b52a932acb3c403aa4be64"
+    },
+    {
+      "package": "dispass",
+      "category": "dummy-echo-stub",
+      "pypi": "DisPass",
+      "version": "0.4.0",
+      "summary": "Disperse and dispell passwords with a free alternative manager.",
+      "deps": [
+        "pycommand"
+      ],
+      "missingDeps": [
+        "pycommand"
+      ],
+      "url": "https://files.pythonhosted.org/packages/ba/e6/175746590ab216917590edaee8caafeb248c4a7f7cea2de3ecd291b5d829/DisPass-0.4.0-py2.py3-none-any.whl",
+      "sha256": "1a60950afbb4ec4877dc77029995d989945549712bd7b71a0c7ee60740d7dae9"
+    },
+    {
+      "package": "dotbot",
+      "category": "nix-lazy-stub",
+      "pypi": "dotbot",
+      "version": "1.24.1",
+      "summary": "A tool that bootstraps your dotfiles",
+      "deps": [
+        "pyyaml"
+      ],
+      "missingDeps": [
+        "pyyaml"
+      ],
+      "url": "https://files.pythonhosted.org/packages/6f/f3/50612e0c3275ee85f349dd4f3e8d965e5f0a63806280bf07dda247018c43/dotbot-1.24.1-py3-none-any.whl",
+      "sha256": "03236a2bdfa604966b73774430acf056a37155c84247285b6b18caaf24796f4d"
+    },
+    {
+      "package": "fastmcp",
+      "category": "pkg-manager-wrapper",
+      "pypi": "fastmcp",
+      "version": "4.2.12",
+      "summary": "The fast, Pythonic way to build MCP servers and clients.",
+      "deps": [
+        "fastmcp-slim"
+      ],
+      "missingDeps": [
+        "fastmcp-slim"
+      ],
+      "url": "https://files.pythonhosted.org/packages/1e/e5/6da6848647633470f66591181f09f3f630adffbd084f06363af35b4e4c74/fastmcp-4.2.12-py3-none-any.whl",
+      "sha256": "677b729a200c7fa68a3f5de3acd807dbbeec01c209706a291a72ef6747507de1"
+    },
+    {
+      "package": "fierce",
+      "category": "dummy-echo-stub",
+      "pypi": "fierce",
+      "version": "1.6.0",
+      "summary": "A DNS reconnaissance tool for locating non-contiguous IP space.",
+      "deps": [
+        "dnspython"
+      ],
+      "missingDeps": [
+        "dnspython"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d7/8a/93e8aa8bf6ed5573b2daf269365bf3ef411f576f4c424a359b4a43a6c844/fierce-1.6.0-py3-none-any.whl",
+      "sha256": "76d8f5072d0af300fd4436eca0caeb37fd58c0cedbf0f00828d644c507e33b39"
+    },
+    {
+      "package": "flake8",
+      "category": "dummy-echo-stub",
+      "pypi": "flake8",
+      "version": "7.5.0",
+      "summary": "the modular source code checker: pep8 pyflakes and co",
+      "deps": [
+        "mccabe",
+        "pycodestyle",
+        "pyflakes"
+      ],
+      "missingDeps": [
+        "mccabe",
+        "pycodestyle",
+        "pyflakes"
+      ],
+      "url": "https://files.pythonhosted.org/packages/5d/57/a3adc5f380f50ef3d01014cb9d3b8c17b25de9b89def20d559def4fc3c4e/flake8-7.5.0-py2.py3-none-any.whl",
+      "sha256": "637ea1a443a78ed6ee461725cdf71ca93bc5cde0abf25436dbebdc3880b4e078"
+    },
+    {
+      "package": "fortune",
+      "category": "nix-lazy-stub",
+      "pypi": "fortune",
+      "version": "1.1.1",
+      "summary": "Python version of old BSD Unix fortune program",
+      "deps": [
+        "grizzled-python"
+      ],
+      "missingDeps": [
+        "grizzled-python"
+      ],
+      "url": "https://files.pythonhosted.org/packages/ad/48/9e4b4bba762eb059601fbfece3cc0cfef87d2688d1dddb91d0c361ad682f/fortune-1.1.1-py2.py3-none-any.whl",
+      "sha256": "67cf3dae7bc9685af98dfb4476878018598664e65ffe1aad0d359ec0dc92d058"
+    },
+    {
+      "package": "fuse-overlayfs",
+      "category": "dummy-echo-stub",
+      "pypi": "fuse-overlayfs",
+      "version": "0.1.0",
+      "summary": "Use fuse-overlayfs to mount/unmount overlayfs in Python",
+      "deps": [
+        "attrs",
+        "mntfinder"
+      ],
+      "missingDeps": [
+        "mntfinder"
+      ],
+      "url": "https://files.pythonhosted.org/packages/23/fb/21372ee1d295995449d288938afbc746e7d63fb11609b64b7f96cbd03dd8/fuse_overlayfs-0.1.0-py3-none-any.whl",
+      "sha256": "80a897e4c750bf53ce2031bf5ba2c19f36da03c5f6189efc0788a91b29700b4e"
+    },
+    {
+      "package": "glances",
+      "category": "nix-lazy-stub",
+      "pypi": "Glances",
+      "version": "5.0.1",
+      "summary": "An all-in-one system monitoring tool",
+      "deps": [
+        "jinja2",
+        "psutil",
+        "requests",
+        "shtab",
+        "windows-curses"
+      ],
+      "missingDeps": [
+        "psutil",
+        "shtab",
+        "windows-curses"
+      ],
+      "url": "https://files.pythonhosted.org/packages/9e/84/ed011d0606886ee5f815f8ec20cdb4ec5b233c7985c68984828b9623aaf6/glances-5.0.1-py3-none-any.whl",
+      "sha256": "6fe1ff8ab054257d70b13e631fca43cde4238597b8d4e176f94af81c7ce84d15"
+    },
+    {
+      "package": "helix",
+      "category": "nix-lazy-stub",
+      "pypi": "helix",
+      "version": "1.2.0",
+      "summary": "A source code mutation/transformation framework",
+      "deps": [
+        "filemagic"
+      ],
+      "missingDeps": [
+        "filemagic"
+      ],
+      "url": "https://files.pythonhosted.org/packages/ee/1e/08d075d13416807a8eeb59025a8e2e7c685028085660a6bc1d4aa8bc603f/helix-1.2.0-py3-none-any.whl",
+      "sha256": "9715b6e3a1751d692fd2e2d1ec06fb8652d87ebb743e4d99b4c72018998d76d2"
+    },
+    {
+      "package": "hub",
+      "category": "nix-lazy-stub",
+      "pypi": "hub",
+      "version": "3.0.1",
+      "summary": "Activeloop Deep Lake",
+      "deps": [
+        "deeplake"
+      ],
+      "missingDeps": [
+        "deeplake"
+      ],
+      "url": "https://files.pythonhosted.org/packages/0f/47/905299fe66638cd82769ad87ac4d124842cea79fc69b884a5d7b9bd9d130/hub-3.0.1-py3-none-any.whl",
+      "sha256": "16d20fbf44700b438dc372d697ee683f0d7c58b178ad01d2daf81efe88bc692d"
+    },
+    {
+      "package": "iredis",
+      "category": "dummy-echo-stub",
+      "pypi": "iredis",
+      "version": "1.16.1",
+      "summary": "Terminal client for Redis with auto-completion and syntax highlighting.",
+      "deps": [
+        "click",
+        "configobj",
+        "mistune",
+        "packaging",
+        "prompt-toolkit",
+        "pygments",
+        "python-dateutil",
+        "redis"
+      ],
+      "missingDeps": [
+        "redis"
+      ],
+      "url": "https://files.pythonhosted.org/packages/85/69/428c6f8c42d324e7d0d1d6e243577b2db6c5695d343ed0d84e7c4dd614cb/iredis-1.16.1-py3-none-any.whl",
+      "sha256": "8c3546e4708e6004b4ccc2b61d588ea68ffcb883cb53b16de443b2f81fb8a5e4"
+    },
+    {
+      "package": "isort",
+      "category": "dummy-echo-stub",
+      "pypi": "isort",
+      "version": "9.0.2",
+      "summary": "A Python utility / library to sort Python imports.",
+      "deps": [
+        "mypy-extensions"
+      ],
+      "missingDeps": [
+        "mypy-extensions"
+      ],
+      "url": "https://files.pythonhosted.org/packages/8b/c9/0849e74b868ef10312eecfc24278710e97dd14bc49c1df629d7df142d318/isort-9.0.2-py3-none-any.whl",
+      "sha256": "6c29deeb39698a8717823b7f75b2ac58c5e8ab8dcf6cf31205a72a6617fb454e"
+    },
+    {
+      "package": "janet",
+      "category": "dummy-echo-stub",
+      "pypi": "janet",
+      "version": "0.2.1",
+      "summary": "Janet: manage your python projects more efficiently",
+      "deps": [
+        "apscheduler",
+        "bs4",
+        "colorama",
+        "pyfiglet"
+      ],
+      "missingDeps": [
+        "apscheduler",
+        "bs4",
+        "pyfiglet"
+      ],
+      "url": "https://files.pythonhosted.org/packages/de/86/822f965618a5479ec4bb0ef584ef75fde07e60a9c51ce7925e8aa1e321f2/janet-0.2.1-py3-none-any.whl",
+      "sha256": "0cb1d8ea2c85cec20872a540fa7d5fabe4aba3bd1117e1e9019cd08d4e07e6a0"
+    },
+    {
+      "package": "jc",
+      "category": "nix-lazy-stub",
+      "pypi": "jc",
+      "version": "1.27.1",
+      "summary": "Converts the output of popular command-line tools and file-types to JSON.",
+      "deps": [
+        "pygments",
+        "ruamel.yaml",
+        "xmltodict"
+      ],
+      "missingDeps": [
+        "ruamel.yaml"
+      ],
+      "url": "https://files.pythonhosted.org/packages/63/1f/2f1f397d193efbcbcbf9971d61c2cb83367c81005471a73fa2e3a40b8a04/jc-1.27.1-py3-none-any.whl",
+      "sha256": "75ff63273f2e7b8db69190d2f0f9d722f030976a973e971549abb452afe49bed"
+    },
+    {
+      "package": "jo",
+      "category": "nix-lazy-stub",
+      "pypi": "jo",
+      "version": "0.0.8",
+      "summary": "Automatically making flask webservices from python objects",
+      "deps": [
+        "numpy",
+        "pandas"
+      ],
+      "missingDeps": [
+        "numpy",
+        "pandas"
+      ],
+      "url": "https://files.pythonhosted.org/packages/74/c3/b6a780e915d4141d4c6a013ea5e4fb7133fd1c6af650247f85e7892d759e/jo-0.0.8-py3-none-any.whl",
+      "sha256": "dc7bbea3b69db8a2872de1ce8ca442af8568766e258841c67f19f45a718439c3"
+    },
+    {
+      "package": "ksh",
+      "category": "nix-lazy-stub",
+      "pypi": "ksh",
+      "version": "0.1.0",
+      "summary": "Kubernetes shell: An integrated shell for working effectively with multiple Kubernetes clusters",
+      "deps": [
+        "click",
+        "fuzzyfinder",
+        "kubernetes",
+        "prompt-toolkit",
+        "pygments"
+      ],
+      "missingDeps": [
+        "fuzzyfinder",
+        "kubernetes"
+      ],
+      "url": "https://files.pythonhosted.org/packages/7e/6d/42bdf268abb3ef55d7c524c0a4ffea84c5922205e4c7ecda54c244765912/ksh-0.1.0-py2.py3-none-any.whl",
+      "sha256": "8978d2449746f6b5c47dbf1d8d4009c05e89ce3c42c78f1f25c5dd383d7629a6"
+    },
+    {
+      "package": "linkchecker",
+      "category": "dummy-echo-stub",
+      "pypi": "LinkChecker",
+      "version": "10.6.0",
+      "summary": "check links in web documents or full websites",
+      "deps": [
+        "beautifulsoup4",
+        "dnspython",
+        "requests"
+      ],
+      "missingDeps": [
+        "dnspython"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d2/07/ff8a29330fa35483a19221fd89e102e7ebf700acda8f0ba0b66ef14bcd48/LinkChecker-10.6.0-py3-none-any.whl",
+      "sha256": "5268587ed0b0f7e7521b75905128c96856f30f67dad49f66e2c963bc174ca92d"
+    },
+    {
+      "package": "meilisearch-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "meilisearch-cli",
+      "version": "0.11.0",
+      "summary": "CLI for MeiliSearch",
+      "deps": [
+        "beautifulsoup4",
+        "meilisearch",
+        "requests",
+        "rich",
+        "typer"
+      ],
+      "missingDeps": [
+        "meilisearch"
+      ],
+      "url": "https://files.pythonhosted.org/packages/db/15/13a920b7321ffefb60ecbd6a54f36f1a5b971b40f3882c024ffe566a3b13/meilisearch_cli-0.11.0-py3-none-any.whl",
+      "sha256": "dee833b5f6650fbfc1a2ae0b17aa9a9ba0dc17253a964ac91d5ad7bfb3a28d91"
+    },
+    {
+      "package": "mermaid-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "mermaid-cli",
+      "version": "0.1.3",
+      "summary": "Command-line interface and Python library for mermaid diagrams",
+      "deps": [
+        "click",
+        "colorama",
+        "playwright"
+      ],
+      "missingDeps": [
+        "playwright"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d0/2f/08d76ceaa38827863c702dd73a0f50ee1532aa6eae393e80ca82ee2c6396/mermaid_cli-0.1.3-py3-none-any.whl",
+      "sha256": "49c437a5611f83279111a44cf3fa646e9d573281ef4c4425f4d8e089821684bf"
+    },
+    {
+      "package": "milvus-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "milvus-cli",
+      "version": "1.2.1",
+      "summary": "CLI for Milvus",
+      "deps": [
+        "click",
+        "prompt-toolkit",
+        "pymilvus",
+        "requests",
+        "tabulate"
+      ],
+      "missingDeps": [
+        "pymilvus",
+        "tabulate"
+      ],
+      "url": "https://files.pythonhosted.org/packages/6a/7e/cc03bc2703534d446f447d3f542f2f02af06c4f2059faa9636309ca41283/milvus_cli-1.2.1-py3-none-any.whl",
+      "sha256": "c85a98ee649fc81fbb05bbec7cc6bae758dd9001d38fc088587efb9b06396a86"
+    },
+    {
+      "package": "mosh",
+      "category": "nix-lazy-stub",
+      "pypi": "mosh",
+      "version": "0.1.0",
+      "summary": "Mappable Objects, Searchable, Heuristics - A scale-to-zero data storage and search library",
+      "deps": [
+        "boto3",
+        "duckdb",
+        "pydantic"
+      ],
+      "missingDeps": [
+        "boto3",
+        "duckdb",
+        "pydantic"
+      ],
+      "url": "https://files.pythonhosted.org/packages/8e/e0/61a162f3eed0fd65d57108ec61ae1e3108f7e89f4449bcbe96036dc1f86b/mosh-0.1.0-py3-none-any.whl",
+      "sha256": "ac5b817441b5d104a428ea304894bfa6069e53793486f239dd57241d687c7212"
+    },
+    {
+      "package": "msmtp",
+      "category": "nix-lazy-stub",
+      "pypi": "msmtp",
+      "version": "1.0.0",
+      "summary": "Production-grade async SMTP sender with connection pooling, circuit breakers, and rate limiting",
+      "deps": [
+        "aiosmtplib"
+      ],
+      "missingDeps": [
+        "aiosmtplib"
+      ],
+      "url": "https://files.pythonhosted.org/packages/40/bf/9dff6a7aeae06c3fd49df63b0b8377981bb826d677a5557e8a60f6e9b12d/msmtp-1.0.0-py3-none-any.whl",
+      "sha256": "844e6361c3ce8d74f3d1cc465ec62100beba7d3cc1aa22c7c32cb9327cf28550"
+    },
+    {
+      "package": "mypy",
+      "category": "dummy-echo-stub",
+      "pypi": "mypy",
+      "version": "2.5.0",
+      "summary": "Optional static typing for Python",
+      "deps": [
+        "ast-serialize",
+        "librt",
+        "mypy-extensions",
+        "pathspec",
+        "tomli",
+        "typing-extensions"
+      ],
+      "missingDeps": [
+        "ast-serialize",
+        "librt",
+        "mypy-extensions"
+      ],
+      "url": "https://files.pythonhosted.org/packages/79/b1/44f17d6e9179050c0d64c49849dc275a4d932ad6a5ff64c51f5f867bea94/mypy-2.5.0-py3-none-any.whl",
+      "sha256": "88211867b27b86e0ddaabe12a3f303a654679aa49b3b42f8f8774c5678b18370"
+    },
+    {
+      "package": "nomad",
+      "category": "nix-lazy-stub",
+      "pypi": "nomad",
+      "version": "2.4",
+      "summary": "simple sql migration tool to save you from becoming mad",
+      "deps": [
+        "opster",
+        "termcolor"
+      ],
+      "missingDeps": [
+        "opster",
+        "termcolor"
+      ],
+      "url": "https://files.pythonhosted.org/packages/68/dd/b52d7a4a39a1a862358ed4a78c0858e163811865dbe1f24648af2afabda1/nomad-2.4-py3-none-any.whl",
+      "sha256": "e373fc293e60cba172c674a734f3e84a53917fda2a435af877b9de56898a041b"
+    },
+    {
+      "package": "npx",
+      "category": "pkg-manager-wrapper",
+      "pypi": "npx",
+      "version": "0.1.8",
+      "summary": "Some useful extensions for NumPy",
+      "deps": [
+        "numpy"
+      ],
+      "missingDeps": [
+        "numpy"
+      ],
+      "url": "https://files.pythonhosted.org/packages/9e/b4/4987134ebb73f127775ef6a39af55f5ba1edb7fc55cadcca58640728668e/npx-0.1.8-py3-none-any.whl",
+      "sha256": "9263f7e54da5c50f2fe1757b64d0dc805e65325b3b3af7fbca93a89b06231509"
+    },
+    {
+      "package": "octoparse-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "octoparse",
+      "version": "1.6.0",
+      "summary": "Unofficial Octoparse API client.",
+      "deps": [
+        "pandas",
+        "python-dotenv",
+        "requests"
+      ],
+      "missingDeps": [
+        "pandas"
+      ],
+      "url": "https://files.pythonhosted.org/packages/aa/bb/dee015ced2fc911f624a5b341d81dde2dffb65f15b340254c21291d0da69/octoparse-1.6.0-py3-none-any.whl",
+      "sha256": "8ef7800c49d209767080ae1e7a4347d74975bfd865eeaf7523e90a23bf99db9d"
+    },
+    {
+      "package": "one-gadget",
+      "category": "dummy-echo-stub",
+      "pypi": "one-gadget",
+      "version": "1.1.0",
+      "summary": "A python library to find one-gadget",
+      "deps": [
+        "capstone",
+        "pyelftools"
+      ],
+      "missingDeps": [
+        "capstone",
+        "pyelftools"
+      ],
+      "url": "https://files.pythonhosted.org/packages/e4/08/068918e4bfddf2c8c403e5594fab6210b90aac63e6e45a358555c656983b/one_gadget-1.1.0-py3-none-any.whl",
+      "sha256": "9a71167f902c2555ba9e7d5378f16fbd389a1f17df3e41027f4bd7eb545c93ee"
+    },
+    {
+      "package": "openai",
+      "category": "pkg-manager-wrapper",
+      "pypi": "openai",
+      "version": "3.77.0",
+      "summary": "The official Python library for the openai API",
+      "deps": [
+        "anyio",
+        "httpx2",
+        "jiter",
+        "pydantic",
+        "sniffio",
+        "typing-extensions"
+      ],
+      "missingDeps": [
+        "httpx2",
+        "jiter",
+        "pydantic"
+      ],
+      "url": "https://files.pythonhosted.org/packages/46/3a/b2541b0d7d6b5575cc77c568c01541d217db25d7357a6c58cce0739bfd3e/openai-3.77.0-py3-none-any.whl",
+      "sha256": "c3681a5d0a06f008d4f7e739305813d51a860b6344aa8271846315f1fab8929d"
+    },
+    {
+      "package": "opencv-tools",
+      "category": "dummy-echo-stub",
+      "pypi": "opencv-tools",
+      "version": "0.2.1",
+      "summary": "Simple tools to help with opencv experimenting.",
+      "deps": [
+        "opencv-python"
+      ],
+      "missingDeps": [
+        "opencv-python"
+      ],
+      "url": "https://files.pythonhosted.org/packages/1f/38/8c5dea18cfc52333c9f0140a0525adce46032220a082961ee463c9f5b106/opencv_tools-0.2.1-py3-none-any.whl",
+      "sha256": "03a44fb203961c0948ba83c99ff631e18ea12a4f4ef93a32f552e0d141fb425e"
+    },
+    {
+      "package": "oras",
+      "category": "nix-lazy-stub",
+      "pypi": "oras",
+      "version": "0.2.44",
+      "summary": "OCI Registry as Storage Python SDK",
+      "deps": [
+        "jsonschema",
+        "requests"
+      ],
+      "missingDeps": [
+        "jsonschema"
+      ],
+      "url": "https://files.pythonhosted.org/packages/38/99/fb7c16f35fc9085335edf996e7a57d33d79425d42011ad6201152f7306bb/oras-0.2.44-py3-none-any.whl",
+      "sha256": "7bfbfa166d2874a26b2ff87d5a95262686ba12e0ae8623f20dc0cdc1bd20d26b"
+    },
+    {
+      "package": "ostree",
+      "category": "dummy-echo-stub",
+      "pypi": "ostree",
+      "version": "0.1.1",
+      "summary": "Pulls containers and turns them into OS trees for systemd-nspawn.",
+      "deps": [
+        "cached-property",
+        "click",
+        "google-auth",
+        "requests"
+      ],
+      "missingDeps": [
+        "cached-property",
+        "google-auth"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d2/e1/ad45c3be64d795981b113064ad97f0c580b1ed48fcd3572b12d1f4f515e7/ostree-0.1.1-py3-none-any.whl",
+      "sha256": "e643026c3c1391e3198d972ae4accdbe914c726d4fde6ed368780f864778e6f1"
+    },
+    {
+      "package": "pylint",
+      "category": "dummy-echo-stub",
+      "pypi": "pylint",
+      "version": "4.2.1",
+      "summary": "python code static checker",
+      "deps": [
+        "astroid",
+        "colorama",
+        "dill",
+        "isort",
+        "mccabe",
+        "platformdirs",
+        "tomlkit"
+      ],
+      "missingDeps": [
+        "astroid",
+        "isort",
+        "mccabe"
+      ],
+      "url": "https://files.pythonhosted.org/packages/11/47/bd7d28ddca4a1ffcf1f78eac161678f50f69bae2a84d77aa1ae30d1e99ef/pylint-4.2.1-py3-none-any.whl",
+      "sha256": "fe86f1ba4647f6b43bd541f19029c2d3cf0ee96104eff96949dc46626c5da983"
+    },
+    {
+      "package": "pyright",
+      "category": "pkg-manager-wrapper",
+      "pypi": "pyright",
+      "version": "1.1.414",
+      "summary": "Command line wrapper for pyright",
+      "deps": [
+        "nodeenv",
+        "typing-extensions"
+      ],
+      "missingDeps": [
+        "nodeenv"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d7/ba/18b6e682ead424ad24bcc134339ae5d1b931cd9ae260540592a058a91279/pyright-1.1.414-py3-none-any.whl",
+      "sha256": "2a6b4b3298c9eec174c5ed83bd338de6eee82df2992f3e1930e6199d381be36f"
+    },
+    {
+      "package": "remind",
+      "category": "nix-lazy-stub",
+      "pypi": "remind",
+      "version": "0.19.2",
+      "summary": "Remind Python library",
+      "deps": [
+        "python-dateutil",
+        "vobject"
+      ],
+      "missingDeps": [
+        "vobject"
+      ],
+      "url": "https://files.pythonhosted.org/packages/ae/73/8890665a5f86c71dbe8250463788fd4c736c099bd1195f109e5c3acb93ef/remind-0.19.2-py3-none-any.whl",
+      "sha256": "fa05bbaff2c1ee67aba7d6d94360a4bed9fb43cdb3b1cb6d6b52aecbc976e19a"
+    },
+    {
+      "package": "restic",
+      "category": "dummy-echo-stub",
+      "pypi": "restic",
+      "version": "0.1.0a0",
+      "summary": "A modern, type-safe Python library for building robust REST API clients with automatic Pydantic vali",
+      "deps": [
+        "httpx",
+        "pydantic",
+        "typing-extensions"
+      ],
+      "missingDeps": [
+        "pydantic"
+      ],
+      "url": "https://files.pythonhosted.org/packages/a6/be/cf270b59a01c116f4a4fff17e9c61c90346ee9cb7f702bea67f34ac73ef5/restic-0.1.0a0-py3-none-any.whl",
+      "sha256": "b743aa977b43099d808206512709a0f2039525275425bf6415fa9370982b4c5d"
+    },
+    {
+      "package": "rich-cli",
+      "category": "pkg-manager-wrapper",
+      "pypi": "rich-cli",
+      "version": "1.8.1",
+      "summary": "Command Line Interface to Rich",
+      "deps": [
+        "click",
+        "requests",
+        "rich",
+        "rich-rst",
+        "textual"
+      ],
+      "missingDeps": [
+        "rich-rst",
+        "textual"
+      ],
+      "url": "https://files.pythonhosted.org/packages/df/aa/d0bd90f9c480767d326214b5382ed7db7b861d592b805ca73ca5410ee606/rich_cli-1.8.1-py3-none-any.whl",
+      "sha256": "9d777c696d2c83d1859e4bc8e1c739cc103bc35c52641530125be16e657547a2"
+    },
+    {
+      "package": "ropgadget",
+      "category": "dummy-echo-stub",
+      "pypi": "ROPGadget",
+      "version": "7.7",
+      "summary": "This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation.",
+      "deps": [
+        "capstone"
+      ],
+      "missingDeps": [
+        "capstone"
+      ],
+      "url": "https://files.pythonhosted.org/packages/19/4a/8f286c08c0df06bbf29354b3d00e6f719f97cd9d6eb203c38c1797935d4e/ROPGadget-7.7-py2-none-any.whl",
+      "sha256": "38f2a7fa9c3b0f15119ad86341b57578b0e0c97133ee62fdb2e5b298cf29f529"
+    },
+    {
+      "package": "sshfs",
+      "category": "nix-lazy-stub",
+      "pypi": "sshfs",
+      "version": "2026.12.0",
+      "summary": "SSH Filesystem -- Async SSH/SFTP backend for fsspec",
+      "deps": [
+        "asyncssh",
+        "fsspec"
+      ],
+      "missingDeps": [
+        "asyncssh"
+      ],
+      "url": "https://files.pythonhosted.org/packages/a5/27/ae88598a99c30682a336d4e1e4f98c276e8898b202b30fd15c1237cf06a9/sshfs-2026.12.0-py3-none-any.whl",
+      "sha256": "1b1ee33c8ba76670a45370eb9a04a194a15db81b1f77323964453f61ab8133ad"
+    },
+    {
+      "package": "stow",
+      "category": "nix-lazy-stub",
+      "pypi": "stow",
+      "version": "2.0.0",
+      "summary": "stow artefacts anywhere, with ease",
+      "deps": [
+        "click",
+        "click-option-group",
+        "tqdm"
+      ],
+      "missingDeps": [
+        "click-option-group",
+        "tqdm"
+      ],
+      "url": "https://files.pythonhosted.org/packages/f8/27/63b34470f3eab924417d5b2246482d8bb74a21034928d767c8105848df19/stow-2.0.0-py3-none-any.whl",
+      "sha256": "0901f6c4161f46469fab07a3764dab9769b8f4a62639fd841fbbdee905fb1221"
+    },
+    {
+      "package": "sublist3r",
+      "category": "dummy-echo-stub",
+      "pypi": "Sublist3r",
+      "version": "1.0",
+      "summary": "Subdomains enumeration tool for penetration testers",
+      "deps": [
+        "argparse",
+        "dnspython",
+        "requests"
+      ],
+      "missingDeps": [
+        "argparse",
+        "dnspython"
+      ],
+      "url": "https://files.pythonhosted.org/packages/98/16/4dc63a9210682bebbc32b7b6f166aa195d30f7f3643ff1b759ba3b754fb7/Sublist3r-1.0-py3-none-any.whl",
+      "sha256": "32d9dbb4a22d6e93355c7a550a686d80f753fdca37c2d649b4b02e0187d0f97b"
+    },
+    {
+      "package": "surrealdb",
+      "category": "dummy-echo-stub",
+      "pypi": "surrealdb",
+      "version": "3.0.0",
+      "summary": "SurrealDB python client",
+      "deps": [
+        "aiohttp",
+        "pydantic-core",
+        "requests",
+        "typing-extensions",
+        "websockets"
+      ],
+      "missingDeps": [
+        "aiohttp",
+        "pydantic-core",
+        "websockets"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d0/bf/fc43cd57e40955458853c9eab71040d93f7c20496403341561bc56de1def/surrealdb-3.0.0-py3-none-any.whl",
+      "sha256": "b7478f7093e7996ed3854f61affa62566fb8541d5a388a56c624ad3ffd1bc0fe"
+    },
+    {
+      "package": "sympy-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "sympy",
+      "version": "1.14.0",
+      "summary": "Computer algebra system (CAS) in Python",
+      "deps": [
+        "mpmath"
+      ],
+      "missingDeps": [
+        "mpmath"
+      ],
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+    },
+    {
+      "package": "taskwarrior",
+      "category": "nix-lazy-stub",
+      "pypi": "taskwarrior",
+      "version": "0.1.2",
+      "summary": "Interact with your local taskwarrior task list from Python.",
+      "deps": [
+        "pydantic",
+        "python-dateutil",
+        "pytz",
+        "typing-extensions"
+      ],
+      "missingDeps": [
+        "pydantic"
+      ],
+      "url": "https://files.pythonhosted.org/packages/9a/0d/2ef2c03403b775daa4314fd5c7206203e86d5fce1ac8e255fd409d850a4e/taskwarrior-0.1.2-py2.py3-none-any.whl",
+      "sha256": "7cda0a92e3c136243fdb7dfc67f70f4be0537a42f6030e1682c786a9f70d1240"
+    },
+    {
+      "package": "tea",
+      "category": "nix-lazy-stub",
+      "pypi": "tea",
+      "version": "0.1.7",
+      "summary": "Set of utility python modules.",
+      "deps": [
+        "psutil",
+        "pytz",
+        "tzlocal"
+      ],
+      "missingDeps": [
+        "psutil",
+        "tzlocal"
+      ],
+      "url": "https://files.pythonhosted.org/packages/78/b6/fa2e5853d6662692a339b807c85e19079a2cb8d36f46cf603c0a892ed097/tea-0.1.7-py3-none-any.whl",
+      "sha256": "f0a49f55419338730cdc100424b43e902e29a724ce198f6fd1026e6a96e33799"
+    },
+    {
+      "package": "tiktoken-cli",
+      "category": "dummy-echo-stub",
+      "pypi": "tiktoken-cli",
+      "version": "1.0.0",
+      "summary": "Simple wrapper around tiktoken to use it in your favorite language.",
+      "deps": [
+        "click",
+        "tiktoken"
+      ],
+      "missingDeps": [
+        "tiktoken"
+      ],
+      "url": "https://files.pythonhosted.org/packages/b9/57/08b46c7ac5caddbb2a0fcb7d3ff9e1115be23a039109d9b1424e88a2cef2/tiktoken_cli-1.0.0-py3-none-any.whl",
+      "sha256": "330d7ac364cab3fb6c7b3f44900861a9262c3d175c6a98f91d739ecb3d773624"
+    },
+    {
+      "package": "timg",
+      "category": "dummy-echo-stub",
+      "pypi": "timg",
+      "version": "1.2.0",
+      "summary": "print an image in terminal",
+      "deps": [
+        "pillow"
+      ],
+      "missingDeps": [
+        "pillow"
+      ],
+      "url": "https://files.pythonhosted.org/packages/cc/3a/7e16252adfcd7adc1481ea080964ada0f229072a09da56fcdc2c7bc89954/timg-1.2.0-py3-none-any.whl",
+      "sha256": "b036a938b246c2fc4bcff255517030f39535139d2fa7b5a09b012bcfe08c6015"
+    },
+    {
+      "package": "tmate",
+      "category": "nix-lazy-stub",
+      "pypi": "tmate",
+      "version": "0.1.5",
+      "summary": "tmate implemented by python.",
+      "deps": [
+        "asyncssh",
+        "msgpack"
+      ],
+      "missingDeps": [
+        "asyncssh",
+        "msgpack"
+      ],
+      "url": "https://files.pythonhosted.org/packages/35/de/816ec4658323572fca0c0e3fb74aa5a30b9101da2e40c64f1bc8487e289a/tmate-0.1.5-py3-none-any.whl",
+      "sha256": "57c963bb8c9cc12e15653514df8a069325add0766ef7b5b701a02dc1d07dc1f5"
+    },
+    {
+      "package": "vdirsyncer",
+      "category": "nix-lazy-stub",
+      "pypi": "vdirsyncer",
+      "version": "0.21.0",
+      "summary": "Synchronize calendars and contacts",
+      "deps": [
+        "aiohttp",
+        "aiostream",
+        "click",
+        "click-log",
+        "requests",
+        "tenacity"
+      ],
+      "missingDeps": [
+        "aiohttp",
+        "aiostream",
+        "click-log"
+      ],
+      "url": "https://files.pythonhosted.org/packages/d0/4e/7cd98d24a9ac5673ab63bfabdfea11b6d7ff1825227ad88813942e027fd1/vdirsyncer-0.21.0-py3-none-any.whl",
+      "sha256": "0f7320b0872c7ed804d146454107247f19f9e832815492aeb64fa8d2d09f4b6e"
+    },
+    {
+      "package": "vector",
+      "category": "dummy-echo-stub",
+      "pypi": "vector",
+      "version": "1.9.1",
+      "summary": "Vector classes and utilities",
+      "deps": [
+        "numpy",
+        "packaging"
+      ],
+      "missingDeps": [
+        "numpy"
+      ],
+      "url": "https://files.pythonhosted.org/packages/bf/d8/f2aeeaae1eaa2d932b1d5a8bd8ee8731071e526e3af2a574683cb7668932/vector-1.9.1-py3-none-any.whl",
+      "sha256": "6efc45e72e089e68d486e415305323255b7c129488bbc013ccf75bd5b2686456"
+    },
+    {
+      "package": "vis",
+      "category": "nix-lazy-stub",
+      "pypi": "vis",
+      "version": "0.0.5",
+      "summary": "Simple Visualization Tools",
+      "deps": [
+        "matplotlib",
+        "numpy"
+      ],
+      "missingDeps": [
+        "matplotlib",
+        "numpy"
+      ],
+      "url": "https://files.pythonhosted.org/packages/65/21/47f39fc0c6e8c3d29f2df6425347c59d201c2ff26e32d890a43002216d54/vis-0.0.5-py3-none-any.whl",
+      "sha256": "f6a93e0470edae64f0a9826c86b58cf055a35ffd73321c8c62083d89c7c1bfb8"
+    },
+    {
+      "package": "vite",
+      "category": "pkg-manager-wrapper",
+      "pypi": "vite",
+      "version": "1.5.2",
+      "summary": "A simple and minimal static site generator.",
+      "deps": [
+        "huepy",
+        "jinja2",
+        "livereload",
+        "markdown2",
+        "pygments"
+      ],
+      "missingDeps": [
+        "huepy",
+        "livereload"
+      ],
+      "url": "https://files.pythonhosted.org/packages/c0/a4/17b84773b8e0cdc402edb669d36e5f755ee0578e4c629ab8abb3d4dda3d3/vite-1.5.2-py3-none-any.whl",
+      "sha256": "7617e46b83b002a3d1f894e91cc682d4f18a66180a6f6a01667b8acd01bee0be"
+    },
+    {
+      "package": "volatility3",
+      "category": "dummy-echo-stub",
+      "pypi": "volatility3",
+      "version": "2.28.2",
+      "summary": "Memory forensics framework",
+      "deps": [
+        "pefile"
+      ],
+      "missingDeps": [
+        "pefile"
+      ],
+      "url": "https://files.pythonhosted.org/packages/8a/26/548439f5192e496fff7f54d41d8762fa8f3712d53c8441b9f57d7c7a8310/volatility3-2.28.2-py3-none-any.whl",
+      "sha256": "0461d6dd71b9ddbaf70c96e079c06efdf174ac65383b3dcf10dd165181fbd3c3"
+    },
+    {
+      "package": "websockify",
+      "category": "nix-lazy-stub",
+      "pypi": "websockify",
+      "version": "0.13.0",
+      "summary": "Websockify.",
+      "deps": [
+        "jwcrypto",
+        "numpy",
+        "redis",
+        "requests"
+      ],
+      "missingDeps": [
+        "jwcrypto",
+        "numpy",
+        "redis"
+      ],
+      "url": "https://files.pythonhosted.org/packages/19/e8/6476cd85a71f7cfb04ca1e199809b75bc8580d075d4338ffcde4c761d620/websockify-0.13.0-py3-none-any.whl",
+      "sha256": "ac497a8dafc7f51d28ca989f01cdf5f8add663a497d425a56b159dcb8d6a314c"
+    }
+  ]
+}

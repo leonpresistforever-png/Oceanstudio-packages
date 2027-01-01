@@ -1,0 +1,3582 @@
+[
+  {
+    "package": "aider",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "aider",
+    "status": "pure-wheel",
+    "version": "0.2.6",
+    "url": "https://files.pythonhosted.org/packages/5f/d9/77420d87bce381b8d70396bafab90924e1d7c89fddebf62c3ac1d86cf2c7/aider-0.2.6-py3-none-any.whl",
+    "sha256": "4e3e5c0f6cde7ca1c3291e022ab08618ddebddaa5836d5b0b6d3100c86c5d652",
+    "deps": [
+      "configparser"
+    ]
+  },
+  {
+    "package": "ansible",
+    "category": "nix-lazy-stub",
+    "pypiName": "ansible",
+    "status": "pure-wheel",
+    "version": "15.1.0",
+    "url": "https://files.pythonhosted.org/packages/7f/6a/2bc1c4ca6a70f3bfb113d5a4438ba919b8b0daae4248b50519f5cbb7ce63/ansible-15.1.0-py3-none-any.whl",
+    "sha256": "41746068bc0a87f9d574af37a2ad0666731e173ba6c92757643979db59c0f4d9",
+    "deps": [
+      "ansible-core"
+    ]
+  },
+  {
+    "package": "ansible-lint",
+    "category": "nix-lazy-stub",
+    "pypiName": "ansible-lint",
+    "status": "pure-wheel",
+    "version": "26.11.1",
+    "url": "https://files.pythonhosted.org/packages/cf/03/966160a4d39059a77233af629c1dc36698178c81551ab898705af62e4d8e/ansible_lint-26.11.1-py3-none-any.whl",
+    "sha256": "c1d2c1cec0448ffae4df0d8960114936c403343fe988dccd9e609726fe851ffa",
+    "deps": [
+      "ansible-compat",
+      "ansible-core",
+      "black",
+      "cffi",
+      "cryptography",
+      "distro",
+      "filelock",
+      "jsonschema",
+      "packaging",
+      "pathspec",
+      "pyyaml",
+      "referencing",
+      "ruamel-yaml",
+      "subprocess-tee",
+      "wcmatch",
+      "yamllint"
+    ]
+  },
+  {
+    "package": "archivebox",
+    "category": "dummy-echo-stub",
+    "pypiName": "archivebox",
+    "status": "pure-wheel",
+    "version": "0.9.77",
+    "url": "https://files.pythonhosted.org/packages/f3/94/9bb8640b48740ad6db095601662aa8d9f52465f08a00a3096331e3407e0c/archivebox-0.9.77-py3-none-any.whl",
+    "sha256": "239267554814b9a6c9c0ba9c3880988238c146b34da7805fcf6461e98de15449",
+    "deps": [
+      "abx-dl",
+      "abx-plugins",
+      "abxbus",
+      "abxpkg",
+      "atomicwrites",
+      "base32-crockford",
+      "bleach",
+      "browser-cookie3",
+      "click",
+      "croniter",
+      "daphne",
+      "dateparser",
+      "django",
+      "django-admin-data-views",
+      "django-extensions",
+      "django-ninja",
+      "django-object-actions",
+      "django-signal-webhooks",
+      "django-stubs",
+      "ipython",
+      "markdown",
+      "platformdirs",
+      "psutil",
+      "psycopg",
+      "py-machineid",
+      "pydantic",
+      "pydantic-settings",
+      "requests",
+      "rich",
+      "rich-click",
+      "setuptools",
+      "sonic-client",
+      "supervisor",
+      "toml",
+      "twisted",
+      "tzdata",
+      "uuid7",
+      "uvicorn",
+      "w3lib"
+    ]
+  },
+  {
+    "package": "argocd",
+    "category": "nix-lazy-stub",
+    "pypiName": "argocd",
+    "status": "pure-wheel",
+    "version": "0.5.0",
+    "url": "https://files.pythonhosted.org/packages/b6/8b/42de9a1f1a971d5464ae8629ce8a7b97fe4f29f4370cfaa2b520f571f81f/argocd-0.5.0-py3-none-any.whl",
+    "sha256": "35450a621418fe65570a70ac0f5ebad652714bcadc9aa0ca338d307c11f88141",
+    "deps": [
+      "requests"
+    ]
+  },
+  {
+    "package": "asciinema",
+    "category": "dummy-echo-stub",
+    "pypiName": "asciinema",
+    "status": "pure-wheel",
+    "version": "2.4.0",
+    "url": "https://files.pythonhosted.org/packages/55/72/d79812aa210d411f7659fde4bbb1d5ef0e80950ff70f98bfdc57e12787dc/asciinema-2.4.0-py3-none-any.whl",
+    "sha256": "249ccf108509d643ddaf38979dac48c99e9e251f597173d8553a30d7a6423104",
+    "deps": []
+  },
+  {
+    "package": "atop",
+    "category": "nix-lazy-stub",
+    "pypiName": "atop",
+    "status": "pure-wheel",
+    "version": "0.2.25",
+    "url": "https://files.pythonhosted.org/packages/6a/20/77a76fed0f949413be9ed70556f1eec5361fef3e59ff47c8bd0b4ad3b234/atop-0.2.25-py3-none-any.whl",
+    "sha256": "25436b5f18e48f1390b47ee74b8e6b9247758fb7c147f92eb19694198b6327da",
+    "deps": [
+      "beautifulsoup4",
+      "bitarray",
+      "bs4",
+      "build",
+      "certifi",
+      "cffi",
+      "charset-normalizer",
+      "colorama",
+      "crc16",
+      "crc32c",
+      "idna",
+      "load-dotenv",
+      "multidict",
+      "numpy",
+      "packaging",
+      "pyaes",
+      "pyasn1",
+      "pycparser",
+      "pydantic",
+      "pynacl",
+      "pyproject-hooks",
+      "pysocks",
+      "python-dotenv",
+      "pytonlib",
+      "requests",
+      "rsa",
+      "soupsieve",
+      "telethon",
+      "tonsdk",
+      "tvm-valuetypes",
+      "typing-extensions",
+      "urllib3",
+      "yarl"
+    ]
+  },
+  {
+    "package": "atuin",
+    "category": "nix-lazy-stub",
+    "pypiName": "atuin",
+    "status": "pure-wheel",
+    "version": "0.0.4",
+    "url": "https://files.pythonhosted.org/packages/62/41/ec8e608cc94e041d78aa1b777316649cf84dc4e7b1f2bae268ca6fae415a/atuin-0.0.4-py3-none-any.whl",
+    "sha256": "ed63e1364bf6a1b9fa632a21b61fa8fc496ee7a1dcd97b4ffa40c9b17b2c9664",
+    "deps": [
+      "colorama",
+      "mistletoe",
+      "pdfkit"
+    ]
+  },
+  {
+    "package": "autopsy-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "autopsy-cli",
+    "status": "pure-wheel",
+    "version": "0.3.0",
+    "url": "https://files.pythonhosted.org/packages/19/b1/da7cf9a39a2763c26b5ddcff0e63adce893deeb78450ab6fdc0bfd021885/autopsy_cli-0.3.0-py3-none-any.whl",
+    "sha256": "b9105b5a587b98c08dfee02d3c43bde058589ff92723d268fb1642f6da2e47af",
+    "deps": [
+      "anthropic",
+      "boto3",
+      "click",
+      "openai",
+      "pydantic",
+      "pygithub",
+      "python-dotenv",
+      "python-gitlab",
+      "pyyaml",
+      "questionary",
+      "rich"
+    ]
+  },
+  {
+    "package": "autossh",
+    "category": "nix-lazy-stub",
+    "pypiName": "autossh",
+    "status": "pure-wheel",
+    "version": "0.0.1.3",
+    "url": "https://files.pythonhosted.org/packages/52/2f/660cd5b8181b438abc5242c74fc685a089947ba0a44245380fcde2129db0/autossh-0.0.1.3-py3-none-any.whl",
+    "sha256": "9284f60f0f1f463cc99a2bf973cce65227ed3ebe634a9c42f4e068d0369fcebf",
+    "deps": [
+      "sshtunnel"
+    ]
+  },
+  {
+    "package": "axel",
+    "category": "nix-lazy-stub",
+    "pypiName": "axel",
+    "status": "pure-wheel",
+    "version": "0.0.7",
+    "url": "https://files.pythonhosted.org/packages/8e/67/0390d9e5661dd974c4d76dc1ab0e151c20c5a4af69047d34b7348497d443/axel-0.0.7-py3-none-any.whl",
+    "sha256": "44a0fa2318a1761d629e315d2f0ca00f3ba370cd3032ea2971ed630873de63b1",
+    "deps": []
+  },
+  {
+    "package": "badger-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "badger-cli",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/d2/7a/d5f811d1e1b0b209d4c7770f585531d2e822ba480d2daf35a1a2f0a973bc/badger_cli-0.1.0-py3-none-any.whl",
+    "sha256": "e813495d46ec5d06e844c42f0bfbdd9b9cc4f96ae1323fa96add89253e4f6998",
+    "deps": []
+  },
+  {
+    "package": "bentoml",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "bentoml",
+    "status": "pure-wheel",
+    "version": "1.4.40",
+    "url": "https://files.pythonhosted.org/packages/35/a6/65c943b7f4fca417e9e7f4a8fba95db9f47926a32d20dcb3ece742e9811b/bentoml-1.4.40-py3-none-any.whl",
+    "sha256": "ba98c57c60f4ac0879cb8b0ae280ed42f96a26cccd0f83edcb8339d0634d9678",
+    "deps": [
+      "a2wsgi",
+      "aiohttp",
+      "aiohttp-asgi-connector",
+      "aiosqlite",
+      "attrs",
+      "cattrs",
+      "certifi",
+      "click",
+      "click-option-group",
+      "cloudpickle",
+      "fsspec",
+      "httpx",
+      "httpx-ws",
+      "jinja2",
+      "kantoku",
+      "numpy",
+      "nvidia-ml-py",
+      "opentelemetry-api",
+      "opentelemetry-instrumentation",
+      "opentelemetry-instrumentation-aiohttp-client",
+      "opentelemetry-instrumentation-asgi",
+      "opentelemetry-sdk",
+      "opentelemetry-semantic-conventions",
+      "opentelemetry-util-http",
+      "packaging",
+      "pathspec",
+      "pip-requirements-parser",
+      "prometheus-client",
+      "psutil",
+      "pydantic",
+      "python-dateutil",
+      "python-json-logger",
+      "python-multipart",
+      "pyyaml",
+      "rich",
+      "rich-toolkit",
+      "schema",
+      "simple-di",
+      "starlette",
+      "tomli",
+      "tomli-w",
+      "uvicorn",
+      "watchfiles"
+    ]
+  },
+  {
+    "package": "black",
+    "category": "dummy-echo-stub",
+    "pypiName": "black",
+    "status": "pure-wheel",
+    "version": "26.12.0",
+    "url": "https://files.pythonhosted.org/packages/20/47/de6871305f4636f4be813066347f3f3413a66060d821086f67a5f9c0d5e2/black-26.12.0-py3-none-any.whl",
+    "sha256": "d32b0d93fc87c254d8e6697eb17d1704ccd15447694f1391b2c27795de7c6192",
+    "deps": [
+      "click",
+      "mypy-extensions",
+      "packaging",
+      "pathspec",
+      "platformdirs",
+      "pytokens"
+    ]
+  },
+  {
+    "package": "bolt-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "bolt",
+    "status": "pure-wheel",
+    "version": "0.53.0",
+    "url": "https://files.pythonhosted.org/packages/c6/f1/aa0234c4908af0cb75b524feda93183eb263b4d0b0a43c57ab9da864a530/bolt-0.53.0-py3-none-any.whl",
+    "sha256": "d544191e887bae48316fca1202650456d88b70c5c1515951982d146482e7a9d1",
+    "deps": [
+      "beet",
+      "mecha"
+    ]
+  },
+  {
+    "package": "bore-cli",
+    "category": "nix-lazy-stub",
+    "pypiName": "bore",
+    "status": "pure-wheel",
+    "version": "1.5.0",
+    "url": "https://files.pythonhosted.org/packages/d0/28/8f2df31c85533b00f93e708aa89321734d019e7d3b245d91003a079d34f3/bore-1.5.0-py2.py3-none-any.whl",
+    "sha256": "39fbba0f0464476ceb14d5a3adf840858bd56e899fa390a9f1e9cd706c14dbd6",
+    "deps": [
+      "configspace",
+      "cython",
+      "numpy",
+      "scipy"
+    ]
+  },
+  {
+    "package": "bridge-utils",
+    "category": "nix-lazy-stub",
+    "pypiName": "bridge-utils",
+    "status": "pure-wheel",
+    "version": "0.4.1",
+    "url": "https://files.pythonhosted.org/packages/b5/c3/8fd708de80abb7b13275d5e74a3a4df34ed8beb546c0c92200644c8acdde/bridge_utils-0.4.1-py3-none-any.whl",
+    "sha256": "876b8ade9c29b5aa4e3599c049b9d87eb01fefdc2ec5827207d2afbf7e87f851",
+    "deps": [
+      "markdown",
+      "repackage",
+      "requests"
+    ]
+  },
+  {
+    "package": "bup",
+    "category": "dummy-echo-stub",
+    "pypiName": "bup",
+    "status": "pure-wheel",
+    "version": "0.23.0",
+    "url": "https://files.pythonhosted.org/packages/f9/65/3752e0dfeb1ccb4c5fa8209a49e32e07f59338d5cf19e7a81e79ae1d16c1/bup-0.23.0-py3-none-any.whl",
+    "sha256": "851b494afb5d88b9d1c23850a2344cdfd94e9226686a8c359bb03b7feb84f2dc",
+    "deps": [
+      "appdirs",
+      "attrs",
+      "awsimple",
+      "balsa",
+      "boto3",
+      "github3.py",
+      "gitpython",
+      "ismain",
+      "pref",
+      "psutil",
+      "pyqt5",
+      "python-dotenv",
+      "sentry-sdk",
+      "sqlitedict",
+      "tobool",
+      "typeguard"
+    ]
+  },
+  {
+    "package": "chainlit",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "chainlit",
+    "status": "pure-wheel",
+    "version": "2.12.0",
+    "url": "https://files.pythonhosted.org/packages/ba/e9/d4bbbcde8b2e3c547a2d55b73840213b45916ff09c9b40cfb8d7875bb4c8/chainlit-2.12.0-py3-none-any.whl",
+    "sha256": "17cbd2c408f775a123892984bf9170674b5c81a01f7a8af278912e2786253ffc",
+    "deps": [
+      "aiofiles",
+      "asyncer",
+      "click",
+      "dataclasses-json",
+      "fastapi",
+      "filetype",
+      "httpx",
+      "lazify",
+      "literalai",
+      "mcp",
+      "nest-asyncio",
+      "packaging",
+      "pydantic",
+      "pydantic-settings",
+      "pyjwt",
+      "python-dotenv",
+      "python-multipart",
+      "python-socketio",
+      "starlette",
+      "syncer",
+      "tomli",
+      "uvicorn",
+      "watchfiles"
+    ]
+  },
+  {
+    "package": "chdb",
+    "category": "dummy-echo-stub",
+    "pypiName": "chdb",
+    "status": "pure-wheel",
+    "version": "4.6.0",
+    "url": "https://files.pythonhosted.org/packages/1e/99/f3fbdc7dc08261d95700c10c62d51be8db92be4f3dc51298593f40a447d0/chdb-4.6.0-py3-none-any.whl",
+    "sha256": "372052a5598eac4d6f8d18c3f23d54fd827fd36e11c767c8044d566f466ae0a8",
+    "deps": [
+      "chdb-core",
+      "pandas",
+      "pyarrow"
+    ]
+  },
+  {
+    "package": "checkov",
+    "category": "dummy-echo-stub",
+    "pypiName": "checkov",
+    "status": "pure-wheel",
+    "version": "3.4.20",
+    "url": "https://files.pythonhosted.org/packages/99/28/6108c82d0fcffc8725d935eb6bf4cbf342ea1128d5aa489f2f9cfaeaf58b/checkov-3.4.20-py3-none-any.whl",
+    "sha256": "1d0894ecea3f63bdd1d8e157b75db57a96cd221551b382996a7cdd72f5142af1",
+    "deps": [
+      "aiodns",
+      "aiohttp",
+      "aiomultiprocess",
+      "argcomplete",
+      "asteval",
+      "bc-detect-secrets",
+      "bc-jsonpath-ng",
+      "bc-python-hcl2",
+      "boto3",
+      "cachetools",
+      "charset-normalizer",
+      "click",
+      "cloudsplaining",
+      "colorama",
+      "configargparse",
+      "cyclonedx-python-lib",
+      "docker",
+      "dockerfile-parse",
+      "dpath",
+      "ecdsa",
+      "gitpython",
+      "importlib-metadata",
+      "jmespath",
+      "jsonschema",
+      "junit-xml",
+      "license-expression",
+      "networkx",
+      "packageurl-python",
+      "packaging",
+      "platformdirs",
+      "prettytable",
+      "pycep-parser",
+      "pydantic",
+      "pyston",
+      "pyston-autoload",
+      "pyyaml",
+      "requests",
+      "rustworkx",
+      "schema",
+      "spdx-tools",
+      "tabulate",
+      "termcolor",
+      "tqdm",
+      "typing-extensions",
+      "urllib3",
+      "yarl"
+    ]
+  },
+  {
+    "package": "claude-code",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "claude-code",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/f7/53/e6c2e97cbe66e8a75431dcf05b196b07cf92360f27a6de907d9b4d3b7d6b/claude_code-0.0.1-py3-none-any.whl",
+    "sha256": "e576e5c95ce231b99ec550db46c1c44280c69ebe352b25d17c5fb355751d9391",
+    "deps": []
+  },
+  {
+    "package": "claude-resume",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "claude-resume",
+    "status": "pure-wheel",
+    "version": "0.1.11",
+    "url": "https://files.pythonhosted.org/packages/8b/d4/7c4296110094a18ee873a141ebaa8083e4d2dcd5f218508fe18febb9352b/claude_resume-0.1.11-py3-none-any.whl",
+    "sha256": "862281ff3b2c42e354539478d2041c4fe374a227fc9718065baa30c3a703c6ca",
+    "deps": [
+      "textual"
+    ]
+  },
+  {
+    "package": "clickhouse",
+    "category": "nix-lazy-stub",
+    "pypiName": "clickhouse",
+    "status": "pure-wheel",
+    "version": "0.2.0",
+    "url": "https://files.pythonhosted.org/packages/60/8b/e2ce872153adb7b8ad229242ac40cc4db0d9c9e7590bf071d6d0736a857e/clickhouse-0.2.0-py3-none-any.whl",
+    "sha256": "914f0f354daa7ebccc24245d15309e7e92bf37653c4ff4b26cd06d5ea069ae36",
+    "deps": [
+      "pytz",
+      "requests"
+    ]
+  },
+  {
+    "package": "clippy",
+    "category": "dummy-echo-stub",
+    "pypiName": "Clippy",
+    "status": "pure-wheel",
+    "version": "0.6.4",
+    "url": "https://files.pythonhosted.org/packages/91/cf/8c2a482bc1b66d342f1603c0a1340e47ad56b8e90fed2a61b04d52cbd427/Clippy-0.6.4-py3-none-any.whl",
+    "sha256": "f26028c837a9347e8f8512ce9636a4a2ba8d993b1b36cfdb3582fee8ee680753",
+    "deps": []
+  },
+  {
+    "package": "cockroachdb",
+    "category": "nix-lazy-stub",
+    "pypiName": "cockroachdb",
+    "status": "pure-wheel",
+    "version": "0.3.5",
+    "url": "https://files.pythonhosted.org/packages/8a/fa/defc9d9b2352a6914c64b5e018be164a106d88aa46cdd45eec14012c461f/cockroachdb-0.3.5-py3-none-any.whl",
+    "sha256": "b09904b0381386102f6a613173e7b0ffa01addd56606dd4c807601e14fa054d3",
+    "deps": []
+  },
+  {
+    "package": "codex-cli",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "codex-cli",
+    "status": "pure-wheel",
+    "version": "1.0.1",
+    "url": "https://files.pythonhosted.org/packages/c6/56/10d6aaca79cb960829713fc7043e4a3218affba7a10b35a11a8118309cc7/codex_cli-1.0.1-py3-none-any.whl",
+    "sha256": "012928efc0193473e932c59ad7d6d25c725f0802c3aadfb4aa7c82e830420b35",
+    "deps": [
+      "google-generativeai",
+      "pillow",
+      "python-dotenv"
+    ]
+  },
+  {
+    "package": "codex-resume",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "codex-resume",
+    "status": "pure-wheel",
+    "version": "0.4.2",
+    "url": "https://files.pythonhosted.org/packages/6e/cb/80846c7c1f6c6c263475dbbd83cb88ab48b7ef76bb1ea7ce60428f688c4b/codex_resume-0.4.2-py3-none-any.whl",
+    "sha256": "53d17a1fcf94db7839e56fa51256fe3ac8c28a4911b52a932acb3c403aa4be64",
+    "deps": [
+      "rich",
+      "textual"
+    ]
+  },
+  {
+    "package": "commix",
+    "category": "dummy-echo-stub",
+    "pypiName": "commix",
+    "status": "pure-wheel",
+    "version": "0.1",
+    "url": "https://files.pythonhosted.org/packages/19/7b/cec1844788e6abc8edc06cf2d7cb78a4607424707d58bddb727ee447932c/commix-0.1-py3-none-any.whl",
+    "sha256": "7b5e5930d42d3b407caca0524424aaf688f131850597a8e86a063fa7738db752",
+    "deps": []
+  },
+  {
+    "package": "containerd",
+    "category": "nix-lazy-stub",
+    "pypiName": "containerd",
+    "status": "pure-wheel",
+    "version": "1.5.3",
+    "url": "https://files.pythonhosted.org/packages/b9/1b/73398f36cde04a3f3e5283e137364f25612fd7670c7ebb596eaf572faf21/containerd-1.5.3-py3-none-any.whl",
+    "sha256": "0d88a273db4f853606c3ae07c30ea934da2703ece583fc8eecfe35ca55c5903b",
+    "deps": [
+      "grpcio",
+      "protobuf"
+    ]
+  },
+  {
+    "package": "copier",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "copier",
+    "status": "pure-wheel",
+    "version": "9.19.3",
+    "url": "https://files.pythonhosted.org/packages/b9/6a/4c1c648a076aa14c2c2cd214a18cdcba2e163a78fa157ce42aea150c19b2/copier-9.19.3-py3-none-any.whl",
+    "sha256": "1d2135e282ff493f1ab6a65367adba7bede5afc66ed29481e81b30b5d5e534b9",
+    "deps": [
+      "colorama",
+      "dunamai",
+      "funcy",
+      "jinja2",
+      "jinja2-ansible-filters",
+      "packaging",
+      "pathspec",
+      "platformdirs",
+      "plumbum",
+      "pydantic",
+      "pygments",
+      "pyyaml",
+      "questionary"
+    ]
+  },
+  {
+    "package": "cowsay",
+    "category": "nix-lazy-stub",
+    "pypiName": "cowsay",
+    "status": "pure-wheel",
+    "version": "6.1",
+    "url": "https://files.pythonhosted.org/packages/f1/13/63c0a02c44024ee16f664e0b36eefeb22d54e93531630bd99e237986f534/cowsay-6.1-py3-none-any.whl",
+    "sha256": "274b1e6fc1b966d53976333eb90ac94cb07a450a700b455af9fbdf882244b30a",
+    "deps": []
+  },
+  {
+    "package": "crewai",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "crewai",
+    "status": "pure-wheel",
+    "version": "1.15.56",
+    "url": "https://files.pythonhosted.org/packages/f0/32/803da704fcdeff5a48899d9309104ae18e7fff61062f754e418536404790/crewai-1.15.56-py3-none-any.whl",
+    "sha256": "c593a0f90a018b8d9e4e5af2cf155361ca7292e24aadbdda2791cb9ada946a36",
+    "deps": [
+      "cel-python",
+      "click",
+      "crewai-cli",
+      "crewai-core",
+      "httpx",
+      "json-repair",
+      "json5",
+      "lancedb",
+      "openai",
+      "opentelemetry-api",
+      "opentelemetry-sdk",
+      "pydantic",
+      "pydantic-settings",
+      "pyjwt",
+      "python-dotenv",
+      "pyyaml",
+      "qdrant-client",
+      "tomli"
+    ]
+  },
+  {
+    "package": "crystal",
+    "category": "dummy-echo-stub",
+    "pypiName": "crystal",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/64/82/5fd3cf3681159ba0b40d64d3a95353f050be38073ddd07d39e7a4d4e9574/crystal-0.1.0-py3-none-any.whl",
+    "sha256": "8314d65dd6efd840549d20daf937d5b94fb52bdd2aca46da8d5815e21d7d926e",
+    "deps": [
+      "flask",
+      "numpy"
+    ]
+  },
+  {
+    "package": "cscope",
+    "category": "nix-lazy-stub",
+    "pypiName": "cscope",
+    "status": "pure-wheel",
+    "version": "0.0.0",
+    "url": "https://files.pythonhosted.org/packages/87/d6/8408a2f2cf4ee17e48aa45e08ce06402b582903e592ba8a02ead70145343/cscope-0.0.0-py3-none-any.whl",
+    "sha256": "6302e963862086f3fb969ac2d3170ccc58960920a7ab27285dd7055d03f3798d",
+    "deps": []
+  },
+  {
+    "package": "csvkit",
+    "category": "dummy-echo-stub",
+    "pypiName": "csvkit",
+    "status": "pure-wheel",
+    "version": "2.2.0",
+    "url": "https://files.pythonhosted.org/packages/41/76/7ffa26fcd79eb0a51daf73d18481d4d5214685545d27aadc5e76e01d522d/csvkit-2.2.0-py3-none-any.whl",
+    "sha256": "c16660ba1582e26a635577e0a060fb4c95842d07913b46bd642f1a5597ae0176",
+    "deps": [
+      "agate",
+      "agate-dbf",
+      "agate-excel",
+      "agate-sql",
+      "importlib-metadata",
+      "openpyxl",
+      "sqlalchemy",
+      "xlrd"
+    ]
+  },
+  {
+    "package": "cue-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "cue",
+    "status": "pure-wheel",
+    "version": "0.9",
+    "url": "https://files.pythonhosted.org/packages/25/d6/f01799854cc34c503f1c88c397f71f7fee9f1cfb03697e5701b5f348112f/cue-0.9-py3-none-any.whl",
+    "sha256": "01d4f1ba238d750095683d3eff0e3b0bfb2374d466461ec72644b6258dbf16a5",
+    "deps": [
+      "ruamel.yaml",
+      "wheezy.template"
+    ]
+  },
+  {
+    "package": "dagster",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "dagster",
+    "status": "pure-wheel",
+    "version": "1.13.35",
+    "url": "https://files.pythonhosted.org/packages/2f/a0/62dee6c6042e683e588517640117f326a673ff60afd5d55581df0b9eb1f9/dagster-1.13.35-py3-none-any.whl",
+    "sha256": "5df10ddeb46ac356c06a39433b952346e7c22d5bbec4f6a78a9a93f4a47e8ace",
+    "deps": [
+      "alembic",
+      "antlr4-python3-runtime",
+      "click",
+      "coloredlogs",
+      "dagster-pipes",
+      "dagster-shared",
+      "docstring-parser",
+      "filelock",
+      "grpcio",
+      "grpcio-health-checking",
+      "jinja2",
+      "protobuf",
+      "psutil",
+      "python-dotenv",
+      "pytz",
+      "pywin32",
+      "requests",
+      "rich",
+      "six",
+      "sqlalchemy",
+      "structlog",
+      "tabulate",
+      "tomli",
+      "toposort",
+      "tqdm",
+      "tzdata",
+      "universal-pathlib",
+      "watchdog"
+    ]
+  },
+  {
+    "package": "datasette",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "datasette",
+    "status": "pure-wheel",
+    "version": "0.65.7",
+    "url": "https://files.pythonhosted.org/packages/5c/f6/ee8bdb9c1c2022ee732da59c22664fe1fd3d312adb5d2b347206f037df27/datasette-0.65.7-py3-none-any.whl",
+    "sha256": "7c4469c24061be34643e6a807055d3d39969df9484dd8bc16757c1eb1d2a81df",
+    "deps": [
+      "aiofiles",
+      "asgi-csrf",
+      "asgiref",
+      "click",
+      "click-default-group",
+      "flexcache",
+      "flexparser",
+      "httpx",
+      "hupper",
+      "itsdangerous",
+      "janus",
+      "jinja2",
+      "mergedeep",
+      "pip",
+      "platformdirs",
+      "pluggy",
+      "pyyaml",
+      "setuptools",
+      "typing-extensions",
+      "uvicorn"
+    ]
+  },
+  {
+    "package": "ddgr",
+    "category": "nix-lazy-stub",
+    "pypiName": "ddgr",
+    "status": "pure-wheel",
+    "version": "2.3",
+    "url": "https://files.pythonhosted.org/packages/d0/05/ee6df5fc5f853fab1307d3165790f589f3c4961483f845d3c1594c972a92/ddgr-2.3-py3-none-any.whl",
+    "sha256": "94023251814df3102a744e289d2350e4cee37ea6c117636dc21b14a010046a04",
+    "deps": []
+  },
+  {
+    "package": "dispass",
+    "category": "dummy-echo-stub",
+    "pypiName": "DisPass",
+    "status": "pure-wheel",
+    "version": "0.4.0",
+    "url": "https://files.pythonhosted.org/packages/ba/e6/175746590ab216917590edaee8caafeb248c4a7f7cea2de3ecd291b5d829/DisPass-0.4.0-py2.py3-none-any.whl",
+    "sha256": "1a60950afbb4ec4877dc77029995d989945549712bd7b71a0c7ee60740d7dae9",
+    "deps": [
+      "pycommand"
+    ]
+  },
+  {
+    "package": "dnstwist",
+    "category": "dummy-echo-stub",
+    "pypiName": "dnstwist",
+    "status": "pure-wheel",
+    "version": "20250130",
+    "url": "https://files.pythonhosted.org/packages/5e/ce/46904c85804952c8d42c67603e7a14b7bf26f0277fc4ea1fd6048308b82a/dnstwist-20250130-py3-none-any.whl",
+    "sha256": "41dbe883097696b07f293069cf4c88cca52279d7881d90e53017062cece2ce34",
+    "deps": []
+  },
+  {
+    "package": "docker-compose",
+    "category": "nix-lazy-stub",
+    "pypiName": "docker-compose",
+    "status": "pure-wheel",
+    "version": "1.29.2",
+    "url": "https://files.pythonhosted.org/packages/f3/3e/ca05e486d44e38eb495ca60b8ca526b192071717387346ed1031ecf78966/docker_compose-1.29.2-py2.py3-none-any.whl",
+    "sha256": "8d5589373b35c8d3b1c8c1182c6e4a4ff14bffa3dd0b605fcd08f73c94cef809",
+    "deps": [
+      "backports.ssl-match-hostname",
+      "cached-property",
+      "colorama",
+      "distro",
+      "docker",
+      "dockerpty",
+      "docopt",
+      "jsonschema",
+      "python-dotenv",
+      "pyyaml",
+      "requests",
+      "texttable",
+      "websocket-client"
+    ]
+  },
+  {
+    "package": "dotbot",
+    "category": "nix-lazy-stub",
+    "pypiName": "dotbot",
+    "status": "pure-wheel",
+    "version": "1.24.1",
+    "url": "https://files.pythonhosted.org/packages/6f/f3/50612e0c3275ee85f349dd4f3e8d965e5f0a63806280bf07dda247018c43/dotbot-1.24.1-py3-none-any.whl",
+    "sha256": "03236a2bdfa604966b73774430acf056a37155c84247285b6b18caaf24796f4d",
+    "deps": [
+      "pyyaml"
+    ]
+  },
+  {
+    "package": "drill",
+    "category": "dummy-echo-stub",
+    "pypiName": "drill",
+    "status": "pure-wheel",
+    "version": "1.2.0",
+    "url": "https://files.pythonhosted.org/packages/73/6c/2871f4b4ad4dbc2d0fc7078e1b91fbdd2a62b33b9ffe9cba3dc610fd669b/drill-1.2.0-py2.py3-none-any.whl",
+    "sha256": "fb5a1eae68993076d033034dd446a832f2b9757222478c47f0cf129bafe70a74",
+    "deps": []
+  },
+  {
+    "package": "dsniff",
+    "category": "dummy-echo-stub",
+    "pypiName": "dsniff",
+    "status": "pure-wheel",
+    "version": "0.1.5",
+    "url": "https://files.pythonhosted.org/packages/9d/05/03f0b92b49bfb0aef647fc63bb943e5170925d9026594008abf437079627/dsniff-0.1.5-py3-none-any.whl",
+    "sha256": "0adbcb635ac167c022858042d561b23b5ff7ea396fcb70ea68047406a76dd238",
+    "deps": []
+  },
+  {
+    "package": "dua",
+    "category": "nix-lazy-stub",
+    "pypiName": "dua",
+    "status": "pure-wheel",
+    "version": "0.1.2",
+    "url": "https://files.pythonhosted.org/packages/28/b7/9ca94d409b92c933dbf407aeb2d097a00ee78dbd3edb92d049aafd123d95/dua-0.1.2-py3-none-any.whl",
+    "sha256": "0be51fd245645ba6ed2908431844fdc563835599972877c4532aeadd73d27bcd",
+    "deps": [
+      "flask",
+      "requests"
+    ]
+  },
+  {
+    "package": "duf",
+    "category": "nix-lazy-stub",
+    "pypiName": "duf",
+    "status": "pure-wheel",
+    "version": "0.0.14",
+    "url": "https://files.pythonhosted.org/packages/b8/49/532c65826c6546184cd8a153cf5f840b973a4e1793c433c1584e42da54d7/duf-0.0.14-py3-none-any.whl",
+    "sha256": "9dc946caf6147849d908ec1276e3297b777aabe9d9fc32c19443745f34f24c0c",
+    "deps": [
+      "click",
+      "deepmerge",
+      "fans",
+      "fansauth",
+      "fastapi",
+      "pytz",
+      "pyyaml",
+      "requests",
+      "uvicorn"
+    ]
+  },
+  {
+    "package": "dvc",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "dvc",
+    "status": "pure-wheel",
+    "version": "3.68.0",
+    "url": "https://files.pythonhosted.org/packages/93/d9/205b884f90d4e1a97a0ebd2af2fd27007fe711798d97ef8fb7d8c20d757a/dvc-3.68.0-py3-none-any.whl",
+    "sha256": "ff03aba043832c2f19710e40564b64d8a9b6544194a95973163ca88735f1bfd2",
+    "deps": [
+      "attrs",
+      "celery",
+      "colorama",
+      "configobj",
+      "distro",
+      "dpath",
+      "dulwich",
+      "dvc-data",
+      "dvc-http",
+      "dvc-objects",
+      "dvc-render",
+      "dvc-studio-client",
+      "dvc-task",
+      "flatten-dict",
+      "flufl.lock",
+      "fsspec",
+      "funcy",
+      "grandalf",
+      "gto",
+      "hydra-core",
+      "iterative-telemetry",
+      "kombu",
+      "networkx",
+      "omegaconf",
+      "packaging",
+      "pathspec",
+      "platformdirs",
+      "psutil",
+      "pydot",
+      "pygtrie",
+      "pyparsing",
+      "requests",
+      "rich",
+      "ruamel.yaml",
+      "scmrepo",
+      "shortuuid",
+      "shtab",
+      "tabulate",
+      "tomlkit",
+      "tqdm",
+      "voluptuous",
+      "zc.lockfile"
+    ]
+  },
+  {
+    "package": "entr",
+    "category": "nix-lazy-stub",
+    "pypiName": "entr",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/e3/b0/ded930fbec056d227abba7886d394ccd79ada0696379f6f57a35c333fcaa/entr-0.0.1-py3-none-any.whl",
+    "sha256": "e045ef74c1cbac04401df4efc28d692e1251ef4c5ae7b004d4b73c08322469fd",
+    "deps": []
+  },
+  {
+    "package": "envoy",
+    "category": "dummy-echo-stub",
+    "pypiName": "envoy",
+    "status": "pure-wheel",
+    "version": "0.0.3",
+    "url": "https://files.pythonhosted.org/packages/36/71/b6ca37dd6bfe6ec851ee385e824fd4e459f2744caa2b8e7533555dcdeb8b/envoy-0.0.3-py2.py3-none-any.whl",
+    "sha256": "789d274f8bc00401848678c0ee18199c1a57901749ed6b1a03a3ea53ec72ceef",
+    "deps": []
+  },
+  {
+    "package": "fastmcp",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "fastmcp",
+    "status": "pure-wheel",
+    "version": "4.2.12",
+    "url": "https://files.pythonhosted.org/packages/1e/e5/6da6848647633470f66591181f09f3f630adffbd084f06363af35b4e4c74/fastmcp-4.2.12-py3-none-any.whl",
+    "sha256": "677b729a200c7fa68a3f5de3acd807dbbeec01c209706a291a72ef6747507de1",
+    "deps": [
+      "fastmcp-slim"
+    ]
+  },
+  {
+    "package": "fierce",
+    "category": "dummy-echo-stub",
+    "pypiName": "fierce",
+    "status": "pure-wheel",
+    "version": "1.6.0",
+    "url": "https://files.pythonhosted.org/packages/d7/8a/93e8aa8bf6ed5573b2daf269365bf3ef411f576f4c424a359b4a43a6c844/fierce-1.6.0-py3-none-any.whl",
+    "sha256": "76d8f5072d0af300fd4436eca0caeb37fd58c0cedbf0f00828d644c507e33b39",
+    "deps": [
+      "dnspython"
+    ]
+  },
+  {
+    "package": "filebrowser",
+    "category": "nix-lazy-stub",
+    "pypiName": "filebrowser",
+    "status": "pure-wheel",
+    "version": "1.2.0",
+    "url": "https://files.pythonhosted.org/packages/6d/9d/401ca49111f61ce93dec9a45467c67be40d67a2ae2435e50f642639b13b9/filebrowser-1.2.0-py3-none-any.whl",
+    "sha256": "7edc34f1ed73ea9c20222c04f527b66ffeb61bcfb2aaa097cf6fa8b6ea307f7c",
+    "deps": [
+      "flask"
+    ]
+  },
+  {
+    "package": "fio",
+    "category": "dummy-echo-stub",
+    "pypiName": "fio",
+    "status": "pure-wheel",
+    "version": "0.0.6",
+    "url": "https://files.pythonhosted.org/packages/b8/c9/af34a5c30e4feb5256cc5b4451280d724d4d6bcf51a8309923365752ceb7/fio-0.0.6-py3-none-any.whl",
+    "sha256": "8ec7c94a0a719f406991cf551680d0cceb82bab25664598e82f5dff1232675d2",
+    "deps": []
+  },
+  {
+    "package": "flake8",
+    "category": "dummy-echo-stub",
+    "pypiName": "flake8",
+    "status": "pure-wheel",
+    "version": "7.5.0",
+    "url": "https://files.pythonhosted.org/packages/5d/57/a3adc5f380f50ef3d01014cb9d3b8c17b25de9b89def20d559def4fc3c4e/flake8-7.5.0-py2.py3-none-any.whl",
+    "sha256": "637ea1a443a78ed6ee461725cdf71ca93bc5cde0abf25436dbebdc3880b4e078",
+    "deps": [
+      "mccabe",
+      "pycodestyle",
+      "pyflakes"
+    ]
+  },
+  {
+    "package": "flyway",
+    "category": "nix-lazy-stub",
+    "pypiName": "flyway",
+    "status": "pure-wheel",
+    "version": "0.2.0",
+    "url": "https://files.pythonhosted.org/packages/1b/d2/47ef866974ffd26c1415b34426a7046321f3ddd6e1cdaf730c65686000c4/flyway-0.2.0-py3-none-any.whl",
+    "sha256": "477da4bfad26a4cdc4d329a87f0df4eaa663818dc80cc509a2e4d0281addde98",
+    "deps": []
+  },
+  {
+    "package": "fortune",
+    "category": "nix-lazy-stub",
+    "pypiName": "fortune",
+    "status": "pure-wheel",
+    "version": "1.1.1",
+    "url": "https://files.pythonhosted.org/packages/ad/48/9e4b4bba762eb059601fbfece3cc0cfef87d2688d1dddb91d0c361ad682f/fortune-1.1.1-py2.py3-none-any.whl",
+    "sha256": "67cf3dae7bc9685af98dfb4476878018598664e65ffe1aad0d359ec0dc92d058",
+    "deps": [
+      "grizzled-python"
+    ]
+  },
+  {
+    "package": "fping",
+    "category": "nix-lazy-stub",
+    "pypiName": "fping",
+    "status": "pure-wheel",
+    "version": "0.0.1a2",
+    "url": "https://files.pythonhosted.org/packages/96/f9/793d36fbe45bb54dfa05953fdda3c7fac9a66e05a764a52d57584529891a/fping-0.0.1a2-py2-none-any.whl",
+    "sha256": "4f2a905a68df06c89f932e0b59011f1fd9614de470ffc141d9188a5be96268ef",
+    "deps": []
+  },
+  {
+    "package": "fswatch",
+    "category": "nix-lazy-stub",
+    "pypiName": "fswatch",
+    "status": "pure-wheel",
+    "version": "0.1.1",
+    "url": "https://files.pythonhosted.org/packages/cb/44/771c610f146d00e97d0a2b1cdf3418fa68a65a4e44c2e784378b639d8232/fswatch-0.1.1-py3-none-any.whl",
+    "sha256": "cd2aa0f7b7d29d30c874b42a5e22f2e0057046fd313ba1e1b8347529922d1d9d",
+    "deps": []
+  },
+  {
+    "package": "fuse-overlayfs",
+    "category": "dummy-echo-stub",
+    "pypiName": "fuse-overlayfs",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/23/fb/21372ee1d295995449d288938afbc746e7d63fb11609b64b7f96cbd03dd8/fuse_overlayfs-0.1.0-py3-none-any.whl",
+    "sha256": "80a897e4c750bf53ce2031bf5ba2c19f36da03c5f6189efc0788a91b29700b4e",
+    "deps": [
+      "attrs",
+      "mntfinder"
+    ]
+  },
+  {
+    "package": "gdu",
+    "category": "nix-lazy-stub",
+    "pypiName": "GDU",
+    "status": "pure-wheel",
+    "version": "0.1",
+    "url": "https://files.pythonhosted.org/packages/5c/86/411978a5f2fc345e9fc7cf42e18efbcc034ca58e206e5141c882450efee3/GDU-0.1-py3-none-any.whl",
+    "sha256": "c34e9cde7632173843ef78edbc4080306633a5bb662f6209e313b0e12ee29cc5",
+    "deps": [
+      "numpy",
+      "oauth2client",
+      "pydrive2",
+      "pyzmq"
+    ]
+  },
+  {
+    "package": "ghc",
+    "category": "dummy-echo-stub",
+    "pypiName": "ghc",
+    "status": "pure-wheel",
+    "version": "0.2.0",
+    "url": "https://files.pythonhosted.org/packages/55/25/fefe960df5012a73b793f67809bb3c102b4bf77604c423d5d65368786c13/ghc-0.2.0-py3-none-any.whl",
+    "sha256": "0dd502b740760c648a3bf4a82d67457662a64bf19849ca592aa7e6fa980c2b3c",
+    "deps": [
+      "jinja2",
+      "requests"
+    ]
+  },
+  {
+    "package": "git-filter-repo",
+    "category": "nix-lazy-stub",
+    "pypiName": "git-filter-repo",
+    "status": "pure-wheel",
+    "version": "2.47.0",
+    "url": "https://files.pythonhosted.org/packages/60/60/d3943f0880ebcb7e0bdf79254d10dddd39c7b656eeecae32b8806ff66dec/git_filter_repo-2.47.0-py3-none-any.whl",
+    "sha256": "2cd04929b9024e83e65db571cbe36aec65ead0cb5f9ec5abe42158654af5ad83",
+    "deps": []
+  },
+  {
+    "package": "gitui",
+    "category": "nix-lazy-stub",
+    "pypiName": "gitui",
+    "status": "pure-wheel",
+    "version": "1.0.0",
+    "url": "https://files.pythonhosted.org/packages/9f/6d/1716c4ae3706e590eb13a836c0caab06f88ed692480f8300a059f22b05ef/gitui-1.0.0-py3-none-any.whl",
+    "sha256": "c6853ac4d93c9374f23debfcefeff2145acb33bcd2c1ed88f9d49ad2c5d52c3e",
+    "deps": [
+      "click",
+      "flask",
+      "gitpython",
+      "pyqtgraph",
+      "pyside6",
+      "python-dateutil",
+      "rich",
+      "watchdog"
+    ]
+  },
+  {
+    "package": "glance",
+    "category": "dummy-echo-stub",
+    "pypiName": "glance",
+    "status": "pure-wheel",
+    "version": "33.0.0",
+    "url": "https://files.pythonhosted.org/packages/ee/93/72f90fa6604dea0e8d9280cd5657b19ca1951ea10ea5ce823164da5d1966/glance-33.0.0-py3-none-any.whl",
+    "sha256": "680091845b2fb8e395926a6760f82b569facb6fd0521a0cfaa0fa2bc014d3701",
+    "deps": [
+      "alembic",
+      "castellan",
+      "cryptography",
+      "cursive",
+      "debtcollector",
+      "defusedxml",
+      "glance-store",
+      "httplib2",
+      "jsonschema",
+      "keystoneauth1",
+      "keystonemiddleware",
+      "oslo.concurrency",
+      "oslo.config",
+      "oslo.context",
+      "oslo.db",
+      "oslo.i18n",
+      "oslo.limit",
+      "oslo.log",
+      "oslo.messaging",
+      "oslo.middleware",
+      "oslo.policy",
+      "oslo.reports",
+      "oslo.service",
+      "oslo.upgradecheck",
+      "oslo.utils",
+      "osprofiler",
+      "paste",
+      "pastedeploy",
+      "pbr",
+      "prettytable",
+      "python-keystoneclient",
+      "requests",
+      "routes",
+      "sqlalchemy",
+      "stevedore",
+      "taskflow",
+      "webob",
+      "wsme"
+    ]
+  },
+  {
+    "package": "glances",
+    "category": "nix-lazy-stub",
+    "pypiName": "Glances",
+    "status": "pure-wheel",
+    "version": "5.0.1",
+    "url": "https://files.pythonhosted.org/packages/9e/84/ed011d0606886ee5f815f8ec20cdb4ec5b233c7985c68984828b9623aaf6/glances-5.0.1-py3-none-any.whl",
+    "sha256": "6fe1ff8ab054257d70b13e631fca43cde4238597b8d4e176f94af81c7ce84d15",
+    "deps": [
+      "jinja2",
+      "psutil",
+      "requests",
+      "shtab",
+      "windows-curses"
+    ]
+  },
+  {
+    "package": "gopass",
+    "category": "nix-lazy-stub",
+    "pypiName": "gopass",
+    "status": "pure-wheel",
+    "version": "0.1.3",
+    "url": "https://files.pythonhosted.org/packages/c0/83/54f3f2fb5079d5e8bafbf64ae3e013f10055920ff77e08fee87c405a718f/gopass-0.1.3-py3-none-any.whl",
+    "sha256": "3bd38a0772af6944a3638526c61068c94b6afbba50c300b4448008f4cd9ec9ba",
+    "deps": []
+  },
+  {
+    "package": "gradio",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "gradio",
+    "status": "pure-wheel",
+    "version": "6.34.0",
+    "url": "https://files.pythonhosted.org/packages/b0/68/8d7c3fb68ff273118130291303433128f40a15b6d98d3d3690f43193370a/gradio-6.34.0-py3-none-any.whl",
+    "sha256": "719c6b86ea8368e1dd915d28cea7fee6d476a29bd11b976123eeb5dda681877e",
+    "deps": [
+      "anyio",
+      "audioop-lts",
+      "brotli",
+      "fastapi",
+      "gradio-client",
+      "groovy",
+      "hf-gradio",
+      "httpx",
+      "huggingface-hub",
+      "jinja2",
+      "markupsafe",
+      "meteorjson",
+      "numpy",
+      "packaging",
+      "pandas",
+      "pillow",
+      "pydantic",
+      "pydub",
+      "python-multipart",
+      "pytz",
+      "pyyaml",
+      "safehttpx",
+      "semantic-version",
+      "starlette",
+      "tomlkit",
+      "typer",
+      "typing-extensions",
+      "uvicorn"
+    ]
+  },
+  {
+    "package": "graphviz",
+    "category": "dummy-echo-stub",
+    "pypiName": "graphviz",
+    "status": "pure-wheel",
+    "version": "0.21",
+    "url": "https://files.pythonhosted.org/packages/91/4c/e0ce1ef95d4000ebc1c11801f9b944fa5910ecc15b5e351865763d8657f8/graphviz-0.21-py3-none-any.whl",
+    "sha256": "54f33de9f4f911d7e84e4191749cac8cc5653f815b06738c54db9a15ab8b1e42",
+    "deps": []
+  },
+  {
+    "package": "gsl",
+    "category": "dummy-echo-stub",
+    "pypiName": "gsl",
+    "status": "pure-wheel",
+    "version": "0.0.3",
+    "url": "https://files.pythonhosted.org/packages/ee/1e/14d4c4657bc7130b900c65033861ee0db508d2d9206f4223f5da7c855acc/gsl-0.0.3-py3-none-any.whl",
+    "sha256": "081c77375bf65cb759a3e5129275b8806be18648452f50f7c420f40dac60529a",
+    "deps": []
+  },
+  {
+    "package": "hatch",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "hatch",
+    "status": "pure-wheel",
+    "version": "1.18.2",
+    "url": "https://files.pythonhosted.org/packages/92/b9/6b281cc90e60a095d16a990a3c54d18dfb2e39772e4c5d657e4950b9974d/hatch-1.18.2-py3-none-any.whl",
+    "sha256": "3991c741a2746d1e62345c403cb1f873a58d9c38fd25e3c3ad740437014f56b4",
+    "deps": [
+      "backports-zstd",
+      "click",
+      "distro",
+      "hatchling",
+      "httpx2",
+      "hyperlink",
+      "keyring",
+      "packaging",
+      "pexpect",
+      "platformdirs",
+      "pyproject-hooks",
+      "python-discovery",
+      "rich",
+      "shellingham",
+      "tomli-w",
+      "tomlkit",
+      "userpath",
+      "uv",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "helix",
+    "category": "nix-lazy-stub",
+    "pypiName": "helix",
+    "status": "pure-wheel",
+    "version": "1.2.0",
+    "url": "https://files.pythonhosted.org/packages/ee/1e/08d075d13416807a8eeb59025a8e2e7c685028085660a6bc1d4aa8bc603f/helix-1.2.0-py3-none-any.whl",
+    "sha256": "9715b6e3a1751d692fd2e2d1ec06fb8652d87ebb743e4d99b4c72018998d76d2",
+    "deps": [
+      "filemagic"
+    ]
+  },
+  {
+    "package": "hping",
+    "category": "nix-lazy-stub",
+    "pypiName": "hping",
+    "status": "pure-wheel",
+    "version": "0.8.0",
+    "url": "https://files.pythonhosted.org/packages/81/52/f0e754eada7251d46863f81c669981fd1d2b4c3e628fad526381a1c9480f/hping-0.8.0-py3-none-any.whl",
+    "sha256": "793b8c7b687c5268cf4cdcc4f0514be792bf3a9195e2e4d80aa88500a0441846",
+    "deps": [
+      "httpx"
+    ]
+  },
+  {
+    "package": "httpie",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "httpie",
+    "status": "pure-wheel",
+    "version": "3.2.4",
+    "url": "https://files.pythonhosted.org/packages/03/b6/39bcf01e1185882f34bc9fb77d1fb4a27911a55f60ab407de34abc8a2347/httpie-3.2.4-py3-none-any.whl",
+    "sha256": "4bd0435cc4b9bca59501bc65089de96f3e93b393803f32a81951db62050ebf0b",
+    "deps": [
+      "charset-normalizer",
+      "colorama",
+      "defusedxml",
+      "importlib-metadata",
+      "multidict",
+      "pip",
+      "pygments",
+      "requests",
+      "requests-toolbelt",
+      "rich",
+      "setuptools"
+    ]
+  },
+  {
+    "package": "httpstat",
+    "category": "dummy-echo-stub",
+    "pypiName": "httpstat",
+    "status": "pure-wheel",
+    "version": "2.0.0",
+    "url": "https://files.pythonhosted.org/packages/7a/02/d51394d55e438da535743ed0650fa81dc23d2c8b86cc18a5ecb3199d4c32/httpstat-2.0.0-py3-none-any.whl",
+    "sha256": "37fcac6888dde9d34e99d5d486cb50225c8359daad931c36f1eb92838893f89c",
+    "deps": []
+  },
+  {
+    "package": "hub",
+    "category": "nix-lazy-stub",
+    "pypiName": "hub",
+    "status": "pure-wheel",
+    "version": "3.0.1",
+    "url": "https://files.pythonhosted.org/packages/0f/47/905299fe66638cd82769ad87ac4d124842cea79fc69b884a5d7b9bd9d130/hub-3.0.1-py3-none-any.whl",
+    "sha256": "16d20fbf44700b438dc372d697ee683f0d7c58b178ad01d2daf81efe88bc692d",
+    "deps": [
+      "deeplake"
+    ]
+  },
+  {
+    "package": "huggingface-cli",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "huggingface",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/f4/8c/e61fbc39c0a37140e1d4941c4af29e2d53bacf9f4559e3de24d8f4e484f0/huggingface-0.0.1-py3-none-any.whl",
+    "sha256": "98a3409537557cd2fd768997ef94cab08529f86c5e106e6d54bbabdd5ee03910",
+    "deps": []
+  },
+  {
+    "package": "hyperfine",
+    "category": "dummy-echo-stub",
+    "pypiName": "hyperfine",
+    "status": "pure-wheel",
+    "version": "0.1.3",
+    "url": "https://files.pythonhosted.org/packages/58/c2/ae60d19e9d787e8cdc87e277377f800f02b102af98ddb48c215b15199479/hyperfine-0.1.3-py3-none-any.whl",
+    "sha256": "03ca1f7e584edfadf48671f0c3a14c2e250583ab4220fdcbecf70332deed7761",
+    "deps": [
+      "iminuit",
+      "jax",
+      "joblib",
+      "numpy",
+      "pandas",
+      "scipy"
+    ]
+  },
+  {
+    "package": "innernet",
+    "category": "dummy-echo-stub",
+    "pypiName": "innernet",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/c3/7f/bda55d4781e0d5c89fb757ff95901f9cd38c3e6f011bfebb56b8d81ddfa1/innernet-0.1.0-py3-none-any.whl",
+    "sha256": "a861aa626011a063a403306e641ff4cd57638f7330a4724fabf633529d66425b",
+    "deps": []
+  },
+  {
+    "package": "invoke",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "invoke",
+    "status": "pure-wheel",
+    "version": "3.0.4",
+    "url": "https://files.pythonhosted.org/packages/78/5a/7a30f72a1d9a85fc90c9881edb149463f0b19dcf7904e256e7feb2e532d5/invoke-3.0.4-py3-none-any.whl",
+    "sha256": "cc0ccc3e4a49f14532a0ae27a37ce0fbfdf0589e6e4124c525b154e7fbd4b6ce",
+    "deps": []
+  },
+  {
+    "package": "ipython",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "ipython",
+    "status": "pure-wheel",
+    "version": "9.19.1",
+    "url": "https://files.pythonhosted.org/packages/06/1f/e56e6060d8607af0ef806d026914dd8e9ba77c8abd633eef94ce6d9eb529/ipython-9.19.1-py3-none-any.whl",
+    "sha256": "06158707d8bb83f0bb0f03cc358de185dcf2fe99187bbce03e9971c22616a7c5",
+    "deps": [
+      "colorama",
+      "ipython-pygments-lexers",
+      "jedi",
+      "matplotlib-inline",
+      "pexpect",
+      "prompt-toolkit",
+      "psutil",
+      "pygments",
+      "stack-data",
+      "traitlets",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "iredis",
+    "category": "dummy-echo-stub",
+    "pypiName": "iredis",
+    "status": "pure-wheel",
+    "version": "1.16.1",
+    "url": "https://files.pythonhosted.org/packages/85/69/428c6f8c42d324e7d0d1d6e243577b2db6c5695d343ed0d84e7c4dd614cb/iredis-1.16.1-py3-none-any.whl",
+    "sha256": "8c3546e4708e6004b4ccc2b61d588ea68ffcb883cb53b16de443b2f81fb8a5e4",
+    "deps": [
+      "click",
+      "configobj",
+      "mistune",
+      "packaging",
+      "prompt-toolkit",
+      "pygments",
+      "python-dateutil",
+      "redis"
+    ]
+  },
+  {
+    "package": "isort",
+    "category": "dummy-echo-stub",
+    "pypiName": "isort",
+    "status": "pure-wheel",
+    "version": "9.0.2",
+    "url": "https://files.pythonhosted.org/packages/8b/c9/0849e74b868ef10312eecfc24278710e97dd14bc49c1df629d7df142d318/isort-9.0.2-py3-none-any.whl",
+    "sha256": "6c29deeb39698a8717823b7f75b2ac58c5e8ab8dcf6cf31205a72a6617fb454e",
+    "deps": [
+      "mypy-extensions"
+    ]
+  },
+  {
+    "package": "janet",
+    "category": "dummy-echo-stub",
+    "pypiName": "janet",
+    "status": "pure-wheel",
+    "version": "0.2.1",
+    "url": "https://files.pythonhosted.org/packages/de/86/822f965618a5479ec4bb0ef584ef75fde07e60a9c51ce7925e8aa1e321f2/janet-0.2.1-py3-none-any.whl",
+    "sha256": "0cb1d8ea2c85cec20872a540fa7d5fabe4aba3bd1117e1e9019cd08d4e07e6a0",
+    "deps": [
+      "apscheduler",
+      "bs4",
+      "colorama",
+      "pyfiglet"
+    ]
+  },
+  {
+    "package": "jc",
+    "category": "nix-lazy-stub",
+    "pypiName": "jc",
+    "status": "pure-wheel",
+    "version": "1.27.1",
+    "url": "https://files.pythonhosted.org/packages/63/1f/2f1f397d193efbcbcbf9971d61c2cb83367c81005471a73fa2e3a40b8a04/jc-1.27.1-py3-none-any.whl",
+    "sha256": "75ff63273f2e7b8db69190d2f0f9d722f030976a973e971549abb452afe49bed",
+    "deps": [
+      "pygments",
+      "ruamel.yaml",
+      "xmltodict"
+    ]
+  },
+  {
+    "package": "jed",
+    "category": "nix-lazy-stub",
+    "pypiName": "jed",
+    "status": "pure-wheel",
+    "version": "0.0.3",
+    "url": "https://files.pythonhosted.org/packages/15/38/4b52d0b62521ce7295174614db83f7fce8a1cd5befed2f04cf8f7962c0ab/jed-0.0.3-py3-none-any.whl",
+    "sha256": "40d7ded7e6aae626d9d45b0b5c107ee945d016f407919487aee969490a0496c2",
+    "deps": []
+  },
+  {
+    "package": "jj",
+    "category": "nix-lazy-stub",
+    "pypiName": "jj",
+    "status": "pure-wheel",
+    "version": "2.14.1",
+    "url": "https://files.pythonhosted.org/packages/c1/5b/8fb43aad7afccba5592b8f4a12acda5aacce8d69f6466bdee486f9ed5d3f/jj-2.14.1-py3-none-any.whl",
+    "sha256": "2089e697ad4b9efbd14a5492d8e4629848f4f03f75ef2b8c82b7e00ce44cdce5",
+    "deps": [
+      "aiohttp",
+      "multidict",
+      "packed",
+      "rtry",
+      "undecorated"
+    ]
+  },
+  {
+    "package": "jo",
+    "category": "nix-lazy-stub",
+    "pypiName": "jo",
+    "status": "pure-wheel",
+    "version": "0.0.8",
+    "url": "https://files.pythonhosted.org/packages/74/c3/b6a780e915d4141d4c6a013ea5e4fb7133fd1c6af650247f85e7892d759e/jo-0.0.8-py3-none-any.whl",
+    "sha256": "dc7bbea3b69db8a2872de1ce8ca442af8568766e258841c67f19f45a718439c3",
+    "deps": [
+      "numpy",
+      "pandas"
+    ]
+  },
+  {
+    "package": "john",
+    "category": "dummy-echo-stub",
+    "pypiName": "john",
+    "status": "pure-wheel",
+    "version": "0.1.6",
+    "url": "https://files.pythonhosted.org/packages/b7/e7/8d27df1f4d37eb55dd06e3d839f5571ca03cd47e59130b470c88257141d2/john-0.1.6-py3-none-any.whl",
+    "sha256": "974a0d9df24a714c14beb64fc7eefbd743d16f3a9330450ecf7e2a05293d73db",
+    "deps": []
+  },
+  {
+    "package": "jrnl",
+    "category": "nix-lazy-stub",
+    "pypiName": "jrnl",
+    "status": "pure-wheel",
+    "version": "4.6",
+    "url": "https://files.pythonhosted.org/packages/69/e8/dca5bc9903c5f7f8da197f597eb68c8033e57a5ea099f4ae96be25733ccf/jrnl-4.6-py3-none-any.whl",
+    "sha256": "49bcac7395083a7ba5a04f018ee79d1200148cee1979297b9b0f6e51058b1e50",
+    "deps": [
+      "colorama",
+      "cryptography",
+      "keyring",
+      "parsedatetime",
+      "python-dateutil",
+      "pyxdg",
+      "rich",
+      "ruamel.yaml",
+      "ruamel.yaml.clib",
+      "tzlocal"
+    ]
+  },
+  {
+    "package": "julia",
+    "category": "nix-lazy-stub",
+    "pypiName": "julia",
+    "status": "pure-wheel",
+    "version": "0.6.2",
+    "url": "https://files.pythonhosted.org/packages/82/af/2e9a1a996f32b34249582392bb419cf8983b627a1d31412acbe9d6dea5b0/julia-0.6.2-py2.py3-none-any.whl",
+    "sha256": "90752f71376fdb9919439d20496c2dab24486dfa4fe8a831d6dd14a1bcbc04d1",
+    "deps": []
+  },
+  {
+    "package": "jupyterlab",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "jupyterlab",
+    "status": "pure-wheel",
+    "version": "4.7.0",
+    "url": "https://files.pythonhosted.org/packages/5a/6c/0d41e03cfe2040eacdab390a7218a4d4e010c942ca67189be93cdec8b6bf/jupyterlab-4.7.0-py3-none-any.whl",
+    "sha256": "90370f33a822029fb5729f40a392883088b416cad3ad4611f44893b87cd20f39",
+    "deps": [
+      "async-lru",
+      "httpx2",
+      "ipykernel",
+      "jinja2",
+      "jupyter-builder",
+      "jupyter-core",
+      "jupyter-lsp",
+      "jupyter-server",
+      "jupyterlab-server",
+      "notebook-shim",
+      "packaging",
+      "tornado",
+      "traitlets",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "just",
+    "category": "nix-lazy-stub",
+    "pypiName": "just",
+    "status": "pure-wheel",
+    "version": "0.8.165",
+    "url": "https://files.pythonhosted.org/packages/4c/cc/cf733208538c5ea24d2f54ccae769b52a3e46b4c8cadfe7f41b721a9bd40/just-0.8.165-py3-none-any.whl",
+    "sha256": "bf7d813fdeb2679a4d70c067afe8b0158c63b0781cb2a09efd296c44c27b8562",
+    "deps": [
+      "ciso8601",
+      "glob2",
+      "lxml",
+      "orjson",
+      "pyyaml",
+      "requests",
+      "requests-viewer"
+    ]
+  },
+  {
+    "package": "kedro",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "kedro",
+    "status": "pure-wheel",
+    "version": "1.9.0",
+    "url": "https://files.pythonhosted.org/packages/5b/24/98396d2c591d2e8bcf29453105b210842ab81efa174eeaac3a6f926e981e/kedro-1.9.0-py3-none-any.whl",
+    "sha256": "d11dc7df85b1680d00309562e5bfb7c3ee1ba27d45cdaef92cb9edae07aa6e3d",
+    "deps": [
+      "attrs",
+      "build",
+      "click",
+      "cookiecutter",
+      "dynaconf",
+      "fsspec",
+      "gitpython",
+      "kedro-telemetry",
+      "more-itertools",
+      "omegaconf",
+      "parse",
+      "pluggy",
+      "pyyaml",
+      "rich",
+      "tomli-w",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "keydb",
+    "category": "nix-lazy-stub",
+    "pypiName": "keydb",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/bd/33/de98cf17c7be1682e9f3e9ff290e47933ec2b51afe4023f435324c24d754/keydb-0.0.1-py3-none-any.whl",
+    "sha256": "e03832a427bf09bae02d5ebc99d516d99a5553548df443c78a4790fb36726a2d",
+    "deps": [
+      "redis"
+    ]
+  },
+  {
+    "package": "khal",
+    "category": "nix-lazy-stub",
+    "pypiName": "khal",
+    "status": "pure-wheel",
+    "version": "0.14.1",
+    "url": "https://files.pythonhosted.org/packages/00/0d/f9e21a822e01324b46b7ced1076f75cadd9217d84b1e3cc6317ac8d1ea17/khal-0.14.1-py3-none-any.whl",
+    "sha256": "14288803d0937dbf477defcd487004039bff7c4641b3b9f7b331b1768bdc2399",
+    "deps": [
+      "click",
+      "click-log",
+      "configobj",
+      "icalendar",
+      "python-dateutil",
+      "pytz",
+      "pyxdg",
+      "tzlocal",
+      "urwid"
+    ]
+  },
+  {
+    "package": "ko",
+    "category": "nix-lazy-stub",
+    "pypiName": "ko",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/16/66/75e9048e491b36ea79b3493c07af77bf3cb3475b3d87e2b60cc0c61c5efa/ko-0.0.1-py3-none-any.whl",
+    "sha256": "427c379865717166b11b78afd1cf8cdefa2d268afaecd0c3c00d2ed5dadeebae",
+    "deps": []
+  },
+  {
+    "package": "ksh",
+    "category": "nix-lazy-stub",
+    "pypiName": "ksh",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/7e/6d/42bdf268abb3ef55d7c524c0a4ffea84c5922205e4c7ecda54c244765912/ksh-0.1.0-py2.py3-none-any.whl",
+    "sha256": "8978d2449746f6b5c47dbf1d8d4009c05e89ce3c42c78f1f25c5dd383d7629a6",
+    "deps": [
+      "click",
+      "fuzzyfinder",
+      "kubernetes",
+      "prompt-toolkit",
+      "pygments"
+    ]
+  },
+  {
+    "package": "kustomize",
+    "category": "dummy-echo-stub",
+    "pypiName": "kustomize",
+    "status": "pure-wheel",
+    "version": "0.6.0",
+    "url": "https://files.pythonhosted.org/packages/77/53/a50ddd71075b9fb3803772fbe9b72db3d734a4e7f8056e968f4c150f0ab3/kustomize-0.6.0-py3-none-any.whl",
+    "sha256": "d63da5e4461d369d16dccb1e4754f2aefe17d506ec0a19aac6ead0924638ced9",
+    "deps": []
+  },
+  {
+    "package": "langgraph",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "langgraph",
+    "status": "pure-wheel",
+    "version": "1.3.6",
+    "url": "https://files.pythonhosted.org/packages/9f/99/5017f6757974ebedb130f564814ce21e8daf083279e1ead445b707519eff/langgraph-1.3.6-py3-none-any.whl",
+    "sha256": "08916aa216b6da82669f1e4d733633ab32248398696c43eb60a0148c175b03d7",
+    "deps": [
+      "langchain-core",
+      "langgraph-checkpoint",
+      "langgraph-prebuilt",
+      "langgraph-sdk",
+      "pydantic",
+      "xxhash"
+    ]
+  },
+  {
+    "package": "ledger",
+    "category": "nix-lazy-stub",
+    "pypiName": "ledger",
+    "status": "pure-wheel",
+    "version": "1.0.1",
+    "url": "https://files.pythonhosted.org/packages/e3/b2/8eb6db0c63890403d109bf566eb92b3fa01a20814f24239da39b04e8e901/ledger-1.0.1-py3-none-any.whl",
+    "sha256": "3ea32985c1b3ae9fe5c409cf0d95644cfb7e7500281ae8f28642a0c7fcb937b3",
+    "deps": []
+  },
+  {
+    "package": "lego",
+    "category": "nix-lazy-stub",
+    "pypiName": "Lego",
+    "status": "pure-wheel",
+    "version": "0.1.3",
+    "url": "https://files.pythonhosted.org/packages/b6/e8/f5968a4d412efdf182fa708b26b551ba8acaaf2aa265ec6d179eba9970c2/Lego-0.1.3-py2.py3-none-any.whl",
+    "sha256": "3453bc69f4e19d53840ebaf76786ed2ac63bb84792bdbf3e4fa7da801aa606e9",
+    "deps": []
+  },
+  {
+    "package": "lf",
+    "category": "nix-lazy-stub",
+    "pypiName": "lf",
+    "status": "pure-wheel",
+    "version": "0.1.9",
+    "url": "https://files.pythonhosted.org/packages/df/16/52ade9df22786d15b23d53ab636de2d41297db6ff4ce2b3509c4b5843784/lf-0.1.9-py3-none-any.whl",
+    "sha256": "0ff6712a6164fc8156917c0cf639d0d2914096919d407b002d118721a3cbae37",
+    "deps": [
+      "datetime",
+      "geographiclib",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "pysolar",
+      "scikit-learn",
+      "scipy"
+    ]
+  },
+  {
+    "package": "linkchecker",
+    "category": "dummy-echo-stub",
+    "pypiName": "LinkChecker",
+    "status": "pure-wheel",
+    "version": "10.6.0",
+    "url": "https://files.pythonhosted.org/packages/d2/07/ff8a29330fa35483a19221fd89e102e7ebf700acda8f0ba0b66ef14bcd48/LinkChecker-10.6.0-py3-none-any.whl",
+    "sha256": "5268587ed0b0f7e7521b75905128c96856f30f67dad49f66e2c963bc174ca92d",
+    "deps": [
+      "beautifulsoup4",
+      "dnspython",
+      "requests"
+    ]
+  },
+  {
+    "package": "liquibase",
+    "category": "nix-lazy-stub",
+    "pypiName": "liquibase",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/5c/da/179bf73be864ac4a83d104b984eb0d762bdcd42906e03c2b4094117929e4/liquibase-0.1.0-py3-none-any.whl",
+    "sha256": "bb7e447647593a318cbc504fb582edac30366cc8ad9617a76263f4aaed348b46",
+    "deps": []
+  },
+  {
+    "package": "llm",
+    "category": "dummy-echo-stub",
+    "pypiName": "llm",
+    "status": "pure-wheel",
+    "version": "0.38",
+    "url": "https://files.pythonhosted.org/packages/14/e7/39db64b0a6546a9348f17fcc59363e90bf3ddcc0766dec7f440909be7ac9/llm-0.38-py3-none-any.whl",
+    "sha256": "f146e8c29fe3e3574e0a4413009296a92409865cd8b32a6aaaf6b730ca24bc9d",
+    "deps": [
+      "click",
+      "click-default-group",
+      "condense-json",
+      "httpx2",
+      "openai",
+      "pip",
+      "pluggy",
+      "puremagic",
+      "pydantic",
+      "pyreadline3",
+      "python-ulid",
+      "pyyaml",
+      "setuptools",
+      "sqlite-utils",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "locust-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "locust",
+    "status": "pure-wheel",
+    "version": "2.49.0",
+    "url": "https://files.pythonhosted.org/packages/2d/e9/7a720e8d9e07806c0b641280fbc3850d16a0ee8a4fdecdded14d6c6ac13d/locust-2.49.0-py3-none-any.whl",
+    "sha256": "8b8fda01a6332e7d720d2e3e97ba392ec43c6a5ffbc021603cc100439e067748",
+    "deps": [
+      "certifi",
+      "configargparse",
+      "flask",
+      "flask-cors",
+      "flask-login",
+      "gevent",
+      "geventhttpclient",
+      "msgpack",
+      "psutil",
+      "pytest",
+      "python-engineio",
+      "python-socketio",
+      "pywin32",
+      "pyzmq",
+      "requests",
+      "typing-extensions",
+      "urllib3",
+      "werkzeug"
+    ]
+  },
+  {
+    "package": "lolcat",
+    "category": "nix-lazy-stub",
+    "pypiName": "lolcat",
+    "status": "pure-wheel",
+    "version": "1.4",
+    "url": "https://files.pythonhosted.org/packages/a6/3c/21ad531378586799ecbb0fbf22ce106317548b5216a71fec5604ff5fef51/lolcat-1.4-py2-none-any.whl",
+    "sha256": "9b2fe5596c446d2fe449c40710c8f99d9866fb7dc5c2762d59dfe7f16f2d936c",
+    "deps": []
+  },
+  {
+    "package": "lshw",
+    "category": "dummy-echo-stub",
+    "pypiName": "lshw",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/f7/a2/ae6e02e139ad1a73df719c42f5a556c31529852e7f8c23061f1ebe803a0f/lshw-0.0.1-py3-none-any.whl",
+    "sha256": "08cfb4ec9d746a858f60a0ac4daf8dbe4ac991a2d992f387e3de1dc2d339ce08",
+    "deps": []
+  },
+  {
+    "package": "magic-wormhole",
+    "category": "nix-lazy-stub",
+    "pypiName": "magic-wormhole",
+    "status": "pure-wheel",
+    "version": "0.25.0",
+    "url": "https://files.pythonhosted.org/packages/2d/2f/e4be622a44f37db6a9f2c77f40a30b0e08df10c288ab37b87ab192cfb08e/magic_wormhole-0.25.0-py3-none-any.whl",
+    "sha256": "6b47a24f300a6af41b33b9ff2d6bb7d4db2e43fcb2d85f5942d6fa43a1cc24ae",
+    "deps": [
+      "attrs",
+      "autobahn",
+      "automat",
+      "click",
+      "cryptography",
+      "humanize",
+      "iterable-io",
+      "pynacl",
+      "pywin32",
+      "qrcode",
+      "spake2",
+      "tqdm",
+      "twisted",
+      "txtorcon",
+      "zipstream-ng"
+    ]
+  },
+  {
+    "package": "meilisearch-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "meilisearch-cli",
+    "status": "pure-wheel",
+    "version": "0.11.0",
+    "url": "https://files.pythonhosted.org/packages/db/15/13a920b7321ffefb60ecbd6a54f36f1a5b971b40f3882c024ffe566a3b13/meilisearch_cli-0.11.0-py3-none-any.whl",
+    "sha256": "dee833b5f6650fbfc1a2ae0b17aa9a9ba0dc17253a964ac91d5ad7bfb3a28d91",
+    "deps": [
+      "beautifulsoup4",
+      "meilisearch",
+      "requests",
+      "rich",
+      "typer"
+    ]
+  },
+  {
+    "package": "mermaid-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "mermaid-cli",
+    "status": "pure-wheel",
+    "version": "0.1.3",
+    "url": "https://files.pythonhosted.org/packages/d0/2f/08d76ceaa38827863c702dd73a0f50ee1532aa6eae393e80ca82ee2c6396/mermaid_cli-0.1.3-py3-none-any.whl",
+    "sha256": "49c437a5611f83279111a44cf3fa646e9d573281ef4c4425f4d8e089821684bf",
+    "deps": [
+      "click",
+      "colorama",
+      "playwright"
+    ]
+  },
+  {
+    "package": "mg",
+    "category": "nix-lazy-stub",
+    "pypiName": "mg",
+    "status": "pure-wheel",
+    "version": "0.0.2",
+    "url": "https://files.pythonhosted.org/packages/f3/c4/1315c0b2fe75f2d74aebd88fb20b9243b21446dd7f1e29d5ed4cfa2315bf/mg-0.0.2-py3-none-any.whl",
+    "sha256": "8e574854f3f339b69e2b8d3f7fa0e8bf430e7f3f96f38e3abf30e6de01e769e5",
+    "deps": [
+      "dagging",
+      "pytest-cov",
+      "scikit-learn",
+      "vfi"
+    ]
+  },
+  {
+    "package": "milvus-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "milvus-cli",
+    "status": "pure-wheel",
+    "version": "1.2.1",
+    "url": "https://files.pythonhosted.org/packages/6a/7e/cc03bc2703534d446f447d3f542f2f02af06c4f2059faa9636309ca41283/milvus_cli-1.2.1-py3-none-any.whl",
+    "sha256": "c85a98ee649fc81fbb05bbec7cc6bae758dd9001d38fc088587efb9b06396a86",
+    "deps": [
+      "click",
+      "prompt-toolkit",
+      "pymilvus",
+      "requests",
+      "tabulate"
+    ]
+  },
+  {
+    "package": "mitmproxy",
+    "category": "dummy-echo-stub",
+    "pypiName": "mitmproxy",
+    "status": "pure-wheel",
+    "version": "12.3.2",
+    "url": "https://files.pythonhosted.org/packages/36/a0/2bc42b1cbe0c44555c841ad8fb047e94c99709b7e06ecbbce3e949244fac/mitmproxy-12.3.2-py3-none-any.whl",
+    "sha256": "96b1f0e549b3a27b16256c47a2c6ffb9f016912f15ebbe1170c373a0fa967291",
+    "deps": [
+      "aioquic",
+      "argon2-cffi",
+      "asgiref",
+      "backports.zstd",
+      "bcrypt",
+      "brotli",
+      "certifi",
+      "cryptography",
+      "flask",
+      "h11",
+      "h2",
+      "hyperframe",
+      "kaitaistruct",
+      "ldap3",
+      "mitmproxy-rs",
+      "publicsuffix2",
+      "pydivert",
+      "pyopenssl",
+      "pyparsing",
+      "pyperclip",
+      "ruamel.yaml",
+      "sortedcontainers",
+      "tornado",
+      "typing-extensions",
+      "urwid",
+      "wsproto"
+    ]
+  },
+  {
+    "package": "mkdocs",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "mkdocs",
+    "status": "pure-wheel",
+    "version": "1.6.1",
+    "url": "https://files.pythonhosted.org/packages/22/5b/dbc6a8cddc9cfa9c4971d59fb12bb8d42e161b7e7f8cc89e49137c5b279c/mkdocs-1.6.1-py3-none-any.whl",
+    "sha256": "db91759624d1647f3f34aa0c3f327dd2601beae39a366d6e064c03468d35c20e",
+    "deps": [
+      "click",
+      "colorama",
+      "ghp-import",
+      "importlib-metadata",
+      "jinja2",
+      "markdown",
+      "markupsafe",
+      "mergedeep",
+      "mkdocs-get-deps",
+      "packaging",
+      "pathspec",
+      "pyyaml",
+      "pyyaml-env-tag",
+      "watchdog"
+    ]
+  },
+  {
+    "package": "mlflow",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "mlflow",
+    "status": "pure-wheel",
+    "version": "3.19.0",
+    "url": "https://files.pythonhosted.org/packages/73/3f/d2d8b712b02be6f8dad7c8d8ef943c13c438aa21b3b8c86e8e9089d7d565/mlflow-3.19.0-py3-none-any.whl",
+    "sha256": "d2886a303ba9b3d6c1704fbe20c79b78f3fc0bf1653b4d87cdb0250f5a0a2f71",
+    "deps": [
+      "aiohttp",
+      "alembic",
+      "cryptography",
+      "docker",
+      "flask",
+      "flask-cors",
+      "graphene",
+      "gunicorn",
+      "huey",
+      "matplotlib",
+      "mlflow-skinny",
+      "mlflow-tracing",
+      "numpy",
+      "pandas",
+      "pyarrow",
+      "scikit-learn",
+      "scipy",
+      "skops",
+      "sqlalchemy",
+      "waitress"
+    ]
+  },
+  {
+    "package": "modal",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "modal",
+    "status": "pure-wheel",
+    "version": "1.7.1",
+    "url": "https://files.pythonhosted.org/packages/5a/fe/bcc411ecde2ce9bc21e313a30fbc6961ae74e5b72f098c9df771997933a1/modal-1.7.1-py3-none-any.whl",
+    "sha256": "12e5827e87753722bae8bd8aa21f07ca1e39cadc07e06c37cf18baadf8ee2fc6",
+    "deps": [
+      "aiohttp",
+      "cbor2",
+      "certifi",
+      "click",
+      "grpclib",
+      "protobuf",
+      "rich",
+      "synchronicity",
+      "types-certifi",
+      "typing-extensions",
+      "watchfiles"
+    ]
+  },
+  {
+    "package": "monolith",
+    "category": "dummy-echo-stub",
+    "pypiName": "monolith",
+    "status": "pure-wheel",
+    "version": "0.3.3",
+    "url": "https://files.pythonhosted.org/packages/d5/b0/49fed09aae1b38baf46257a755cf550bb607851dc096042116758de54a39/monolith-0.3.3-py2.py3-none-any.whl",
+    "sha256": "421a0492fa3b58c45d4b87dcc046737f32fbc6a4d872ae84a0f8dd522b9d430a",
+    "deps": []
+  },
+  {
+    "package": "mosh",
+    "category": "nix-lazy-stub",
+    "pypiName": "mosh",
+    "status": "pure-wheel",
+    "version": "0.1.0",
+    "url": "https://files.pythonhosted.org/packages/8e/e0/61a162f3eed0fd65d57108ec61ae1e3108f7e89f4449bcbe96036dc1f86b/mosh-0.1.0-py3-none-any.whl",
+    "sha256": "ac5b817441b5d104a428ea304894bfa6069e53793486f239dd57241d687c7212",
+    "deps": [
+      "boto3",
+      "duckdb",
+      "pydantic"
+    ]
+  },
+  {
+    "package": "msmtp",
+    "category": "nix-lazy-stub",
+    "pypiName": "msmtp",
+    "status": "pure-wheel",
+    "version": "1.0.0",
+    "url": "https://files.pythonhosted.org/packages/40/bf/9dff6a7aeae06c3fd49df63b0b8377981bb826d677a5557e8a60f6e9b12d/msmtp-1.0.0-py3-none-any.whl",
+    "sha256": "844e6361c3ce8d74f3d1cc465ec62100beba7d3cc1aa22c7c32cb9327cf28550",
+    "deps": [
+      "aiosmtplib"
+    ]
+  },
+  {
+    "package": "mycli",
+    "category": "dummy-echo-stub",
+    "pypiName": "mycli",
+    "status": "pure-wheel",
+    "version": "2.36.0",
+    "url": "https://files.pythonhosted.org/packages/cb/1a/a239b7a6ea35149be173fc98f237a1e52174f6f5ba5f5bd3b18377cb95d1/mycli-2.36.0-py3-none-any.whl",
+    "sha256": "12a168e8d6f9ad2ee9282d314dadf9d798cd5389a8888578dfb8d6d9c1736248",
+    "deps": [
+      "cli-helpers",
+      "click",
+      "clickdc",
+      "configobj",
+      "cryptography",
+      "jinja2",
+      "keyring",
+      "markupsafe",
+      "prompt-toolkit",
+      "pygments",
+      "pymysql",
+      "pyperclip",
+      "rapidfuzz",
+      "sqlglot",
+      "sqlglotc",
+      "sqlparse",
+      "wcwidth",
+      "yaspin"
+    ]
+  },
+  {
+    "package": "mypy",
+    "category": "dummy-echo-stub",
+    "pypiName": "mypy",
+    "status": "pure-wheel",
+    "version": "2.5.0",
+    "url": "https://files.pythonhosted.org/packages/79/b1/44f17d6e9179050c0d64c49849dc275a4d932ad6a5ff64c51f5f867bea94/mypy-2.5.0-py3-none-any.whl",
+    "sha256": "88211867b27b86e0ddaabe12a3f303a654679aa49b3b42f8f8774c5678b18370",
+    "deps": [
+      "ast-serialize",
+      "librt",
+      "mypy-extensions",
+      "pathspec",
+      "tomli",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "nomad",
+    "category": "nix-lazy-stub",
+    "pypiName": "nomad",
+    "status": "pure-wheel",
+    "version": "2.4",
+    "url": "https://files.pythonhosted.org/packages/68/dd/b52d7a4a39a1a862358ed4a78c0858e163811865dbe1f24648af2afabda1/nomad-2.4-py3-none-any.whl",
+    "sha256": "e373fc293e60cba172c674a734f3e84a53917fda2a435af877b9de56898a041b",
+    "deps": [
+      "opster",
+      "termcolor"
+    ]
+  },
+  {
+    "package": "notmuch",
+    "category": "nix-lazy-stub",
+    "pypiName": "notmuch",
+    "status": "pure-wheel",
+    "version": "0.29.2",
+    "url": "https://files.pythonhosted.org/packages/c1/35/ed1aa4868179365367e4f76fc5f0bc45a0b6045623308aa613bdf74fb3f2/notmuch-0.29.2-py3-none-any.whl",
+    "sha256": "0f73e0802abaca646569e671b81e2600747c056184c7f6312a584d6d77a870d0",
+    "deps": []
+  },
+  {
+    "package": "nox",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "nox",
+    "status": "pure-wheel",
+    "version": "2026.12.24",
+    "url": "https://files.pythonhosted.org/packages/72/81/71066d0b552c835197eb59142618679c74a337cf369b063de8276c78e716/nox-2026.12.24-py3-none-any.whl",
+    "sha256": "83f3ae4d2b0df02dd15a6c58a5cf205b9ec5a4fd5bb481e48b3e862ba5a9e4ae",
+    "deps": [
+      "argcomplete",
+      "attrs",
+      "colorlog",
+      "dependency-groups",
+      "humanize",
+      "packaging",
+      "platformdirs",
+      "python-discovery",
+      "tomli",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "npx",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "npx",
+    "status": "pure-wheel",
+    "version": "0.1.8",
+    "url": "https://files.pythonhosted.org/packages/9e/b4/4987134ebb73f127775ef6a39af55f5ba1edb7fc55cadcca58640728668e/npx-0.1.8-py3-none-any.whl",
+    "sha256": "9263f7e54da5c50f2fe1757b64d0dc805e65325b3b3af7fbca93a89b06231509",
+    "deps": [
+      "numpy"
+    ]
+  },
+  {
+    "package": "ntp",
+    "category": "nix-lazy-stub",
+    "pypiName": "ntp",
+    "status": "pure-wheel",
+    "version": "1.0.0a1",
+    "url": "https://files.pythonhosted.org/packages/41/89/1196c1c4da5aedf9456798e8c3d6532932a4e7de6a609df242292d67186d/ntp-1.0.0a1-py3-none-any.whl",
+    "sha256": "bda86e0f2199faf9ac4bf7eed74e1d35e5fd5b5495b0da894556937f21bf3a88",
+    "deps": []
+  },
+  {
+    "package": "nvme-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "nvme",
+    "status": "pure-wheel",
+    "version": "0.2.0",
+    "url": "https://files.pythonhosted.org/packages/5b/72/041b3dec49e1678d84aed18c7e1a60baadea716559373291a0108a6148f3/nvme-0.2.0-py3-none-any.whl",
+    "sha256": "38591fa9e1b5483572f870285eedcecba460e8c0c2bc370699f19e5db630ac04",
+    "deps": [
+      "importlib-metadata"
+    ]
+  },
+  {
+    "package": "octoparse-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "octoparse",
+    "status": "pure-wheel",
+    "version": "1.6.0",
+    "url": "https://files.pythonhosted.org/packages/aa/bb/dee015ced2fc911f624a5b341d81dde2dffb65f15b340254c21291d0da69/octoparse-1.6.0-py3-none-any.whl",
+    "sha256": "8ef7800c49d209767080ae1e7a4347d74975bfd865eeaf7523e90a23bf99db9d",
+    "deps": [
+      "pandas",
+      "python-dotenv",
+      "requests"
+    ]
+  },
+  {
+    "package": "one-gadget",
+    "category": "dummy-echo-stub",
+    "pypiName": "one-gadget",
+    "status": "pure-wheel",
+    "version": "1.1.0",
+    "url": "https://files.pythonhosted.org/packages/e4/08/068918e4bfddf2c8c403e5594fab6210b90aac63e6e45a358555c656983b/one_gadget-1.1.0-py3-none-any.whl",
+    "sha256": "9a71167f902c2555ba9e7d5378f16fbd389a1f17df3e41027f4bd7eb545c93ee",
+    "deps": [
+      "capstone",
+      "pyelftools"
+    ]
+  },
+  {
+    "package": "open-interpreter",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "open-interpreter",
+    "status": "pure-wheel",
+    "version": "0.4.3",
+    "url": "https://files.pythonhosted.org/packages/4f/37/193d392bc8428509739f22f07902ff7e3daee6ee3e7c176c08ef3f0c0a8a/open_interpreter-0.4.3-py3-none-any.whl",
+    "sha256": "bb694b826b11986a305b7d34acbabae830481bb1180b52fe1b912e882a21b590",
+    "deps": [
+      "anthropic",
+      "astor",
+      "git-python",
+      "google-generativeai",
+      "html2image",
+      "html2text",
+      "inquirer",
+      "ipykernel",
+      "jupyter-client",
+      "litellm",
+      "matplotlib",
+      "nltk",
+      "platformdirs",
+      "psutil",
+      "pydantic",
+      "pyperclip",
+      "pyreadline3",
+      "pyyaml",
+      "rich",
+      "selenium",
+      "send2trash",
+      "setuptools",
+      "shortuuid",
+      "six",
+      "starlette",
+      "tiktoken",
+      "tokentrim",
+      "toml",
+      "typer",
+      "webdriver-manager",
+      "wget",
+      "yaspin"
+    ]
+  },
+  {
+    "package": "openai",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "openai",
+    "status": "pure-wheel",
+    "version": "3.77.0",
+    "url": "https://files.pythonhosted.org/packages/46/3a/b2541b0d7d6b5575cc77c568c01541d217db25d7357a6c58cce0739bfd3e/openai-3.77.0-py3-none-any.whl",
+    "sha256": "c3681a5d0a06f008d4f7e739305813d51a860b6344aa8271846315f1fab8929d",
+    "deps": [
+      "anyio",
+      "httpx2",
+      "jiter",
+      "pydantic",
+      "sniffio",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "opencv-tools",
+    "category": "dummy-echo-stub",
+    "pypiName": "opencv-tools",
+    "status": "pure-wheel",
+    "version": "0.2.1",
+    "url": "https://files.pythonhosted.org/packages/1f/38/8c5dea18cfc52333c9f0140a0525adce46032220a082961ee463c9f5b106/opencv_tools-0.2.1-py3-none-any.whl",
+    "sha256": "03a44fb203961c0948ba83c99ff631e18ea12a4f4ef93a32f552e0d141fb425e",
+    "deps": [
+      "opencv-python"
+    ]
+  },
+  {
+    "package": "openocd",
+    "category": "dummy-echo-stub",
+    "pypiName": "openocd",
+    "status": "pure-wheel",
+    "version": "0.6.0",
+    "url": "https://files.pythonhosted.org/packages/ce/02/749e1aa94f335d08764f6318823cf185bcd54708eb1d23dd5e49c8dcfd74/openocd-0.6.0-py3-none-any.whl",
+    "sha256": "d78b3f24a3e4a22a88d9b3818ffa7e563fb9a5881c095f6eadbe9115e74e8226",
+    "deps": [
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "oras",
+    "category": "nix-lazy-stub",
+    "pypiName": "oras",
+    "status": "pure-wheel",
+    "version": "0.2.44",
+    "url": "https://files.pythonhosted.org/packages/38/99/fb7c16f35fc9085335edf996e7a57d33d79425d42011ad6201152f7306bb/oras-0.2.44-py3-none-any.whl",
+    "sha256": "7bfbfa166d2874a26b2ff87d5a95262686ba12e0ae8623f20dc0cdc1bd20d26b",
+    "deps": [
+      "jsonschema",
+      "requests"
+    ]
+  },
+  {
+    "package": "ostree",
+    "category": "dummy-echo-stub",
+    "pypiName": "ostree",
+    "status": "pure-wheel",
+    "version": "0.1.1",
+    "url": "https://files.pythonhosted.org/packages/d2/e1/ad45c3be64d795981b113064ad97f0c580b1ed48fcd3572b12d1f4f515e7/ostree-0.1.1-py3-none-any.whl",
+    "sha256": "e643026c3c1391e3198d972ae4accdbe914c726d4fde6ed368780f864778e6f1",
+    "deps": [
+      "cached-property",
+      "click",
+      "google-auth",
+      "requests"
+    ]
+  },
+  {
+    "package": "parquet-tools",
+    "category": "dummy-echo-stub",
+    "pypiName": "parquet-tools",
+    "status": "pure-wheel",
+    "version": "0.2.16",
+    "url": "https://files.pythonhosted.org/packages/60/ac/bcfe4e1a19b382be1cc3106ef64611ef85e8683bb07fcc7eab376170dffe/parquet_tools-0.2.16-py3-none-any.whl",
+    "sha256": "a360eec233123c2c66f38867ec6dd5c79d48b8f757af8162bf8825d0190dd3d5",
+    "deps": [
+      "boto3",
+      "colorama",
+      "halo",
+      "pandas",
+      "pyarrow",
+      "tabulate",
+      "thrift"
+    ]
+  },
+  {
+    "package": "patchutils",
+    "category": "nix-lazy-stub",
+    "pypiName": "patchutils",
+    "status": "pure-wheel",
+    "version": "1.2.0",
+    "url": "https://files.pythonhosted.org/packages/54/2e/9c73de79ec8c66c9946d46778e99ff6880626a7db43a80cefdb5086f38ac/patchutils-1.2.0-py3-none-any.whl",
+    "sha256": "613a36f0d2501871aa3ade48a13f8d127e10897c75d4cfa5f6d27225b309565b",
+    "deps": []
+  },
+  {
+    "package": "pdm",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "pdm",
+    "status": "pure-wheel",
+    "version": "2.30.1",
+    "url": "https://files.pythonhosted.org/packages/df/f5/77c3955568c1d13654a49c3d9b81a54c35121db1f170f0127928d15d6a94/pdm-2.30.1-py3-none-any.whl",
+    "sha256": "122a98e5088d6c0772034c150172bf9aaea565485ec175a97f2ab619cd3d02f7",
+    "deps": [
+      "argcomplete",
+      "blinker",
+      "certifi",
+      "dep-logic",
+      "filelock",
+      "findpython",
+      "hishel",
+      "httpx2",
+      "id",
+      "installer",
+      "packaging",
+      "pbs-installer",
+      "platformdirs",
+      "pyproject-hooks",
+      "python-dotenv",
+      "resolvelib",
+      "rich",
+      "shellingham",
+      "tomli",
+      "tomlkit",
+      "truststore",
+      "unearth",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "pgcli",
+    "category": "dummy-echo-stub",
+    "pypiName": "pgcli",
+    "status": "pure-wheel",
+    "version": "4.8.1",
+    "url": "https://files.pythonhosted.org/packages/8b/37/9d6a2589a6b66261dd4d5c763bfe29ebd74ab12f7361bb28220dd84d639a/pgcli-4.8.1-py3-none-any.whl",
+    "sha256": "fec4035e38de199ec88c6a84fcc3cc3a02460fa1d74491fa836859e05af6aac4",
+    "deps": [
+      "cli-helpers",
+      "click",
+      "configobj",
+      "pgspecial",
+      "prompt-toolkit",
+      "psycopg",
+      "psycopg-binary",
+      "pygments",
+      "setproctitle",
+      "sqlparse",
+      "tzlocal"
+    ]
+  },
+  {
+    "package": "pgformatter",
+    "category": "dummy-echo-stub",
+    "pypiName": "pgformatter",
+    "status": "pure-wheel",
+    "version": "0.1.6",
+    "url": "https://files.pythonhosted.org/packages/ac/18/1aa84fbefbae2dff3c6e82cc25b4c70e6af57e0d0f1958a1afcb902b1b5e/pgformatter-0.1.6-py3-none-any.whl",
+    "sha256": "92fa3fd5319e871cb6124cb3a29aa2f09299671d13c1b428d1a4e38aba14db93",
+    "deps": []
+  },
+  {
+    "package": "plantuml",
+    "category": "dummy-echo-stub",
+    "pypiName": "plantuml",
+    "status": "pure-wheel",
+    "version": "0.3.0",
+    "url": "https://files.pythonhosted.org/packages/a9/1a/4603314acf466fdad91b7f6c83eb1364a7e279f9a8805febe3554f17faf6/plantuml-0.3.0-py3-none-any.whl",
+    "sha256": "f21789bc4abc3e8888d23a8fa010e942989f1a73d6e50e10a54688cbee52aa1c",
+    "deps": [
+      "httplib2"
+    ]
+  },
+  {
+    "package": "plocate",
+    "category": "nix-lazy-stub",
+    "pypiName": "plocate",
+    "status": "pure-wheel",
+    "version": "0.1.2",
+    "url": "https://files.pythonhosted.org/packages/7b/82/247aa7f3b1d19ee3ad376333559dbbc3d955a4ca0d14638ecc6fa1a8932b/plocate-0.1.2-py2.py3-none-any.whl",
+    "sha256": "851a143dbb3fd07de54ed887d9c924766df27e57c1be9ec4ee456688ea965cfe",
+    "deps": []
+  },
+  {
+    "package": "podman",
+    "category": "nix-lazy-stub",
+    "pypiName": "podman",
+    "status": "pure-wheel",
+    "version": "5.8.0",
+    "url": "https://files.pythonhosted.org/packages/1e/0a/648704ca7f70a44a407b556eda86fccd8cafcb060de90c884d66a7389f36/podman-5.8.0-py3-none-any.whl",
+    "sha256": "0c0383386fc926e15b58890a727d8bb53b0c42730a5c610db391bfd20310ceeb",
+    "deps": [
+      "requests",
+      "tomli",
+      "urllib3"
+    ]
+  },
+  {
+    "package": "poetry",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "poetry",
+    "status": "pure-wheel",
+    "version": "2.5.4",
+    "url": "https://files.pythonhosted.org/packages/e9/b8/44b85acc01ef24159dc4ddf66bb71cda9a510582ee10e404002b8954729d/poetry-2.5.4-py3-none-any.whl",
+    "sha256": "1471f7045aeb59baf819f1e15e2303b6922463863555475eaa2d5beb84748559",
+    "deps": [
+      "build",
+      "cachecontrol",
+      "cleo",
+      "dulwich",
+      "fastjsonschema",
+      "findpython",
+      "installer",
+      "keyring",
+      "packaging",
+      "pbs-installer",
+      "pkginfo",
+      "platformdirs",
+      "poetry-core",
+      "pyproject-hooks",
+      "requests",
+      "requests-toolbelt",
+      "shellingham",
+      "tomli",
+      "tomlkit",
+      "trove-classifiers",
+      "virtualenv",
+      "xattr"
+    ]
+  },
+  {
+    "package": "pre-commit",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "pre-commit",
+    "status": "pure-wheel",
+    "version": "4.7.0",
+    "url": "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl",
+    "sha256": "2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877",
+    "deps": [
+      "cfgv",
+      "identify",
+      "nodeenv",
+      "pyyaml",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "prefect",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "prefect",
+    "status": "pure-wheel",
+    "version": "3.10.0",
+    "url": "https://files.pythonhosted.org/packages/28/31/52057260b2dbbc9389cef4e16e44383c6c7abd84e534b7d7c2f1955d7de3/prefect-3.10.0-py3-none-any.whl",
+    "sha256": "53a0533dff7611293414f9e8758c533d11d99ecc7d0d7e39b36bd2044e5f0bf9",
+    "deps": [
+      "aiosqlite",
+      "alembic",
+      "amplitude-analytics",
+      "anyio",
+      "apprise",
+      "asgi-lifespan",
+      "asyncpg",
+      "cachetools",
+      "certifi",
+      "click",
+      "cloudpickle",
+      "coolname",
+      "cryptography",
+      "cyclopts",
+      "dateparser",
+      "docker",
+      "exceptiongroup",
+      "fastapi",
+      "fsspec",
+      "graphviz",
+      "griffe",
+      "httpcore",
+      "httpx",
+      "humanize",
+      "jinja2",
+      "jinja2-humanize-extension",
+      "jsonpatch",
+      "jsonschema",
+      "opentelemetry-api",
+      "packaging",
+      "pathspec",
+      "pendulum",
+      "pluggy",
+      "prometheus-client",
+      "pydantic",
+      "pydantic-core",
+      "pydantic-extra-types",
+      "pydantic-settings",
+      "pydocket",
+      "python-dateutil",
+      "python-slugify",
+      "pytz",
+      "pyyaml",
+      "readchar",
+      "redis",
+      "rfc3339-validator",
+      "rich",
+      "ruamel-yaml",
+      "semver",
+      "sniffio",
+      "sqlalchemy",
+      "starlette",
+      "toml",
+      "typing-extensions",
+      "uvicorn",
+      "websockets",
+      "whenever"
+    ]
+  },
+  {
+    "package": "prettier",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "prettier",
+    "status": "pure-wheel",
+    "version": "0.0.7",
+    "url": "https://files.pythonhosted.org/packages/f2/cf/c401d2af75c2c271375bbe3654e408af2c296650f88b8b3d3942e3c8b63e/prettier-0.0.7-py3-none-any.whl",
+    "sha256": "20e76791de41cafe481328dd49552303f29ca192151cee1b120c26f66cae9bfc",
+    "deps": []
+  },
+  {
+    "package": "prettier-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "prettier",
+    "status": "pure-wheel",
+    "version": "0.0.7",
+    "url": "https://files.pythonhosted.org/packages/f2/cf/c401d2af75c2c271375bbe3654e408af2c296650f88b8b3d3942e3c8b63e/prettier-0.0.7-py3-none-any.whl",
+    "sha256": "20e76791de41cafe481328dd49552303f29ca192151cee1b120c26f66cae9bfc",
+    "deps": []
+  },
+  {
+    "package": "progress",
+    "category": "nix-lazy-stub",
+    "pypiName": "progress",
+    "status": "pure-wheel",
+    "version": "1.6.1",
+    "url": "https://files.pythonhosted.org/packages/42/59/123aee44a039b212cfb8d90be1adf06496a99b313ee1683aadf90b3d9799/progress-1.6.1-py3-none-any.whl",
+    "sha256": "5239f22f305c12fdc8ce6e0e47f70f21622a935e16eafc4535617112e7c7ea0b",
+    "deps": []
+  },
+  {
+    "package": "pup",
+    "category": "nix-lazy-stub",
+    "pypiName": "pup",
+    "status": "pure-wheel",
+    "version": "1.0.0a17",
+    "url": "https://files.pythonhosted.org/packages/42/b6/a2309a8992489ee966294f7069702fe54027e8edfbb2c1b58da2a2ee28c5/pup-1.0.0a17-py3-none-any.whl",
+    "sha256": "f5b6db3736a8c6c00977b7965c8826d3949f953f9cdf81ce793d7761c35cbaac",
+    "deps": [
+      "click",
+      "cookiecutter",
+      "dmgbuild",
+      "httpx",
+      "importlib-metadata",
+      "importlib-resources",
+      "pillow",
+      "pkginfo",
+      "requirements-parser",
+      "wheel",
+      "zstandard"
+    ]
+  },
+  {
+    "package": "pylint",
+    "category": "dummy-echo-stub",
+    "pypiName": "pylint",
+    "status": "pure-wheel",
+    "version": "4.2.1",
+    "url": "https://files.pythonhosted.org/packages/11/47/bd7d28ddca4a1ffcf1f78eac161678f50f69bae2a84d77aa1ae30d1e99ef/pylint-4.2.1-py3-none-any.whl",
+    "sha256": "fe86f1ba4647f6b43bd541f19029c2d3cf0ee96104eff96949dc46626c5da983",
+    "deps": [
+      "astroid",
+      "colorama",
+      "dill",
+      "isort",
+      "mccabe",
+      "platformdirs",
+      "tomlkit"
+    ]
+  },
+  {
+    "package": "pyright",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "pyright",
+    "status": "pure-wheel",
+    "version": "1.1.414",
+    "url": "https://files.pythonhosted.org/packages/d7/ba/18b6e682ead424ad24bcc134339ae5d1b931cd9ae260540592a058a91279/pyright-1.1.414-py3-none-any.whl",
+    "sha256": "2a6b4b3298c9eec174c5ed83bd338de6eee82df2992f3e1930e6199d381be36f",
+    "deps": [
+      "nodeenv",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "pytest",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "pytest",
+    "status": "already-locked",
+    "version": null,
+    "url": null,
+    "sha256": null,
+    "deps": null
+  },
+  {
+    "package": "questdb-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "questdb-cli",
+    "status": "pure-wheel",
+    "version": "4.5.0",
+    "url": "https://files.pythonhosted.org/packages/de/69/817e50477c646fa3ee6f9d6e8be2ff117aa7dc834b60162d9bbbae2e783d/questdb_cli-4.5.0-py3-none-any.whl",
+    "sha256": "63da5b2a0f1920075bf6e7b88b8f9c34bfa67184f8f963e7a582666fcf67af5e",
+    "deps": [
+      "argcomplete",
+      "pypika",
+      "requests",
+      "rich-argparse",
+      "sqlparse",
+      "tabulate"
+    ]
+  },
+  {
+    "package": "racket",
+    "category": "dummy-echo-stub",
+    "pypiName": "racket",
+    "status": "pure-wheel",
+    "version": "0.3.9",
+    "url": "https://files.pythonhosted.org/packages/ed/5c/bc2147d66e5342eef05ea945280bcaf37d6d9eb5786c80863f6e63b61712/racket-0.3.9-py2.py3-none-any.whl",
+    "sha256": "66384296bbcb1e2053bd41b9c43d7621359fa5487e18278717d624f0e5811288",
+    "deps": [
+      "click",
+      "flask",
+      "flask-cors",
+      "flask-restplus",
+      "flask-sqlalchemy",
+      "gevent",
+      "grpcio",
+      "gunicorn",
+      "pyyaml",
+      "tabulate",
+      "tensorflow",
+      "tensorflow-serving-api"
+    ]
+  },
+  {
+    "package": "recode",
+    "category": "nix-lazy-stub",
+    "pypiName": "recode",
+    "status": "pure-wheel",
+    "version": "0.1.51",
+    "url": "https://files.pythonhosted.org/packages/86/7a/113eec7f0b22fb79252596e461fd5088056d21cf61f202a8bc72e8c62b74/recode-0.1.51-py3-none-any.whl",
+    "sha256": "cc7cbc4bf786ade7c7a8787f2d13d074f140d1b84e1b8b6b1fb8e3538a6fe0bf",
+    "deps": []
+  },
+  {
+    "package": "redis",
+    "category": "nix-lazy-stub",
+    "pypiName": "redis",
+    "status": "pure-wheel",
+    "version": "8.2.1",
+    "url": "https://files.pythonhosted.org/packages/e4/ac/32e3a507056214c5432fd1912784d1ba69330b0eef434873531c5b467994/redis-8.2.1-py3-none-any.whl",
+    "sha256": "950fa56fe0e16d12f82ab793875f7516dcb3d0d42151accbdfed5a8775c971b1",
+    "deps": [
+      "async-timeout"
+    ]
+  },
+  {
+    "package": "redis-tools",
+    "category": "dummy-echo-stub",
+    "pypiName": "redis-tools",
+    "status": "pure-wheel",
+    "version": "0.0.2",
+    "url": "https://files.pythonhosted.org/packages/61/8a/a4c8238b08f43b83126dff28d6e9ac85d6201ae0b34fd74946dbdd2fa492/redis_tools-0.0.2-py2.py3-none-any.whl",
+    "sha256": "8cb83af83ae6b608049b9c78d9bce62c44638fb6bd28ae873de61d5330897821",
+    "deps": [
+      "environs",
+      "redis"
+    ]
+  },
+  {
+    "package": "remind",
+    "category": "nix-lazy-stub",
+    "pypiName": "remind",
+    "status": "pure-wheel",
+    "version": "0.19.2",
+    "url": "https://files.pythonhosted.org/packages/ae/73/8890665a5f86c71dbe8250463788fd4c736c099bd1195f109e5c3acb93ef/remind-0.19.2-py3-none-any.whl",
+    "sha256": "fa05bbaff2c1ee67aba7d6d94360a4bed9fb43cdb3b1cb6d6b52aecbc976e19a",
+    "deps": [
+      "python-dateutil",
+      "vobject"
+    ]
+  },
+  {
+    "package": "responder",
+    "category": "dummy-echo-stub",
+    "pypiName": "responder",
+    "status": "pure-wheel",
+    "version": "9.4.1",
+    "url": "https://files.pythonhosted.org/packages/2d/9b/95c7f5c8e9f7289a912a2c6d0365a79cbddcc0db49668cb464083403de1c/responder-9.4.1-py3-none-any.whl",
+    "sha256": "7363d67c8ae53422f45c76e763159759322a25029917872b32a802857ef69ff2",
+    "deps": [
+      "a2wsgi",
+      "apispec",
+      "chardet",
+      "docopt-ng",
+      "httpx",
+      "httpx2",
+      "itsdangerous",
+      "jinja2",
+      "marshmallow",
+      "msgpack",
+      "pydantic",
+      "python-multipart",
+      "pyyaml",
+      "starlette",
+      "uvicorn"
+    ]
+  },
+  {
+    "package": "restic",
+    "category": "dummy-echo-stub",
+    "pypiName": "restic",
+    "status": "pure-wheel",
+    "version": "0.1.0a0",
+    "url": "https://files.pythonhosted.org/packages/a6/be/cf270b59a01c116f4a4fff17e9c61c90346ee9cb7f702bea67f34ac73ef5/restic-0.1.0a0-py3-none-any.whl",
+    "sha256": "b743aa977b43099d808206512709a0f2039525275425bf6415fa9370982b4c5d",
+    "deps": [
+      "httpx",
+      "pydantic",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "revive",
+    "category": "dummy-echo-stub",
+    "pypiName": "Revive",
+    "status": "pure-wheel",
+    "version": "1.0.0",
+    "url": "https://files.pythonhosted.org/packages/06/13/5b29722635ec5a928853f13f432d43557a75dcf0bb3cfa960dd1a940cad7/Revive-1.0.0-py3-none-any.whl",
+    "sha256": "84a1bc23cc3144215b5cc59c22c486654b5f57cea242c3c27554d74c746900dd",
+    "deps": [
+      "click"
+    ]
+  },
+  {
+    "package": "rich-cli",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "rich-cli",
+    "status": "pure-wheel",
+    "version": "1.8.1",
+    "url": "https://files.pythonhosted.org/packages/df/aa/d0bd90f9c480767d326214b5382ed7db7b861d592b805ca73ca5410ee606/rich_cli-1.8.1-py3-none-any.whl",
+    "sha256": "9d777c696d2c83d1859e4bc8e1c739cc103bc35c52641530125be16e657547a2",
+    "deps": [
+      "click",
+      "requests",
+      "rich",
+      "rich-rst",
+      "textual"
+    ]
+  },
+  {
+    "package": "ropgadget",
+    "category": "dummy-echo-stub",
+    "pypiName": "ROPGadget",
+    "status": "pure-wheel",
+    "version": "7.7",
+    "url": "https://files.pythonhosted.org/packages/19/4a/8f286c08c0df06bbf29354b3d00e6f719f97cd9d6eb203c38c1797935d4e/ROPGadget-7.7-py2-none-any.whl",
+    "sha256": "38f2a7fa9c3b0f15119ad86341b57578b0e0c97133ee62fdb2e5b298cf29f529",
+    "deps": [
+      "capstone"
+    ]
+  },
+  {
+    "package": "rustic",
+    "category": "nix-lazy-stub",
+    "pypiName": "rustic",
+    "status": "pure-wheel",
+    "version": "0.0.1",
+    "url": "https://files.pythonhosted.org/packages/2a/7b/1de7dbf628f5a0b8f10bd7894b2bf3f5d0197d15546c892fa2eed3766d32/rustic-0.0.1-py3-none-any.whl",
+    "sha256": "98562a6067dd3d7336352681f18b4a338e3854042510bf406f542b7881f4e326",
+    "deps": []
+  },
+  {
+    "package": "samba",
+    "category": "nix-lazy-stub",
+    "pypiName": "samba",
+    "status": "pure-wheel",
+    "version": "0.0.0",
+    "url": "https://files.pythonhosted.org/packages/d3/70/0bbc05f378456ee7785ea31a7886a6cb68b59a50d3fb176bfa6e0bdaab80/samba-0.0.0-py2-none-any.whl",
+    "sha256": "9c8ac1c96dd5e40d0110c3b82eb3ee18b1aca087cd033699ca8f993d2d9ab251",
+    "deps": [
+      "click",
+      "uwsgi",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "sd",
+    "category": "nix-lazy-stub",
+    "pypiName": "sd",
+    "status": "pure-wheel",
+    "version": "0.1",
+    "url": "https://files.pythonhosted.org/packages/1f/88/2c7f43bed07669ab7d4c569a915f97f768fa6ba5c0a18c61744ede9bac39/sd-0.1-py2-none-any.whl",
+    "sha256": "9bf96481da092eb6d7b80624bf86ccd3b5d8d2442e7795f4f20b8cb2a9e4ac44",
+    "deps": []
+  },
+  {
+    "package": "selene",
+    "category": "dummy-echo-stub",
+    "pypiName": "selene",
+    "status": "pure-wheel",
+    "version": "1.0.2",
+    "url": "https://files.pythonhosted.org/packages/5b/74/f02944abdfc12823796137c9130357f43e33f508c4c6ad846f21c437e24e/selene-1.0.2-py3-none-any.whl",
+    "sha256": "672cdb35b33560d2ec0f1b6a686f09f40d6f56b787d327965bd05777b5f15f79",
+    "deps": [
+      "backports.functools-lru-cache",
+      "future",
+      "selenium",
+      "six",
+      "webdriver-manager"
+    ]
+  },
+  {
+    "package": "sherlock",
+    "category": "dummy-echo-stub",
+    "pypiName": "sherlock",
+    "status": "pure-wheel",
+    "version": "0.5.1",
+    "url": "https://files.pythonhosted.org/packages/df/58/c3d00ace29913e090b213ff60c381d9a1d54aa460738d50a8c73dd304434/sherlock-0.5.1-py3-none-any.whl",
+    "sha256": "52de234ebc0e9a2c17dce13ceb472836bf734485270cf97049b4f042be42c563",
+    "deps": []
+  },
+  {
+    "package": "speedtest-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "speedtest-cli",
+    "status": "pure-wheel",
+    "version": "2.1.3",
+    "url": "https://files.pythonhosted.org/packages/9f/39/65259b7054368b370d3183762484fa2c779ddc41633894d895f9d1720f45/speedtest_cli-2.1.3-py2.py3-none-any.whl",
+    "sha256": "75ff32c91af9ac1ce2b905476d6e92bd9eb2c0783f9e7d1939d74605c7d0b9ea",
+    "deps": []
+  },
+  {
+    "package": "sphinx",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "Sphinx",
+    "status": "pure-wheel",
+    "version": "9.2.0",
+    "url": "https://files.pythonhosted.org/packages/c4/28/a0c50761cd215b7042f4bc617a6bc5c0cd7be62f75bc908e169e28a4d21e/sphinx-9.2.0-py3-none-any.whl",
+    "sha256": "4c3ec13b612712c0d3ce4cbdd9e3eb91e68577e07a8e31f32f21cf178453578c",
+    "deps": [
+      "alabaster",
+      "babel",
+      "colorama",
+      "docutils",
+      "imagesize",
+      "jinja2",
+      "packaging",
+      "pygments",
+      "requests",
+      "roman-numerals",
+      "snowballstemmer",
+      "sphinxcontrib-applehelp",
+      "sphinxcontrib-devhelp",
+      "sphinxcontrib-htmlhelp",
+      "sphinxcontrib-jsmath",
+      "sphinxcontrib-qthelp",
+      "sphinxcontrib-serializinghtml"
+    ]
+  },
+  {
+    "package": "sqlfluff",
+    "category": "dummy-echo-stub",
+    "pypiName": "sqlfluff",
+    "status": "pure-wheel",
+    "version": "4.6.1",
+    "url": "https://files.pythonhosted.org/packages/cd/df/f1afc74df86f62f03435daf99104a94dd54b46f230572c2e398dba5dff2e/sqlfluff-4.6.1-py3-none-any.whl",
+    "sha256": "d2468aae545fcc34f4371aae54909effa138be2102d6252be6fe5887f9a28b96",
+    "deps": [
+      "chardet",
+      "click",
+      "colorama",
+      "diff-cover",
+      "jinja2",
+      "pathspec",
+      "platformdirs",
+      "pyyaml",
+      "regex",
+      "tblib",
+      "tomli",
+      "tqdm"
+    ]
+  },
+  {
+    "package": "sqlite-utils",
+    "category": "dummy-echo-stub",
+    "pypiName": "sqlite-utils",
+    "status": "pure-wheel",
+    "version": "4.4",
+    "url": "https://files.pythonhosted.org/packages/d8/dd/f82db59809953df8ec0d93041834f8364e91d8acd11ae74dbd7440685d2c/sqlite_utils-4.4-py3-none-any.whl",
+    "sha256": "aa789748a5dd8b6517f92e97d2aa609040d80f209bc32e1a7c3af8ecc247b0c5",
+    "deps": [
+      "click",
+      "click-default-group",
+      "pip",
+      "pluggy",
+      "python-dateutil",
+      "sqlite-fts4",
+      "tabulate"
+    ]
+  },
+  {
+    "package": "sshfs",
+    "category": "nix-lazy-stub",
+    "pypiName": "sshfs",
+    "status": "pure-wheel",
+    "version": "2026.12.0",
+    "url": "https://files.pythonhosted.org/packages/a5/27/ae88598a99c30682a336d4e1e4f98c276e8898b202b30fd15c1237cf06a9/sshfs-2026.12.0-py3-none-any.whl",
+    "sha256": "1b1ee33c8ba76670a45370eb9a04a194a15db81b1f77323964453f61ab8133ad",
+    "deps": [
+      "asyncssh",
+      "fsspec"
+    ]
+  },
+  {
+    "package": "statsd",
+    "category": "dummy-echo-stub",
+    "pypiName": "statsd",
+    "status": "pure-wheel",
+    "version": "4.0.1",
+    "url": "https://files.pythonhosted.org/packages/f4/d0/c9543b52c067a390ae6ae632d7fd1b97a35cdc8d69d40c0b7d334b326410/statsd-4.0.1-py2.py3-none-any.whl",
+    "sha256": "c2676519927f7afade3723aca9ca8ea986ef5b059556a980a867721ca69df093",
+    "deps": []
+  },
+  {
+    "package": "stow",
+    "category": "nix-lazy-stub",
+    "pypiName": "stow",
+    "status": "pure-wheel",
+    "version": "2.0.0",
+    "url": "https://files.pythonhosted.org/packages/f8/27/63b34470f3eab924417d5b2246482d8bb74a21034928d767c8105848df19/stow-2.0.0-py3-none-any.whl",
+    "sha256": "0901f6c4161f46469fab07a3764dab9769b8f4a62639fd841fbbdee905fb1221",
+    "deps": [
+      "click",
+      "click-option-group",
+      "tqdm"
+    ]
+  },
+  {
+    "package": "streamlit",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "streamlit",
+    "status": "pure-wheel",
+    "version": "1.69.0",
+    "url": "https://files.pythonhosted.org/packages/c8/2a/071a06c3012192266aca9d484c4fb7ee705808d5689dd39fe4b6c5e92068/streamlit-1.69.0-py3-none-any.whl",
+    "sha256": "141cc23eab15e9f06b117e3cc77b9686b28675eee2a9e5d995c24c2fe8355296",
+    "deps": [
+      "altair",
+      "anyio",
+      "click",
+      "itsdangerous",
+      "numpy",
+      "packaging",
+      "pandas",
+      "pillow",
+      "protobuf",
+      "pyarrow",
+      "pydeck",
+      "python-multipart",
+      "requests",
+      "starlette",
+      "typing-extensions",
+      "uvicorn",
+      "watchdog",
+      "websockets"
+    ]
+  },
+  {
+    "package": "stunnel",
+    "category": "nix-lazy-stub",
+    "pypiName": "stunnel",
+    "status": "pure-wheel",
+    "version": "0.0.3",
+    "url": "https://files.pythonhosted.org/packages/1f/69/099a50c51cb1c55873155d27cea2cf7eecaf6d4d67cad601718fd53b678a/stunnel-0.0.3-py3-none-any.whl",
+    "sha256": "9d4165cf9b1871a3bb04b7026d6ed7e54b2548828c7d08dae7e63c82032c1ab1",
+    "deps": []
+  },
+  {
+    "package": "sublist3r",
+    "category": "dummy-echo-stub",
+    "pypiName": "Sublist3r",
+    "status": "pure-wheel",
+    "version": "1.0",
+    "url": "https://files.pythonhosted.org/packages/98/16/4dc63a9210682bebbc32b7b6f166aa195d30f7f3643ff1b759ba3b754fb7/Sublist3r-1.0-py3-none-any.whl",
+    "sha256": "32d9dbb4a22d6e93355c7a550a686d80f753fdca37c2d649b4b02e0187d0f97b",
+    "deps": [
+      "argparse",
+      "dnspython",
+      "requests"
+    ]
+  },
+  {
+    "package": "supervisor",
+    "category": "nix-lazy-stub",
+    "pypiName": "supervisor",
+    "status": "pure-wheel",
+    "version": "4.3.0",
+    "url": "https://files.pythonhosted.org/packages/0e/65/5e726c372da8a5e35022a94388b12252710aad0c2351699c3d76ae8dba78/supervisor-4.3.0-py2.py3-none-any.whl",
+    "sha256": "0bcb763fddafba410f35cbde226aa7f8514b9fb82eb05a0c85f6588d1c13f8db",
+    "deps": []
+  },
+  {
+    "package": "surrealdb",
+    "category": "dummy-echo-stub",
+    "pypiName": "surrealdb",
+    "status": "pure-wheel",
+    "version": "3.0.0",
+    "url": "https://files.pythonhosted.org/packages/d0/bf/fc43cd57e40955458853c9eab71040d93f7c20496403341561bc56de1def/surrealdb-3.0.0-py3-none-any.whl",
+    "sha256": "b7478f7093e7996ed3854f61affa62566fb8541d5a388a56c624ad3ffd1bc0fe",
+    "deps": [
+      "aiohttp",
+      "pydantic-core",
+      "requests",
+      "typing-extensions",
+      "websockets"
+    ]
+  },
+  {
+    "package": "sympy-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "sympy",
+    "status": "pure-wheel",
+    "version": "1.14.0",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+    "deps": [
+      "mpmath"
+    ]
+  },
+  {
+    "package": "taskwarrior",
+    "category": "nix-lazy-stub",
+    "pypiName": "taskwarrior",
+    "status": "pure-wheel",
+    "version": "0.1.2",
+    "url": "https://files.pythonhosted.org/packages/9a/0d/2ef2c03403b775daa4314fd5c7206203e86d5fce1ac8e255fd409d850a4e/taskwarrior-0.1.2-py2.py3-none-any.whl",
+    "sha256": "7cda0a92e3c136243fdb7dfc67f70f4be0537a42f6030e1682c786a9f70d1240",
+    "deps": [
+      "pydantic",
+      "python-dateutil",
+      "pytz",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "tea",
+    "category": "nix-lazy-stub",
+    "pypiName": "tea",
+    "status": "pure-wheel",
+    "version": "0.1.7",
+    "url": "https://files.pythonhosted.org/packages/78/b6/fa2e5853d6662692a339b807c85e19079a2cb8d36f46cf603c0a892ed097/tea-0.1.7-py3-none-any.whl",
+    "sha256": "f0a49f55419338730cdc100424b43e902e29a724ce198f6fd1026e6a96e33799",
+    "deps": [
+      "psutil",
+      "pytz",
+      "tzlocal"
+    ]
+  },
+  {
+    "package": "tern",
+    "category": "nix-lazy-stub",
+    "pypiName": "tern",
+    "status": "pure-wheel",
+    "version": "2.12.1",
+    "url": "https://files.pythonhosted.org/packages/a9/1e/9943efc1c579e97a0020de959a07e2822cde2cab0b0d36d61714e1834f38/tern-2.12.1-py3-none-any.whl",
+    "sha256": "f0ad3c09a3dd169454ffe3e47909418637f267fa24841be89bf128bbbfa003f5",
+    "deps": [
+      "attrs",
+      "boolean-py",
+      "certifi",
+      "chardet",
+      "charset-normalizer",
+      "debian-inspector",
+      "docker",
+      "dockerfile-parse",
+      "gitdb",
+      "gitpython",
+      "idna",
+      "license-expression",
+      "packageurl-python",
+      "packaging",
+      "pbr",
+      "prettytable",
+      "pyyaml",
+      "regex",
+      "requests",
+      "smmap",
+      "stevedore",
+      "urllib3",
+      "wcwidth",
+      "websocket-client"
+    ]
+  },
+  {
+    "package": "tiktoken-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "tiktoken-cli",
+    "status": "pure-wheel",
+    "version": "1.0.0",
+    "url": "https://files.pythonhosted.org/packages/b9/57/08b46c7ac5caddbb2a0fcb7d3ff9e1115be23a039109d9b1424e88a2cef2/tiktoken_cli-1.0.0-py3-none-any.whl",
+    "sha256": "330d7ac364cab3fb6c7b3f44900861a9262c3d175c6a98f91d739ecb3d773624",
+    "deps": [
+      "click",
+      "tiktoken"
+    ]
+  },
+  {
+    "package": "timg",
+    "category": "dummy-echo-stub",
+    "pypiName": "timg",
+    "status": "pure-wheel",
+    "version": "1.2.0",
+    "url": "https://files.pythonhosted.org/packages/cc/3a/7e16252adfcd7adc1481ea080964ada0f229072a09da56fcdc2c7bc89954/timg-1.2.0-py3-none-any.whl",
+    "sha256": "b036a938b246c2fc4bcff255517030f39535139d2fa7b5a09b012bcfe08c6015",
+    "deps": [
+      "pillow"
+    ]
+  },
+  {
+    "package": "tini",
+    "category": "nix-lazy-stub",
+    "pypiName": "tini",
+    "status": "pure-wheel",
+    "version": "4.0.0",
+    "url": "https://files.pythonhosted.org/packages/91/a3/3de3e42f2d5494e2d9ebf71c9412bfc909bbbd56cfe5642aa72a116ea0ff/tini-4.0.0-py2.py3-none-any.whl",
+    "sha256": "cdb3da607abfcacdad4e3ce9dc9cf0cc593e4d4ec2d24229437148804221c5b8",
+    "deps": [
+      "configparser",
+      "six"
+    ]
+  },
+  {
+    "package": "tmate",
+    "category": "nix-lazy-stub",
+    "pypiName": "tmate",
+    "status": "pure-wheel",
+    "version": "0.1.5",
+    "url": "https://files.pythonhosted.org/packages/35/de/816ec4658323572fca0c0e3fb74aa5a30b9101da2e40c64f1bc8487e289a/tmate-0.1.5-py3-none-any.whl",
+    "sha256": "57c963bb8c9cc12e15653514df8a069325add0766ef7b5b701a02dc1d07dc1f5",
+    "deps": [
+      "asyncssh",
+      "msgpack"
+    ]
+  },
+  {
+    "package": "toilet",
+    "category": "nix-lazy-stub",
+    "pypiName": "toilet",
+    "status": "pure-wheel",
+    "version": "0.0.0.9",
+    "url": "https://files.pythonhosted.org/packages/d5/c4/47f0e1ff679355086d78f4d1d03fbb9ee2fa5f442906a899d4777ed6c884/toilet-0.0.0.9-py3-none-any.whl",
+    "sha256": "e63070851f12ce16ac84abc7df07684e36d030834230817a6b2f2a74df4cf039",
+    "deps": []
+  },
+  {
+    "package": "tox",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "tox",
+    "status": "pure-wheel",
+    "version": "4.71.1",
+    "url": "https://files.pythonhosted.org/packages/08/67/30808e5a2b39f253aa1683ea96361aeee0dfa149c5ec5b7365f4846f0310/tox-4.71.1-py3-none-any.whl",
+    "sha256": "ccbd0364b379f04d1c81fc28946fc6ef4f4753469822cdcd062d36a0f4c0a96f",
+    "deps": [
+      "cachetools",
+      "colorama",
+      "filelock",
+      "packaging",
+      "platformdirs",
+      "pluggy",
+      "pyproject-api",
+      "python-discovery",
+      "tomli-w",
+      "typing-extensions",
+      "virtualenv"
+    ]
+  },
+  {
+    "package": "typer",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "typer",
+    "status": "already-locked",
+    "version": null,
+    "url": null,
+    "sha256": null,
+    "deps": null
+  },
+  {
+    "package": "typesense-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "typesense",
+    "status": "pure-wheel",
+    "version": "2.2.0",
+    "url": "https://files.pythonhosted.org/packages/cc/c2/3f93427e0f8aed7b1db87c246d321b8c94ae180e1ce5bcfa92d0e2177049/typesense-2.2.0-py3-none-any.whl",
+    "sha256": "2b14cfaa284e89d183a3b9c76966f6dff62f7b430f8a822792e2287af6a1f2cb",
+    "deps": [
+      "httpx",
+      "typing-extensions"
+    ]
+  },
+  {
+    "package": "valkey",
+    "category": "nix-lazy-stub",
+    "pypiName": "valkey",
+    "status": "pure-wheel",
+    "version": "6.2.0",
+    "url": "https://files.pythonhosted.org/packages/da/10/84312ccb0d328702e27f2e79c18aa84004482dd1737dc58d2b352d7289e2/valkey-6.2.0-py3-none-any.whl",
+    "sha256": "94a12c87cd070e356b2c89e2946fa582d9f65ec2e003ab1867e987220e2beae8",
+    "deps": [
+      "async-timeout"
+    ]
+  },
+  {
+    "package": "vdirsyncer",
+    "category": "nix-lazy-stub",
+    "pypiName": "vdirsyncer",
+    "status": "pure-wheel",
+    "version": "0.21.0",
+    "url": "https://files.pythonhosted.org/packages/d0/4e/7cd98d24a9ac5673ab63bfabdfea11b6d7ff1825227ad88813942e027fd1/vdirsyncer-0.21.0-py3-none-any.whl",
+    "sha256": "0f7320b0872c7ed804d146454107247f19f9e832815492aeb64fa8d2d09f4b6e",
+    "deps": [
+      "aiohttp",
+      "aiostream",
+      "click",
+      "click-log",
+      "requests",
+      "tenacity"
+    ]
+  },
+  {
+    "package": "vector",
+    "category": "dummy-echo-stub",
+    "pypiName": "vector",
+    "status": "pure-wheel",
+    "version": "1.9.1",
+    "url": "https://files.pythonhosted.org/packages/bf/d8/f2aeeaae1eaa2d932b1d5a8bd8ee8731071e526e3af2a574683cb7668932/vector-1.9.1-py3-none-any.whl",
+    "sha256": "6efc45e72e089e68d486e415305323255b7c129488bbc013ccf75bd5b2686456",
+    "deps": [
+      "numpy",
+      "packaging"
+    ]
+  },
+  {
+    "package": "vis",
+    "category": "nix-lazy-stub",
+    "pypiName": "vis",
+    "status": "pure-wheel",
+    "version": "0.0.5",
+    "url": "https://files.pythonhosted.org/packages/65/21/47f39fc0c6e8c3d29f2df6425347c59d201c2ff26e32d890a43002216d54/vis-0.0.5-py3-none-any.whl",
+    "sha256": "f6a93e0470edae64f0a9826c86b58cf055a35ffd73321c8c62083d89c7c1bfb8",
+    "deps": [
+      "matplotlib",
+      "numpy"
+    ]
+  },
+  {
+    "package": "vite",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "vite",
+    "status": "pure-wheel",
+    "version": "1.5.2",
+    "url": "https://files.pythonhosted.org/packages/c0/a4/17b84773b8e0cdc402edb669d36e5f755ee0578e4c629ab8abb3d4dda3d3/vite-1.5.2-py3-none-any.whl",
+    "sha256": "7617e46b83b002a3d1f894e91cc682d4f18a66180a6f6a01667b8acd01bee0be",
+    "deps": [
+      "huepy",
+      "jinja2",
+      "livereload",
+      "markdown2",
+      "pygments"
+    ]
+  },
+  {
+    "package": "volatility3",
+    "category": "dummy-echo-stub",
+    "pypiName": "volatility3",
+    "status": "pure-wheel",
+    "version": "2.28.2",
+    "url": "https://files.pythonhosted.org/packages/8a/26/548439f5192e496fff7f54d41d8762fa8f3712d53c8441b9f57d7c7a8310/volatility3-2.28.2-py3-none-any.whl",
+    "sha256": "0461d6dd71b9ddbaf70c96e079c06efdf174ac65383b3dcf10dd165181fbd3c3",
+    "deps": [
+      "pefile"
+    ]
+  },
+  {
+    "package": "wafw00f",
+    "category": "dummy-echo-stub",
+    "pypiName": "wafw00f",
+    "status": "pure-wheel",
+    "version": "2.4.2",
+    "url": "https://files.pythonhosted.org/packages/aa/7d/bfa88180b9a1163d467ec11e0c9c2d7eb09ad47be048009360fae34f22fc/wafw00f-2.4.2-py3-none-any.whl",
+    "sha256": "c9a3df6e49b3ca913bd3a1a52dc7112ae0bc08c2bc0cfc0fd90e5982a202c05a",
+    "deps": [
+      "requests"
+    ]
+  },
+  {
+    "package": "weaviate-cli",
+    "category": "dummy-echo-stub",
+    "pypiName": "weaviate-cli",
+    "status": "pure-wheel",
+    "version": "3.4.3",
+    "url": "https://files.pythonhosted.org/packages/a7/0e/8e63699719d2fab4c05ec514e581fb93233b295e9d89e9f28ec1e9395ac5/weaviate_cli-3.4.3-py3-none-any.whl",
+    "sha256": "24180138d8564e591948de4976572981b8015376658480c8de3a45405d001807",
+    "deps": [
+      "click",
+      "faker",
+      "importlib-resources",
+      "matplotlib",
+      "numpy",
+      "prettytable",
+      "semver",
+      "weaviate-client"
+    ]
+  },
+  {
+    "package": "websockify",
+    "category": "nix-lazy-stub",
+    "pypiName": "websockify",
+    "status": "pure-wheel",
+    "version": "0.13.0",
+    "url": "https://files.pythonhosted.org/packages/19/e8/6476cd85a71f7cfb04ca1e199809b75bc8580d075d4338ffcde4c761d620/websockify-0.13.0-py3-none-any.whl",
+    "sha256": "ac497a8dafc7f51d28ca989f01cdf5f8add663a497d425a56b159dcb8d6a314c",
+    "deps": [
+      "jwcrypto",
+      "numpy",
+      "redis",
+      "requests"
+    ]
+  },
+  {
+    "package": "wget2",
+    "category": "nix-lazy-stub",
+    "pypiName": "wget2",
+    "status": "pure-wheel",
+    "version": "2.0.1",
+    "url": "https://files.pythonhosted.org/packages/43/d7/646156c23d98bb24a2c85b371683f9b630e8aaf2080ef4b64db585fcbe5d/wget2-2.0.1-py3-none-any.whl",
+    "sha256": "45575254fa892f0496e104c8d627cf38cb3a55d5cafcf9b54a81abed090c37c4",
+    "deps": [
+      "rich",
+      "typer"
+    ]
+  },
+  {
+    "package": "whois",
+    "category": "nix-lazy-stub",
+    "pypiName": "whois",
+    "status": "pure-wheel",
+    "version": "1.20240129.2",
+    "url": "https://files.pythonhosted.org/packages/0b/d0/9159c4c27de3ba76b5e253b8d9119d3fc2cb4617e1e5bd0cd0302b7a27a7/whois-1.20240129.2-py3-none-any.whl",
+    "sha256": "1a7924e8ac1c534c326e5f1f3bd7975197d1a84dc968a9ce972b437cee494ba7",
+    "deps": []
+  },
+  {
+    "package": "wpscan",
+    "category": "dummy-echo-stub",
+    "pypiName": "wpscan",
+    "status": "pure-wheel",
+    "version": "0.5",
+    "url": "https://files.pythonhosted.org/packages/13/87/065fe05c8c1490571bbad001451c281240c9210a6046295d2b9ce3075fad/wpscan-0.5-py3-none-any.whl",
+    "sha256": "21d015cfe3978c5cb5f29a0b94cbb0f42e94fd4bd1698c178fd42081929dbfdc",
+    "deps": []
+  },
+  {
+    "package": "xonsh",
+    "category": "nix-lazy-stub",
+    "pypiName": "xonsh",
+    "status": "pure-wheel",
+    "version": "0.25.0",
+    "url": "https://files.pythonhosted.org/packages/4a/47/b92992142549d9df59d2f0432fd8b723d5a7eee819c09126538524148797/xonsh-0.25.0-py311-none-any.whl",
+    "sha256": "421f4fd049e838f89b9863b1aca82525a63a7839ed21478d010dc0102aeb1490",
+    "deps": []
+  },
+  {
+    "package": "xray",
+    "category": "nix-lazy-stub",
+    "pypiName": "xray",
+    "status": "pure-wheel",
+    "version": "0.7.0",
+    "url": "https://files.pythonhosted.org/packages/ce/32/8eef9df4b7cdb8660a789c507667bcf6d4bba4c4a7fd7c80a27638ea3bbb/xray-0.7.0-py2.py3-none-any.whl",
+    "sha256": "f7e91c181aa7d4b48b50e73f5adeaa3667a38d4269711c913593239ae4a5a26a",
+    "deps": []
+  },
+  {
+    "package": "yadm",
+    "category": "nix-lazy-stub",
+    "pypiName": "yadm",
+    "status": "pure-wheel",
+    "version": "2.0.9",
+    "url": "https://files.pythonhosted.org/packages/ec/7c/c2096142bee99cb962324edb2a6464661a674d71410edcaf08153527f57d/yadm-2.0.9-py3-none-any.whl",
+    "sha256": "6d290307c689703ca1b28312695ca3af9e4a18f0263448d46ac203bd4b98d211",
+    "deps": []
+  },
+  {
+    "package": "yasm",
+    "category": "dummy-echo-stub",
+    "pypiName": "yasm",
+    "status": "pure-wheel",
+    "version": "0.1.0a1",
+    "url": "https://files.pythonhosted.org/packages/e3/a2/3a9e6b11dad093dcd0232b565b06fefa97e8c40bf7b834bb123dd989dc46/yasm-0.1.0a1-py2.py3-none-any.whl",
+    "sha256": "268aaee7a0e35da90183687c8393a41cba6d2bccfaecd37905386ede9e81976c",
+    "deps": []
+  },
+  {
+    "package": "zellij",
+    "category": "nix-lazy-stub",
+    "pypiName": "zellij",
+    "status": "pure-wheel",
+    "version": "1.0.1",
+    "url": "https://files.pythonhosted.org/packages/9d/64/51498f0fa3cb582f1d252094e39d4eb054d3cf6bfbc024a71a25535713fb/zellij-1.0.1-py3-none-any.whl",
+    "sha256": "0d15009097a0461e36ed6bb086c22f08d80eef2460d7e0c9fceea559047742ef",
+    "deps": [
+      "botorch",
+      "deap",
+      "enlighten",
+      "gpytorch",
+      "numpy",
+      "pandas",
+      "scipy"
+    ]
+  },
+  {
+    "package": "zenith",
+    "category": "dummy-echo-stub",
+    "pypiName": "zenith",
+    "status": "pure-wheel",
+    "version": "0.0.4",
+    "url": "https://files.pythonhosted.org/packages/48/1a/a45b128070c5002f0f74744a01cfc5bd88386182682ad3b5ad43fadefc2c/zenith-0.0.4-py3-none-any.whl",
+    "sha256": "072d338806b40503e0e977c9336a70f8f958e9093d7d832e8078512428f277c7",
+    "deps": []
+  },
+  {
+    "package": "zenml",
+    "category": "pkg-manager-wrapper",
+    "pypiName": "zenml",
+    "status": "pure-wheel",
+    "version": "0.100.0",
+    "url": "https://files.pythonhosted.org/packages/6d/6f/7935651505fbd134b0443be14b5eecfb9a3b9c37882219af284de164d8fc/zenml-0.100.0-py3-none-any.whl",
+    "sha256": "9f68fd17d6b9ef876cd482a307ecd068a9effebb179737106055e873acd21631",
+    "deps": [
+      "asgiref",
+      "certifi",
+      "click",
+      "cloudpickle",
+      "distro",
+      "docker",
+      "gitpython",
+      "jsonref",
+      "opentelemetry-api",
+      "opentelemetry-instrumentation-logging",
+      "opentelemetry-sdk",
+      "packaging",
+      "psutil",
+      "pydantic",
+      "pydantic-settings",
+      "python-dateutil",
+      "pyyaml",
+      "rich",
+      "setuptools",
+      "structlog"
+    ]
+  }
+]
