@@ -368,6 +368,11 @@ def main() -> None:
         cflags = "-O2 -D__ANDROID__ -DANDROID -DLE_STANDALONE -fPIC -Wno-error=implicit-function-declaration -Wno-error=int-conversion"
         ldflags = f"-L{dummy_libs} -static-libstdc++ -Wl,-z,max-page-size=16384 -Wl,--undefined-version"
 
+        hdr_only = work / "host-headers-only"
+        hdr_only.mkdir()
+        (hdr_only / "X11").symlink_to("/usr/include/X11")
+        (hdr_only / "fontconfig").symlink_to("/usr/include/fontconfig")
+
         build_dir = work / "jdk-build"
         build_dir.mkdir()
         run(
@@ -387,8 +392,8 @@ def main() -> None:
                 "--with-zlib=bundled",
                 "--with-freetype=bundled",
                 f"--with-cups-include={cups_src}",
-                "--with-fontconfig-include=/usr/include",
-                "--x-includes=/usr/include",
+                f"--with-fontconfig-include={hdr_only}",
+                f"--x-includes={hdr_only}",
                 f"--x-libraries={dummy_libs}",
                 "--with-native-debug-symbols=none",
                 "--disable-precompiled-headers",

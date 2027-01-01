@@ -31,7 +31,7 @@ def clamp_mtimes(root: pathlib.Path) -> None:
                 os.utime(full, (ts, ts), follow_symlinks=False)
 
 
-def repack_deb(src_deb: pathlib.Path, out_deb: pathlib.Path, new_version: str, patch_fn) -> dict:
+def repack_deb(src_deb: pathlib.Path, out_deb: pathlib.Path, new_version: str, patch_fn, dep_replace: tuple[str, str] | None = None) -> dict:
     with tempfile.TemporaryDirectory(prefix="ocean-clean-") as td:
         stage = pathlib.Path(td) / "pkg"
         stage.mkdir()
@@ -51,6 +51,9 @@ def repack_deb(src_deb: pathlib.Path, out_deb: pathlib.Path, new_version: str, p
             if line.startswith("Version:"):
                 lines.append(f"Version: {new_version}")
                 replaced = True
+            elif dep_replace and line.startswith("Depends:") and dep_replace[0] in line:
+                lines.append(line.replace(dep_replace[0], dep_replace[1]))
+                changes.append(f"Depends: {dep_replace[0]} -> {dep_replace[1]}")
             else:
                 lines.append(line)
         if not replaced:
@@ -121,6 +124,24 @@ def main() -> None:
             OUT_DIR / "apt_2.8.1-2+ocean1_aarch64.deb",
             "2.8.1-2+ocean1",
             patch_apt,
+        )
+    )
+    receipts.append(
+        repack_deb(
+            ROOT / "apt/pool/main/apt-ftparchive_2.8.1-2_aarch64.deb",
+            OUT_DIR / "apt-ftparchive_2.8.1-2+ocean1_aarch64.deb",
+            "2.8.1-2+ocean1",
+            lambda _stage: [],
+            dep_replace=("apt (= 2.8.1-2)", "apt (= 2.8.1-2+ocean1)"),
+        )
+    )
+    receipts.append(
+        repack_deb(
+            ROOT / "apt/pool/main/apt-transport-tor_2.8.1-2_all.deb",
+            OUT_DIR / "apt-transport-tor_2.8.1-2+ocean1_all.deb",
+            "2.8.1-2+ocean1",
+            lambda _stage: [],
+            dep_replace=("apt (= 2.8.1-2)", "apt (= 2.8.1-2+ocean1)"),
         )
     )
     (OUT_DIR / "text-clean-receipts.json").write_text(json.dumps(receipts, indent=2) + "\n", encoding="utf-8")

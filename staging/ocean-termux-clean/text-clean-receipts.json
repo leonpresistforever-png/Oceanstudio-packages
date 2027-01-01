@@ -16,5 +16,23 @@
     "changes": [
       "etc/apt/sources.list -> https://raw.githubusercontent.com/leonpresistforever-png/Oceanstudio-packages/main/apt"
     ]
+  },
+  {
+    "source": "apt/pool/main/apt-ftparchive_2.8.1-2_aarch64.deb",
+    "output": "staging/ocean-termux-clean/apt-ftparchive_2.8.1-2+ocean1_aarch64.deb",
+    "version": "2.8.1-2+ocean1",
+    "sha256": "5642d26ef579d699186dbdb675a26460f287c333f519d18101b0fb765f1fe45f",
+    "changes": [
+      "Depends: apt (= 2.8.1-2) -> apt (= 2.8.1-2+ocean1)"
+    ]
+  },
+  {
+    "source": "apt/pool/main/apt-transport-tor_2.8.1-2_all.deb",
+    "output": "staging/ocean-termux-clean/apt-transport-tor_2.8.1-2+ocean1_all.deb",
+    "version": "2.8.1-2+ocean1",
+    "sha256": "cbb72e8a947283d286926a30d67a05cff8cf6899f0167f3c1d9e578418922234",
+    "changes": [
+      "Depends: apt (= 2.8.1-2) -> apt (= 2.8.1-2+ocean1)"
+    ]
   }
 ]
