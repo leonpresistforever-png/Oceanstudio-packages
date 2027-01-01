@@ -378,9 +378,12 @@ def main() -> None:
                 f"CC={cc_wrap}",
                 f"CXX={cxx_wrap}",
                 f"AR={tools / 'llvm-ar'}",
+                f"NM={tools / 'llvm-nm'}",
                 f"RANLIB={tools / 'llvm-ranlib'}",
                 f"OBJCOPY={tools / 'llvm-objcopy'}",
                 f"STRIP={tools / 'llvm-strip'}",
+                "BUILD_CC=/usr/bin/clang",
+                "BUILD_CXX=/usr/bin/clang++",
             ],
             cwd=build_dir,
         )
