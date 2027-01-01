@@ -779,7 +779,8 @@ def probe_tool(cmd: str) -> dict:
         p = pathlib.Path(resolved)
         if p.stat().st_size < 1024:
             content = p.read_text(encoding="utf-8", errors="ignore")
-            if "ready on Ocean OS" in content:
+            lowered = content.lower()
+            if "echo " in lowered and "ocean os" in lowered and "ready" in lowered:
                 status = "placeholder-stub"
     except OSError:
         pass

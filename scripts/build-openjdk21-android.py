@@ -111,6 +111,25 @@ def apply_ocean_android_patches(jdk_src: Path) -> None:
         f'new BufferedReader(new FileReader(System.getProperty("ext.net.resolvPath", "{OCEAN_PREFIX}/etc/resolv.conf")));',
     )
 
+    # Headless Android builds have no Linux ALSA daemon; skip ALSA and libjsound.
+    libraries_m4 = jdk_src / "make/autoconf/libraries.m4"
+    replace_once(
+        libraries_m4,
+        '  # Check if alsa is needed\n  if test "x$OPENJDK_TARGET_OS" = xlinux; then',
+        '  # Check if alsa is needed\n  if test "x$OPENJDK_TARGET_OS" = xlinux && test "x$ENABLE_HEADLESS_ONLY" != xtrue; then',
+    )
+    desktop_lib = jdk_src / "make/modules/java.desktop/Lib.gmk"
+    replace_once(
+        desktop_lib,
+        "ifeq ($(call isTargetOs, aix), false)\n",
+        "ifeq ($(call isTargetOs, aix), false)\nifeq ($(ENABLE_HEADLESS_ONLY), false)\n",
+    )
+    replace_once(
+        desktop_lib,
+        "  TARGETS += $(BUILD_LIBJSOUND)\n\nendif",
+        "  TARGETS += $(BUILD_LIBJSOUND)\n\nendif\nendif",
+    )
+
 
 def write_wrappers(work: Path, tools: Path, target: str) -> tuple[Path, Path]:
     wrap_dir = work / "wrappers"
@@ -369,6 +388,9 @@ def main() -> None:
                 f"--with-freetype-include={ft_install}/include/freetype2",
                 f"--with-freetype-lib={ft_install}/lib",
                 f"--with-cups-include={cups_src}",
+                "--with-fontconfig-include=/usr/include",
+                "--x-includes=/usr/include",
+                f"--x-libraries={dummy_libs}",
                 "--with-native-debug-symbols=none",
                 "--disable-precompiled-headers",
                 "--disable-warnings-as-errors",
