@@ -76549,36 +76549,35 @@ SHA1: 785342e8608464f38fc3b01b10fe6ecdf956f68e
 SHA256: 1fd4dd1ac08050a588dc955d390a0dd9f595139d42142cb15713f72a48b155d2
 
 Package: openjdk-21
+Version: 21.0.13-1+ocean1
 Architecture: aarch64
-Installed-Size: 249532
-Maintainer: OceanStudio <archive@ocean.studio>
-Version: 21.0.12-1+ocean4
-Homepage: https://openjdk.java.net
-Depends: openjdk-21-jre-headless (= 21.0.12-1+ocean4)
-Recommends: ca-certificates-java, resolv-conf
-Description: Java development kit and runtime
-Filename: pool/main/openjdk-21_21.0.12-1+ocean4_aarch64.deb
-Size: 67740152
-MD5sum: 55d00e920427f6fa9bc2a4b49e172d66
-SHA1: 332dfce895ce00039dac2283c8b683e555c52d97
-SHA256: d4efffe18fd99b396ce8506b2b4d66f7bd88ebe951a02be1a9634e436b13452b
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: java
+Priority: optional
+Depends: openjdk-21-jre-headless (= 21.0.13-1+ocean1)
+Homepage: https://github.com/openjdk/jdk21u
+Description: Ocean-independent OpenJDK 21 development kit built from upstream jdk21u source
+Filename: pool/main/openjdk-21_21.0.13-1+ocean1_aarch64.deb
+Size: 80354476
+MD5sum: adf0e095f3f3cde888d8d07ad0c027fb
+SHA1: 79c57fb47cafbc013d3e568c296f5e23a8749729
+SHA256: da8ccf34390542ed497871af469d2bb0d0bf89ea55f92872cff066c9f76a1ed8
 
 Package: openjdk-21-jre-headless
+Version: 21.0.13-1+ocean1
 Architecture: aarch64
-Installed-Size: 249532
-Maintainer: OceanStudio <archive@ocean.studio>
-Version: 21.0.12-1+ocean4
-Homepage: https://openjdk.java.net
-Depends: libandroid-shmem, libandroid-spawn, libiconv, libjpeg-turbo, zlib, littlecms
-Recommends: ca-certificates-java, resolv-conf
-Description: Java runtime environment (headless)
-Replaces: openjdk-21 (<< 21.0.12-1+ocean4)
-Breaks: openjdk-21 (<< 21.0.12-1+ocean4)
-Filename: pool/main/openjdk-21-jre-headless_21.0.12-1+ocean4_aarch64.deb
-Size: 38441388
-MD5sum: 6a6e83a0feaca687332c0b96192384a2
-SHA1: 885c7922c79c50c97eab17ea957e7dffdfa848b5
-SHA256: 66c377aeacd83674814cbc2bf2857c5f7e2f467f6705cd24ed1e5f35fce008b4
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: java
+Priority: optional
+Homepage: https://github.com/openjdk/jdk21u
+Description: Ocean-independent OpenJDK 21 headless runtime built from upstream jdk21u source
+Replaces: openjdk-21 (<< 21.0.13-1+ocean1)
+Breaks: openjdk-21 (<< 21.0.13-1+ocean1)
+Filename: pool/main/openjdk-21-jre-headless_21.0.13-1+ocean1_aarch64.deb
+Size: 89237736
+MD5sum: 56b47107543559de688aa5502c893c63
+SHA1: 83fb2b0ef32d9b548ebe8d776d30947cc860c54a
+SHA256: d53b5202daff008397de2ea42479a9094111fe1ffb2090fa0c6e1b7e6ae239c4
 
 Package: openldap
 Architecture: aarch64

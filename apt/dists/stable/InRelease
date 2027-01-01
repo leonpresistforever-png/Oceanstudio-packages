@@ -9,21 +9,21 @@ Architectures: aarch64 all
 Components: main
 Description: Official Ocean APT Repository
 Acquire-By-Hash: yes
-Date: Fri, 01 Jan 2027 17:29:05 +0000
-Valid-Until: Thu, 01 Apr 2027 17:29:05 +0000
+Date: Fri, 01 Jan 2027 18:02:21 +0000
+Valid-Until: Thu, 01 Apr 2027 18:02:21 +0000
 MD5Sum:
- b4faa65596ed092c4a5528dd0ab018fd 4082083 main/binary-aarch64/Packages
- c704830e80ac2faa85a9c3d89903d6d6 892700 main/binary-aarch64/Packages.gz
+ 63589dcfaee53d2a89eb03294886585f 4082035 main/binary-aarch64/Packages
+ c1da7674fd0aeda1a4a98226393a60c7 892661 main/binary-aarch64/Packages.gz
 SHA1:
- f8e7665787e3d1dd15b4837908434e9a478b5074 4082083 main/binary-aarch64/Packages
- d3aa0c60732d6f3638c4eae1ffd510ad480935c6 892700 main/binary-aarch64/Packages.gz
+ a57244b78c2a7a60bf6f1e5a388f9004eea657bf 4082035 main/binary-aarch64/Packages
+ 9d294c0dc0b9c25b5bbdbf36d369530a9aa01562 892661 main/binary-aarch64/Packages.gz
 SHA256:
- 29e67a97c0224a1425147d8ac8789501a6c18f05c45df0b65a3906f371c034f3 4082083 main/binary-aarch64/Packages
- 788fe389775aab4ff171ac7b70a73d5738fa957d6f701b1b66f1c9452cdc570e 892700 main/binary-aarch64/Packages.gz
+ d9e44d86aad4152c6d4e1467777333b991fb655d2322e7ca55413eb84f251424 4082035 main/binary-aarch64/Packages
+ 74611ea0a579d9049a33d278af8a7ebb5d225b17e57ee57a4105a63de4c896e2 892661 main/binary-aarch64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQTebMe5ss9R2lQ0Zj9fu6EkgsRcwwUCazfiYQAKCRBfu6EkgsRc
-wza4AQDKVc3wyHHTgWr6dOZtgwkSAP0Cef0b0l7l5N59+a6koQEAhW+5M9VgBHh5
-OR0UEM4ntg7bAChDe+BdUr7gYdJf3A0=
-=6QlD
+iHUEARYIAB0WIQTebMe5ss9R2lQ0Zj9fu6EkgsRcwwUCazfqLQAKCRBfu6EkgsRc
+w/IHAP9StzOOCDQSUES5HEckd872yIyboSHmwLXKimu/DPXHwQEA7Z1Q98V8LByU
+rKF2riwKMrQYuoUZtexo40KxRP9j3AM=
+=R1sU
 -----END PGP SIGNATURE-----
