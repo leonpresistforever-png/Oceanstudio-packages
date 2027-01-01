@@ -1,0 +1,20 @@
+[
+  {
+    "source": "apt/pool/main/unzip_6.0-10_aarch64.deb",
+    "output": "staging/ocean-termux-clean/unzip_6.0-10+ocean1_aarch64.deb",
+    "version": "6.0-10+ocean1",
+    "sha256": "1f65a376ecd1bf6307dfc72a970773e7cb1259586525575369c83382aa4b034a",
+    "changes": [
+      "zipgrep shebang -> #!/data/data/studio.ocean.app/files/usr/bin/sh"
+    ]
+  },
+  {
+    "source": "apt/pool/main/apt_2.8.1-2_aarch64.deb",
+    "output": "staging/ocean-termux-clean/apt_2.8.1-2+ocean1_aarch64.deb",
+    "version": "2.8.1-2+ocean1",
+    "sha256": "a6f7395d95d38a2c9adc23d516b390e859b9d27465c753360eac03276f8f49b5",
+    "changes": [
+      "etc/apt/sources.list -> https://raw.githubusercontent.com/leonpresistforever-png/Oceanstudio-packages/main/apt"
+    ]
+  }
+]
