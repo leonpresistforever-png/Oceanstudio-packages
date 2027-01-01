@@ -1,0 +1,107 @@
+[
+  {
+    "package": "lua",
+    "version": "5.4.7-1+ocean1",
+    "deb": "lua_5.4.7-1+ocean1_aarch64.deb",
+    "size": 167120,
+    "sha256": "0e19b29097fbf4fd9674230087055471ce61b9a211a348a58d216cf55d0741b7",
+    "replaces": "nix-lazy-stub",
+    "elfCount": 2,
+    "elfs": [
+      {
+        "file": "bin/lua",
+        "size": 280384,
+        "minLoadAlign": 16384
+      },
+      {
+        "file": "bin/luac",
+        "size": 202624,
+        "minLoadAlign": 16384
+      }
+    ]
+  },
+  {
+    "package": "tree",
+    "version": "2.2.1-1+ocean1",
+    "deb": "tree_2.2.1-1+ocean1_aarch64.deb",
+    "size": 27532,
+    "sha256": "1a69c56efc2f133448e56e2629fcca1a3f2182232fd70d6d513022f0b3d00a90",
+    "replaces": "termux-flagged-elf",
+    "elfCount": 1,
+    "elfs": [
+      {
+        "file": "bin/tree",
+        "size": 79896,
+        "minLoadAlign": 16384
+      }
+    ]
+  },
+  {
+    "package": "dash",
+    "version": "0.5.12-1+ocean1",
+    "error": "Command '['make', '-j4']' returned non-zero exit status 2."
+  },
+  {
+    "package": "libzopfli",
+    "version": "1.0.3-6+ocean1",
+    "deb": "libzopfli_1.0.3-6+ocean1_aarch64.deb",
+    "size": 367076,
+    "sha256": "ccb2088dc9387616362802b2a0708c33e07ab2648fab8c642912a5094725fddc",
+    "replaces": "termux-flagged-elf",
+    "elfCount": 4,
+    "elfs": [
+      {
+        "file": "bin/zopfli",
+        "size": 10104,
+        "minLoadAlign": 16384
+      },
+      {
+        "file": "bin/zopflipng",
+        "size": 70912,
+        "minLoadAlign": 16384
+      },
+      {
+        "file": "lib/libzopfli.so",
+        "size": 70896,
+        "minLoadAlign": 16384
+      },
+      {
+        "file": "lib/libzopflipng.so",
+        "size": 1623080,
+        "minLoadAlign": 16384
+      }
+    ]
+  },
+  {
+    "package": "fmt",
+    "version": "1:11.2.0-1+ocean1",
+    "deb": "fmt_11.2.0-1+ocean1_aarch64.deb",
+    "size": 367048,
+    "sha256": "dfe04f2a9e91807a1d7b122eb79d1f911affdac5a4948c01c218792b49ff956d",
+    "replaces": "termux-flagged-elf",
+    "elfCount": 1,
+    "elfs": [
+      {
+        "file": "lib/libfmt.so",
+        "size": 1318424,
+        "minLoadAlign": 16384
+      }
+    ]
+  },
+  {
+    "package": "tinycc",
+    "version": "0.9.27-1+ocean1",
+    "deb": "tinycc_0.9.27-1+ocean1_aarch64.deb",
+    "size": 150408,
+    "sha256": "ba2bc24b7d696c14416572fd2c5261e2b15f27fe2cf18183e526350b0647dd47",
+    "replaces": "dummy-echo-stub",
+    "elfCount": 1,
+    "elfs": [
+      {
+        "file": "bin/tcc",
+        "size": 265296,
+        "minLoadAlign": 16384
+      }
+    ]
+  }
+]
