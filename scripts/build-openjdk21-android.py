@@ -150,6 +150,14 @@ def apply_ocean_android_patches(jdk_src: Path) -> None:
         "#ifdef __ANDROID__\n  (void)lmap;\n#else\n  int res_dli = ::dlinfo(lib, RTLD_DI_LINKMAP, &lmap);\n  if (res_dli == 0) {\n    l_path = lmap->l_name;\n  }\n#endif",
     )
 
+    # Android Bionic <sys/socket.h> does not transitively pull in <netinet/in.h> for sockaddr_in{,6}.
+    net_util_md_h = jdk_src / "src/java.base/unix/native/libnet/net_util_md.h"
+    replace_once(
+        net_util_md_h,
+        "#include <sys/socket.h>\n",
+        "#include <netinet/in.h>\n#include <sys/socket.h>\n",
+    )
+
 
 def write_wrappers(work: Path, tools: Path, target: str) -> tuple[Path, Path]:
     wrap_dir = work / "wrappers"

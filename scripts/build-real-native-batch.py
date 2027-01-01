@@ -210,6 +210,13 @@ def main() -> None:
                             ),
                             encoding="utf-8",
                         )
+                    jobs_c = src / "src/jobs.c"
+                    jtxt = jobs_c.read_text(encoding="utf-8")
+                    if "wait3(status, flags, NULL)" in jtxt:
+                        jobs_c.write_text(
+                            jtxt.replace("wait3(status, flags, NULL)", "wait4(-1, status, flags, NULL)", 1),
+                            encoding="utf-8",
+                        )
                     run(["./autogen.sh"], cwd=src)
                     env = dict(
                         os.environ,
@@ -294,6 +301,30 @@ def main() -> None:
                     shutil.copy2(src / "libtcc.a", dst_prefix / "lib/libtcc.a")
                     (dst_prefix / "include").mkdir(exist_ok=True)
                     shutil.copy2(src / "libtcc.h", dst_prefix / "include/libtcc.h")
+
+                elif name == "luau":
+                    bdir = work / "build-luau"
+                    run(
+                        [
+                            "cmake", "-S", src, "-B", bdir, "-G", "Ninja",
+                            "-DCMAKE_SYSTEM_NAME=Android",
+                            "-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a",
+                            "-DCMAKE_SYSTEM_VERSION=28",
+                            f"-DCMAKE_ANDROID_NDK={args.ndk.resolve()}",
+                            "-DCMAKE_BUILD_TYPE=Release",
+                            "-DLUAU_BUILD_TESTS=OFF",
+                            "-DCMAKE_CXX_FLAGS=-fPIC -O2",
+                            f"-DCMAKE_EXE_LINKER_FLAGS=-static-libstdc++ {ldflags}",
+                        ]
+                    )
+                    run(["cmake", "--build", bdir, "--target", "Luau.Repl.CLI", "Luau.Analyze.CLI", f"-j{args.jobs}"])
+                    for src_name, dst_name in (("luau", "luau"), ("luau-analyze", "luau-analyze")):
+                        found = next((p for p in (bdir / src_name, bdir / "bin" / src_name) if p.is_file()), None)
+                        if found is None:
+                            raise RuntimeError(f"Built Luau binary {src_name} not found under {bdir}")
+                        shutil.copy2(found, dst_prefix / "bin" / dst_name)
+                        run([strip, dst_prefix / "bin" / dst_name])
+                        (dst_prefix / "bin" / dst_name).chmod(0o755)
 
                 r = pack_deb(stage, args.output, meta, readelf, assess_deb)
                 receipts.append(r)

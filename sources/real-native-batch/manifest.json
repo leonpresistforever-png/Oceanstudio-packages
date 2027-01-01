@@ -62,6 +62,16 @@
       "section": "devel",
       "replaces": "dummy-echo-stub",
       "description": "Tiny C Compiler (tcc) compiled cleanly for Android aarch64"
+    },
+    {
+      "name": "luau",
+      "version": "0.751-1+ocean1",
+      "url": "https://codeload.github.com/luau-lang/luau/tar.gz/refs/tags/0.751",
+      "sha256": "d3646b335c301c2a178ebf4569d4e850941a98ae0a48c53e23d60ce002302112",
+      "homepage": "https://luau.org/",
+      "section": "interpreters",
+      "replaces": "new-package",
+      "description": "Luau 0.751 fast, small, safe, gradually typed embeddable scripting language (luau & luau-analyze)"
     }
   ]
 }

@@ -34,5 +34,150 @@
     "changes": [
       "Depends: apt (= 2.8.1-2) -> apt (= 2.8.1-2+ocean1)"
     ]
+  },
+  {
+    "source": "apt/pool/main/coding-ecosystem-suite_1.0.0-1_all.deb",
+    "output": "staging/ocean-termux-clean/coding-ecosystem-suite_1.0.0-1+ocean1_all.deb",
+    "version": "1.0.0-1+ocean1",
+    "sha256": "8767a1244f7617596e45394e59d646ef50ec0936ae64d65d41914323f9d9e883",
+    "changes": [
+      "Depends: invoke (= 1.0.0-1) -> invoke (= 3.0.4-1+ocean1)"
+    ]
+  },
+  {
+    "source": "ocean-ffmpeg-native (= 8.1.2-1+ocean2)",
+    "output": "staging/ocean-termux-clean/ffmpeg_8.1.2-1+ocean2_aarch64.deb",
+    "version": "8.1.2-1+ocean2",
+    "sha256": "3d2d84477c793e5529c0dc03d1922f351218909e15cb4be580e63bc70b377941",
+    "changes": [
+      "replaced glibc ffmpeg 8.1.2 with Android Bionic ocean-ffmpeg-native wrappers",
+      "added full libav*/libsw*/libmbed* Depends metadata",
+      "isolated $PREFIX/lib/ocean-ffmpeg symlinks to prevent Xzs_Construct liblzma shadowing"
+    ]
+  },
+  {
+    "source": "apt/pool/main/python_3.14.6-1_aarch64.deb",
+    "output": "staging/ocean-termux-clean/python_3.14.6-1+ocean1_aarch64.deb",
+    "version": "3.14.6-1+ocean1",
+    "sha256": "1fd7034dc9e8ee3645ad3bfe14f39361570a6f36b77e907f432bc2f937ab709a",
+    "changes": [
+      "patched _sysconfig_vars JSON (1113 keys preserved, 0 termux refs)",
+      "py3compile help text -> Ocean OS"
+    ]
+  },
+  {
+    "source": "apt/pool/main/python-ensurepip-wheels_3.14.6-1_all.deb",
+    "output": "staging/ocean-termux-clean/python-ensurepip-wheels_3.14.6-1+ocean1_all.deb",
+    "version": "3.14.6-1+ocean1",
+    "sha256": "aec5302e5adaf83e1a9446788e4ed6740c61022fb886b41ddc41cb5985cd5755",
+    "changes": [
+      "Depends: python (= 3.14.6-1) -> python (= 3.14.6-1+ocean1)"
+    ]
+  },
+  {
+    "source": "apt/pool/main/python-static_3.14.6-1_aarch64.deb",
+    "output": "staging/ocean-termux-clean/python-static_3.14.6-1+ocean1_aarch64.deb",
+    "version": "3.14.6-1+ocean1",
+    "sha256": "efc044b9dc6d510e38ca7e618c3c2e1c46f14faf66c1a6d5b39749871225060b",
+    "changes": [
+      "Depends: python (= 3.14.6-1) -> python (= 3.14.6-1+ocean1)"
+    ]
+  },
+  {
+    "source": "apt/pool/main/python-tkinter_3.14.6-1_aarch64.deb",
+    "output": "staging/ocean-termux-clean/python-tkinter_3.14.6-1+ocean1_aarch64.deb",
+    "version": "3.14.6-1+ocean1",
+    "sha256": "55b6b87bb2973b15466eaad5b45cf8137a92367d404ad6cd914769eadb2964a6",
+    "changes": [
+      "Depends: python (= 3.14.6-1) -> python (= 3.14.6-1+ocean1)"
+    ]
+  },
+  {
+    "source": "apt/pool/main/coreutils_9.11-1_aarch64.deb",
+    "output": "staging/ocean-termux-clean/coreutils_9.11-1+ocean1_aarch64.deb",
+    "version": "9.11-1+ocean1",
+    "sha256": "c97993e4da86741b08bc3a738de06aa262bfb6c7ca170dfc556ea53391432933",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/less_704_aarch64.deb",
+    "output": "staging/ocean-termux-clean/less_704+ocean1_aarch64.deb",
+    "version": "704+ocean1",
+    "sha256": "0f5006ec791ec9c3447ae5daa39e44d6f7a9ff4825c23958d8f3a611aeb931b6",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/lua54_5.4.8-10_aarch64.deb",
+    "output": "staging/ocean-termux-clean/lua54_5.4.8-10+ocean1_aarch64.deb",
+    "version": "5.4.8-10+ocean1",
+    "sha256": "f23362a90455c04eadf2bdce02afeb7110503bc92d75c79275231b44c4e5a805",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/micro_2.0.15-2_aarch64.deb",
+    "output": "staging/ocean-termux-clean/micro_2.0.15-2+ocean1_aarch64.deb",
+    "version": "2.0.15-2+ocean1",
+    "sha256": "807320dfbb8b0cc0ab3e4dbb332b899dce6ae3be88ac85a6d021913b836609d7",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/nano_9.2-1_aarch64.deb",
+    "output": "staging/ocean-termux-clean/nano_9.2-1+ocean1_aarch64.deb",
+    "version": "9.2-1+ocean1",
+    "sha256": "28793afad74adfcd42456f19d6a48eb92d0164c0a56093ee0dc57fbaf3250a76",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/util-linux_2.42.1-4_aarch64.deb",
+    "output": "staging/ocean-termux-clean/util-linux_2.42.1-4+ocean1_aarch64.deb",
+    "version": "2.42.1-4+ocean1",
+    "sha256": "f74b57ec2119f812aaffb9ca6b35d66344a029c98e38b7d11035e55d2c91ea7d",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/vim_9.2.1000_aarch64.deb",
+    "output": "staging/ocean-termux-clean/vim_9.2.1000+ocean1_aarch64.deb",
+    "version": "9.2.1000+ocean1",
+    "sha256": "f013d14294f654aa68bf63c44186ee34c21b7540e9785618eb56318960416420",
+    "changes": [
+      "postinst: termux_step_create_alternatives -> ocean_step_create_alternatives",
+      "prerm: termux_step_create_alternatives -> ocean_step_create_alternatives"
+    ]
+  },
+  {
+    "source": "apt/pool/main/lua54-static_5.4.8-10_aarch64.deb",
+    "output": "staging/ocean-termux-clean/lua54-static_5.4.8-10+ocean1_aarch64.deb",
+    "version": "5.4.8-10+ocean1",
+    "sha256": "78f99962f9786e86d771f8fd2da1361f84033fbe398c74a6b50203e5712716b6",
+    "changes": [
+      "Depends: lua54 (= 5.4.8-10) -> lua54 (= 5.4.8-10+ocean1)"
+    ]
+  },
+  {
+    "source": "apt/pool/main/util-linux-static_2.42.1-4_aarch64.deb",
+    "output": "staging/ocean-termux-clean/util-linux-static_2.42.1-4+ocean1_aarch64.deb",
+    "version": "2.42.1-4+ocean1",
+    "sha256": "912b06354351604917e93109b9ca14b8c738c6e2ebfcfe4dd1fa886f2cdcac22",
+    "changes": [
+      "Depends: util-linux (= 2.42.1-4) -> util-linux (= 2.42.1-4+ocean1)"
+    ]
   }
 ]
