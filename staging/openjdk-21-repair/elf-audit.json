@@ -1,0 +1,269 @@
+{
+  "auditedElfs": [
+    {
+      "file": "bin/jar",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jarsigner",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/java",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/javac",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/javadoc",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/javap",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jcmd",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jconsole",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jdb",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jdeprscan",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jdeps",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jfr",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jhsdb",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jimage",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jinfo",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jlink",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jmap",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jmod",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jpackage",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jps",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jrunscript",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jshell",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jstack",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jstat",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jstatd",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/jwebserver",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/keytool",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/rmiregistry",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "bin/serialver",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/jexec",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/jspawnhelper",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libattach.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libawt.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libawt_headless.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libdt_socket.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libextnet.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libfontmanager.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libfreetype.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libinstrument.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libj2gss.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libj2pcsc.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libj2pkcs11.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjaas.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjava.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjavajpeg.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjawt.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjdwp.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjimage.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjli.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libjsig.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/liblcms.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/lible.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libmanagement.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libmanagement_agent.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libmanagement_ext.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libmlib_image.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libnet.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libnio.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libprefs.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/librmi.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libsctp.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libsyslookup.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libverify.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/libzip.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/server/libjsig.so",
+      "minLoadAlign": 16384
+    },
+    {
+      "file": "lib/server/libjvm.so",
+      "minLoadAlign": 16384
+    }
+  ],
+  "version": "21.0.13-1+ocean1"
+}
