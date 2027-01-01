@@ -130,6 +130,14 @@ def apply_ocean_android_patches(jdk_src: Path) -> None:
         "  TARGETS += $(BUILD_LIBJSOUND)\n\nendif\nendif",
     )
 
+    # Android Bionic <linux/elf.h> already defines ELF_ST_TYPE(x) and omits glibc ELF64_ST_TYPE.
+    elf_file_hpp = jdk_src / "src/hotspot/share/utilities/elfFile.hpp"
+    replace_once(
+        elf_file_hpp,
+        "#if !defined(_ALLBSD_SOURCE) || defined(__APPLE__)\n#define ELF_ST_TYPE ELF64_ST_TYPE\n#endif",
+        "#if (!defined(_ALLBSD_SOURCE) || defined(__APPLE__)) && !defined(__ANDROID__)\n#define ELF_ST_TYPE ELF64_ST_TYPE\n#endif",
+    )
+
 
 def write_wrappers(work: Path, tools: Path, target: str) -> tuple[Path, Path]:
     wrap_dir = work / "wrappers"
