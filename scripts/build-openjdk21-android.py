@@ -158,6 +158,14 @@ def apply_ocean_android_patches(jdk_src: Path) -> None:
         "#include <netinet/in.h>\n#include <sys/socket.h>\n",
     )
 
+    # Android Bionic omits glibc prstatus_t/sys/procfs.h needed by Hotspot Serviceability Agent (libsaproc).
+    sa_lib_gmk = jdk_src / "make/modules/jdk.hotspot.agent/Lib.gmk"
+    replace_once(
+        sa_lib_gmk,
+        "TARGETS += $(BUILD_LIBSA)\n",
+        "# Disabled for Android API 28 Bionic (no prstatus_t)\n",
+    )
+
 
 def write_wrappers(work: Path, tools: Path, target: str) -> tuple[Path, Path]:
     wrap_dir = work / "wrappers"
