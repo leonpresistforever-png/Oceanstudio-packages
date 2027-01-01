@@ -304,6 +304,15 @@ def main() -> None:
             dep_replace=("invoke (= 1.0.0-1)", "invoke (= 3.0.4-1+ocean1)"),
         )
     )
+    receipts.append(
+        repack_deb(
+            ROOT / "apt/pool/main/ocean-ai-dev-superpack_1.0.0-1_all.deb",
+            OUT_DIR / "ocean-ai-dev-superpack_1.0.0-1+ocean1_all.deb",
+            "1.0.0-1+ocean1",
+            lambda _stage: [],
+            dep_replace=("coding-ecosystem-suite (= 1.0.0-1)", "coding-ecosystem-suite (= 1.0.0-1+ocean1)"),
+        )
+    )
     receipts.append(build_ocean_ffmpeg_deb(OUT_DIR / "ffmpeg_8.1.2-1+ocean2_aarch64.deb"))
     receipts.append(
         repack_deb(

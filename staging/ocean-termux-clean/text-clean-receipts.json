@@ -179,5 +179,14 @@
     "changes": [
       "Depends: util-linux (= 2.42.1-4) -> util-linux (= 2.42.1-4+ocean1)"
     ]
+  },
+  {
+    "source": "apt/pool/main/ocean-ai-dev-superpack_1.0.0-1_all.deb",
+    "output": "staging/ocean-termux-clean/ocean-ai-dev-superpack_1.0.0-1+ocean1_all.deb",
+    "version": "1.0.0-1+ocean1",
+    "sha256": "965aaa2e16da2d0fa9058f46fc40312e6db5345c045ba3598d741a450b6ec140",
+    "changes": [
+      "Depends: coding-ecosystem-suite (= 1.0.0-1) -> coding-ecosystem-suite (= 1.0.0-1+ocean1)"
+    ]
   }
 ]
