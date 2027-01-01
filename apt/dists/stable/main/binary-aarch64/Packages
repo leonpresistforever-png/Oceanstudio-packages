@@ -42584,7 +42584,7 @@ SHA1: 9bfee97ae7348a7cae4621eb64cfa325f8f3dcbd
 SHA256: 0d4cdaa6da1e43237be4488937839e5704ac63e0d26e8bd4334cb8413f263d57
 
 Package: libavcodec
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -42592,14 +42592,14 @@ Priority: optional
 Depends: libavutil, libswresample
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libavcodec
-Filename: pool/main/libavcodec_8.1.2-1+ocean1_aarch64.deb
-Size: 4663276
-MD5sum: 9a7fde311a6987fee12a617e79c9ee45
-SHA1: 7d9ffeea20838c368d899008ecc5c2833b0bd727
-SHA256: f446db1bc10861ca0f719ba69922c41c813ea9b188a7e12daafe4555babc12f3
+Filename: pool/main/libavcodec_8.1.2-1+ocean2_aarch64.deb
+Size: 4668556
+MD5sum: e75f90b20737b05f623c03c1024c0b0d
+SHA1: 3c628b1446d60a0a4d647ae69674b75eca1fc807
+SHA256: 91d1d210b8bb6f36a3b123a3df162398ddd59933a716a8ff99279e7fed27277f
 
 Package: libavdevice
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -42607,14 +42607,14 @@ Priority: optional
 Depends: libavformat, libavcodec, libavfilter, libavutil
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libavdevice
-Filename: pool/main/libavdevice_8.1.2-1+ocean1_aarch64.deb
-Size: 34724
-MD5sum: 4a86b187b4fbf5a825ec9da100e51b19
-SHA1: edf5327019daca8d29277b02e67867d5cb37de62
-SHA256: d1b7e8ee8f5d4a2e46c9f57ca68aa7ad0b34396714f8f429ad03ba5dd95b0de1
+Filename: pool/main/libavdevice_8.1.2-1+ocean2_aarch64.deb
+Size: 34736
+MD5sum: 5e6652118a20f439c64c87b14ece7bbf
+SHA1: beeda02a3864c0521268d9ed0b8ad25540fdacc1
+SHA256: 8f3b398a0de559235692261366534dfdee2b06360f3d82da402b18a674420e1e
 
 Package: libavfilter
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -42622,14 +42622,14 @@ Priority: optional
 Depends: libavformat, libavcodec, libswscale, libswresample, libavutil
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libavfilter
-Filename: pool/main/libavfilter_8.1.2-1+ocean1_aarch64.deb
-Size: 1205936
-MD5sum: 593ea64671bb7dff32e28cae86049baf
-SHA1: d863c4733656b6067b159f4d9772c0bf21f73147
-SHA256: 9673d1ddfc09da70472fcfd29c0227617f3d78bc1b0f82ae5b01a1fe3afbf603
+Filename: pool/main/libavfilter_8.1.2-1+ocean2_aarch64.deb
+Size: 1206068
+MD5sum: b742b0a1968555fd5ce3265a5e032824
+SHA1: 58cd64701566ae57fdf9911a3421929147fa0cdf
+SHA256: 712c663b189ab3f25b555ebc8bdf66868186c2213a0f8bb6c68b9ba3dc4ba19e
 
 Package: libavformat
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -42637,11 +42637,11 @@ Priority: optional
 Depends: libavcodec, libavutil, libmbedtls, libmbedx509, libmbedcrypto
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libavformat
-Filename: pool/main/libavformat_8.1.2-1+ocean1_aarch64.deb
-Size: 979092
-MD5sum: cbe605cb04efc9503bbb1b3925551bc3
-SHA1: 132d657b13126e0b536cd051d1c7a3f4b7740220
-SHA256: 825bf6798c8feadd340714d8ab97d5ea04c4f344a99d140431d12f10f3693f00
+Filename: pool/main/libavformat_8.1.2-1+ocean2_aarch64.deb
+Size: 978928
+MD5sum: 06b9ce79263a78f0fe53d2f0ce82391a
+SHA1: af64c2df91b47fb1b31293657537c7271ab79d97
+SHA256: d9c9fd6a5c1c2366905c55fe33ef4941de662079f26e61641f287147cb40777f
 
 Package: libavif
 Architecture: aarch64
@@ -42658,18 +42658,18 @@ SHA1: 4a18a52c943ec4654957a2af8e09c146d2c00a94
 SHA256: fe0ee07e29f92894ca9a9860fa71bddf6c597a50c13baddc4e6c036b1de6142e
 
 Package: libavutil
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
 Priority: optional
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libavutil
-Filename: pool/main/libavutil_8.1.2-1+ocean1_aarch64.deb
-Size: 255040
-MD5sum: 6ec30bf3cd075485af5418b7646f67db
-SHA1: b8d68197014e5c0bb6d8352ba029abdcca4f958c
-SHA256: 2c6bf5ecc575a62418bb1a9a374e85ee48ab77008b1f55ebb8b3be7ee78c64d7
+Filename: pool/main/libavutil_8.1.2-1+ocean2_aarch64.deb
+Size: 255492
+MD5sum: bfe048ef1a1db2e075594c8e3f12305d
+SHA1: 4d65d89f78f763286039afee3db5e889d74f45e8
+SHA256: 73922871c277e4f13d91cc8e55afe7a474c9bfad300f29310eaa9cbb92f732de
 
 Package: libblkid
 Architecture: aarch64
@@ -43823,21 +43823,21 @@ SHA1: 46c775bbfafc18e062f4435ed36473949db379be
 SHA256: fc5ab0aefa2a25302d30bb81761d9cae3106b33faacec24c1839d9d6d6a76535
 
 Package: libmbedcrypto
-Version: 3.6.4-1+ocean1
+Version: 3.6.4-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
 Priority: optional
 Homepage: https://github.com/Mbed-TLS/mbedtls
 Description: Upstream Android API 28 build of libmbedcrypto
-Filename: pool/main/libmbedcrypto_3.6.4-1+ocean1_aarch64.deb
-Size: 688328
-MD5sum: cc9f9aebd4076836056a086be65a880c
-SHA1: bc5ea2bcf525212419c479543cc0fbc8adb70605
-SHA256: 5db1c22912b318069414fd9d954515ac9f3ca068ff0dfb7276a9fcab6402873d
+Filename: pool/main/libmbedcrypto_3.6.4-1+ocean2_aarch64.deb
+Size: 689172
+MD5sum: 5134249c4c316de00eb90ee9571e6f8a
+SHA1: 504aad10805b8ea86f73ddfc01873911436cdc9e
+SHA256: d2a6aa95ea645d62f80e457548dfc9add80286013bf8a41812f66e46c355960f
 
 Package: libmbedtls
-Version: 3.6.4-1+ocean1
+Version: 3.6.4-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -43845,14 +43845,14 @@ Priority: optional
 Depends: libmbedx509, libmbedcrypto
 Homepage: https://github.com/Mbed-TLS/mbedtls
 Description: Upstream Android API 28 build of libmbedtls
-Filename: pool/main/libmbedtls_3.6.4-1+ocean1_aarch64.deb
-Size: 343752
-MD5sum: d746ea924ba57c1208e2657fe09f72ce
-SHA1: ed8b098e90e42b98917b2945a87228e892f91b93
-SHA256: 830ab6232545af97f708b7a130a887272c1df0039d1e1b5f69e79f920b35f4dd
+Filename: pool/main/libmbedtls_3.6.4-1+ocean2_aarch64.deb
+Size: 343664
+MD5sum: ba2592961b2a31a33cd116229e378f1f
+SHA1: fed49e5d906cbaa1691f717c357e78656d2d92a6
+SHA256: ff389d44ef8845336f59422b242b033815dee430900e6dcb2e0d5ac9e93529fd
 
 Package: libmbedx509
-Version: 3.6.4-1+ocean1
+Version: 3.6.4-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -43860,11 +43860,11 @@ Priority: optional
 Depends: libmbedcrypto
 Homepage: https://github.com/Mbed-TLS/mbedtls
 Description: Upstream Android API 28 build of libmbedx509
-Filename: pool/main/libmbedx509_3.6.4-1+ocean1_aarch64.deb
-Size: 99908
-MD5sum: 2f4f5012f5a7c532784238d2cc972b9d
-SHA1: 5c1c2579646755638e72c8b004838b8484efe263
-SHA256: 025c0bb496be37124a0137f6cfd2ecdc47ca0a85350d7d27591a460acb0978a9
+Filename: pool/main/libmbedx509_3.6.4-1+ocean2_aarch64.deb
+Size: 100000
+MD5sum: cb8a17d7f7f7a67b25ac897ab6c47641
+SHA1: 78f493ccb8e03f56e67462ba20f4789a5deeafa6
+SHA256: c140ff8fdadda9f03c5905aedc290f86610f07451b624f5c2f1b144bf3814e65
 
 Package: libmd
 Architecture: aarch64
@@ -44682,7 +44682,7 @@ SHA1: 171276d8bececaaefb85eca7e39e57d461b341ce
 SHA256: 8d743ddf97808794e0cd859b15972b3f62b5ab7fb2b74ec9247ba4564bb29ae5
 
 Package: libswresample
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -44690,14 +44690,14 @@ Priority: optional
 Depends: libavutil
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libswresample
-Filename: pool/main/libswresample_8.1.2-1+ocean1_aarch64.deb
-Size: 48544
-MD5sum: 8378f8f05fa8168e57edccc19760ebef
-SHA1: 0f41778c146ffb6850b6001ce9efdfccbe70eb37
-SHA256: f7f7c85c866d856e18d63c8066c506ab2e1f96c856ee500aa8e719f07848dc19
+Filename: pool/main/libswresample_8.1.2-1+ocean2_aarch64.deb
+Size: 48572
+MD5sum: 8df07598cd4a0634a288f635f0935110
+SHA1: 730b73904e0334db3a69a3aa2afc1870b97e01e9
+SHA256: 75936d28f7c8ea243e073446f83eeeb8d48f14395529df2047b36ee61c07de10
 
 Package: libswscale
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -44705,11 +44705,11 @@ Priority: optional
 Depends: libavutil
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of libswscale
-Filename: pool/main/libswscale_8.1.2-1+ocean1_aarch64.deb
-Size: 375480
-MD5sum: 105948e650e45f8163d25dc40a414ab9
-SHA1: cc051070b48571ca77c942bd7b37e54403dd19f9
-SHA256: 448354ee5ce54c6490b1b4364e873b83842f982bf96f26adc96518ed53dc1b49
+Filename: pool/main/libswscale_8.1.2-1+ocean2_aarch64.deb
+Size: 375912
+MD5sum: a1237a76671c632d5225aa70055acc7b
+SHA1: b101a1ed522b17dcae4a8f1df9c7c73f34ded1f9
+SHA256: 3b0c645f5d83165ccd53c137c4e796f8ebaa2adec04eba7068cfc76474e937ee
 
 Package: libtalloc
 Architecture: aarch64
@@ -45136,18 +45136,18 @@ SHA1: 9e470726bc02121e0f1da6b21c9bae071959394e
 SHA256: 61090caf003150e513abda7232a30b310dfe6c9e74f2ea711cfe93c14868b261
 
 Package: libwebsockets
-Version: 4.3.3-1+ocean1
+Version: 4.3.3-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
 Priority: optional
 Homepage: https://github.com/warmcat/libwebsockets
 Description: Upstream Android API 28 build of libwebsockets
-Filename: pool/main/libwebsockets_4.3.3-1+ocean1_aarch64.deb
-Size: 611896
-MD5sum: a329c2396972d499d60c6bdeb5e74cdb
-SHA1: 83bcc4198aca93d4378652bed29e3acdbc093757
-SHA256: add86bd2050034ce1d4a16c058c789cf8e23bb2da4856c7d25439e8a60a7cd23
+Filename: pool/main/libwebsockets_4.3.3-1+ocean2_aarch64.deb
+Size: 611984
+MD5sum: 48563568a22778e9aa7d36aa556fda48
+SHA1: 9bda122f87623bba1659505973c8f6e7670fc4cd
+SHA256: 82a861d04696f6702c87afa262b107c05b575f9d12cf49edc4c1692700aa0e0e
 
 Package: libx11
 Architecture: aarch64
@@ -46939,18 +46939,18 @@ SHA1: 7a03ba4dc67e8177a30cfcd3600071d85cd16848
 SHA256: e5a593b1700319894ce485062a652bacbb4455a999b4e2a262abcbcbeccf7cc8
 
 Package: mandoc
-Version: 1.14.6-1+ocean1
+Version: 1.14.6-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
 Priority: optional
 Homepage: https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz
 Description: Upstream Android API 28 build of mandoc
-Filename: pool/main/mandoc_1.14.6-1+ocean1_aarch64.deb
-Size: 194716
-MD5sum: 7d052024419d847e421fef0ab6d6db42
-SHA1: 3520a249243bc2fdafc4006b890fa5d787cd5d1b
-SHA256: f99ee370869690bac71435dfb3d9b365f17f4d7fdd098614aa9076a3e1ef4043
+Filename: pool/main/mandoc_1.14.6-1+ocean2_aarch64.deb
+Size: 195256
+MD5sum: 7c709bbe0400ac7278c88ff24176226f
+SHA1: 0970dac9a3afcdae2ba3675838e3efe03cdf6487
+SHA256: d41a551034bbbbb09908619890d519978a86867345441a3b6ab17951f558bdc5
 
 Package: manpage-troff-linter
 Version: 1.0.0-2+ocean1
@@ -53482,7 +53482,7 @@ SHA1: e481d9e0bb04789af988b4108b7c9944a40d6ac9
 SHA256: dcb29329ac8a95284a1913155adc8998ee3dc9b62eb31250b62c79868be93326
 
 Package: npm
-Version: 11.19.1-2+ocean1
+Version: 11.19.1-2+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
@@ -53493,11 +53493,11 @@ Replaces: npx (<< 11.19.1)
 Breaks: npx (<< 11.19.1)
 Provides: npx (= 11.19.1)
 Description: Official npm CLI with relocation-safe Ocean Android launchers
-Filename: pool/main/npm_11.19.1-2+ocean1_all.deb
-Size: 1840016
-MD5sum: e25ac4cb8e2954cf53a3df405d2e89a6
-SHA1: 19154120d74f21c809672e7a90dc7551a0f5f7b8
-SHA256: d2bb4c3f2f6cf04497ff536819a4c7d27808f169297415d3543432d6a4414748
+Filename: pool/main/npm_11.19.1-2+ocean2_all.deb
+Size: 1839532
+MD5sum: 01d63d8caaa9b525d2216d86bdbdd09c
+SHA1: d58c976cb2ff3df4ace38d037e7bdf8927f17ba8
+SHA256: f6d16ec449f1704cf6290192434cd365604a12e831cf1f5fcf3896da2c0ebea8
 
 Package: npm-audit-tool
 Version: 1.0.0-1
@@ -54489,20 +54489,20 @@ SHA1: 594da72d42fd3ace7696351c5a3d7cfce3e1cf0b
 SHA256: 0b5396e2b0eac123d709a407c1613f82061ff27878ae1769182f6c4e9c4265a5
 
 Package: ocean-apk
-Version: 1.1.0
+Version: 1.1.0-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 20
 Depends: aapt | aapt2, unzip
 Section: utils
 Priority: optional
 Homepage: https://ocean.studio
 Description: Native system-level Android APK and package management utility
-Filename: pool/main/ocean-apk_1.1.0_all.deb
-Size: 3412
-MD5sum: 98cfec190ca52d14c45a95aad93bb258
-SHA1: cae9c18be6cff04a4d581b33bb204cb8046443f4
-SHA256: aeae255ae0476f80efb90d772ae82b4056f3cb35a4cf29146899111d1640e13c
+ Clean Ocean-independent build replacing the legacy search path fallback.
+Filename: pool/main/ocean-apk_1.1.0-1+ocean1_all.deb
+Size: 3500
+MD5sum: de39a037e61a848c91a2b6dddfdb7a88
+SHA1: 005435b596918e3403e3c808d8cde85d5b2fc36d
+SHA256: 834d9f79c7cfda814494e644c2a65641dd22773ec250e3c8fc7cda32b821c8e9
 
 Package: ocean-apksigner
 Version: 1.0.0
@@ -56469,7 +56469,7 @@ SHA1: 480cc87e8e5dedb47e8368987fd8e22958134092
 SHA256: bb075082e0e37c9404469315975c9791aac5e841ac98cc51f54123ce733d0cdd
 
 Package: ocean-ffmpeg-native
-Version: 8.1.2-1+ocean1
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -56477,11 +56477,11 @@ Priority: optional
 Depends: libavdevice, libavfilter, libavformat, libavcodec, libswresample, libswscale, libavutil
 Homepage: https://github.com/FFmpeg/FFmpeg
 Description: Upstream Android API 28 build of ocean-ffmpeg-native
-Filename: pool/main/ocean-ffmpeg-native_8.1.2-1+ocean1_aarch64.deb
-Size: 181560
-MD5sum: b78600c787a3e33d889a96a25432da2f
-SHA1: 8cebf55720ce2326c5dde1414005494decb0d818
-SHA256: 26294406e449da3c0cd05a8db083587d12c888a7b31a2d1f855bb00659dd30ff
+Filename: pool/main/ocean-ffmpeg-native_8.1.2-1+ocean2_aarch64.deb
+Size: 181796
+MD5sum: 2ee58b83073d6f5f6dc95f3a52570603
+SHA1: 2cee35e5e239aa879f03ab2ffde74fdabe486a52
+SHA256: 68b49de311e199bfeb4a27fc9a6a7642e84e370adf3a074d995ff789fcba6d66
 
 Package: ocean-file-bytes
 Version: 1.0.0-1
@@ -56738,6 +56738,23 @@ Size: 824
 MD5sum: 973143b9454e414dee5cab910294e52c
 SHA1: 9af45fd850496a9d5e1a2fb097dc84e90cdbf90d
 SHA256: 7dcec9096467d244ce46e6eb61faff992b61024ec3efcc7f277360fa618e6636
+
+Package: ocean-flare
+Version: 1.0.0-1+ocean1
+Architecture: all
+Maintainer: OceanStudio <packages@ocean.studio>
+Depends: python
+Section: graphics
+Priority: optional
+Homepage: https://github.com/leonpresistforever-png/Oceanstudio-packages
+Description: Procedural 2D VFX texture, flipbook, alpha extractor, and 3D OBJ/GLB mesh studio
+ Zero-dependency procedural VFX asset generator with Roblox Luau assembly export,
+ optional Roblox Open Cloud upload, and capability reporting for AI agents.
+Filename: pool/main/ocean-flare_1.0.0-1+ocean1_all.deb
+Size: 14396
+MD5sum: 3e1dc603579ba518a60faa13f7f3870d
+SHA1: 9fa67d9f6a08988766a98facbf04e99843d4df21
+SHA256: d50343cdb616d546afaef78c985841cb1dedfd57f898967036fc42d46a87eaf3
 
 Package: ocean-focus
 Version: 1.0.0-1
@@ -57072,7 +57089,7 @@ SHA1: a757ea5ca95143ccfb650d438de24b1dda392a51
 SHA256: b4f84156f56dde9844648fb64bf0080a5916347cc4f47bc9a5f3c5524d037b6f
 
 Package: ocean-gateway
-Version: 4.0.0-1+ocean1
+Version: 4.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
@@ -57080,11 +57097,11 @@ Section: net
 Depends: nodejs (>= 22), ca-certificates
 Homepage: https://github.com/leonpresistforever-png/Oceanstudio-packages
 Description: Independent Ocean encrypted account gateway with browser authorization and OpenAI-compatible inference
-Filename: pool/main/ocean-gateway_4.0.0-1+ocean1_all.deb
-Size: 18712
-MD5sum: 35961900eea3a3fa9659a5b0ceb8e4d7
-SHA1: 65d17bd7e4f44f7391db39d975d55bfde62baa4e
-SHA256: 864dcc305289651e4ae18d0a5c9ec1a530c408201e155f43d5c014ff32084d3f
+Filename: pool/main/ocean-gateway_4.0.0-1+ocean2_all.deb
+Size: 19020
+MD5sum: c598e20a89e9f7ad4f4515100c60419d
+SHA1: e1c1420714b8e27525dbe8b8be3a429d7efa5f1b
+SHA256: 7aeceb90308fe8e1d95a2446dd6de14f8bf8ab1f7f7596f7b0b2fedb91f27eb4
 
 Package: ocean-gitx-author
 Version: 1.0.0-1
@@ -60834,18 +60851,18 @@ SHA1: 2596e953d0f0eb93f87544ad706076df268f6131
 SHA256: 6c41b2e0e2e17d60ac0fe5b6f028e9c0f2c9e07326b12cf143c5a639f723b8da
 
 Package: ocean-llama-runtime
-Version: 10818-1+ocean1
+Version: 10818-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
 Priority: optional
 Homepage: https://github.com/ggml-org/llama.cpp
 Description: Upstream Android API 28 build of ocean-llama-runtime
-Filename: pool/main/ocean-llama-runtime_10818-1+ocean1_aarch64.deb
-Size: 27424220
-MD5sum: 35b2810944fc69e4041ea8559076c1dd
-SHA1: 6ba2297967e514695b3edbc04cd5e45c87592ca6
-SHA256: 6a21f99e602fed5b4462d5a806a25a91b9f584d8053676b1a19371aad117d8f8
+Filename: pool/main/ocean-llama-runtime_10818-1+ocean2_aarch64.deb
+Size: 24258268
+MD5sum: 8bdf17d6c030ba2fe6ece47f85c8a31b
+SHA1: 584c7033a096ce7eec4057b199c3e12baa4e27b7
+SHA256: ea1a11bf3f2ef3579fa5fa33b863393dfde2f6a8650cb2ce3155dead9507447f
 
 Package: ocean-long-press
 Version: 1.0.0-1
@@ -60862,6 +60879,24 @@ Size: 834
 MD5sum: ab67fd9d64cd36f7ae8bfb3eafdcc3b7
 SHA1: 8b8c4492ece0aecc3ca5fb363ca272b91934591a
 SHA256: f6088e97c1f51c65356f5bbee77126463dbcb44855482ecc6bbf0172203e1f4c
+
+Package: ocean-mcp-server
+Version: 1.0.0-1+ocean1
+Architecture: all
+Maintainer: OceanStudio <packages@ocean.studio>
+Depends: nodejs (>= 20)
+Recommends: cloudflared, ocean-flare
+Section: net
+Priority: optional
+Homepage: https://github.com/leonpresistforever-png/Oceanstudio-packages
+Description: Streamable HTTP MCP server for Ocean Terminal, Asset Library, Flare VFX, and Viewport
+ Exposes terminal batch execution, filesystem, Library, Ocean Flare 2D/3D baking,
+ and live viewport screenshot hooks with bearer auth and optional Cloudflare HTTPS tunnel.
+Filename: pool/main/ocean-mcp-server_1.0.0-1+ocean1_all.deb
+Size: 8944
+MD5sum: 15c6060cfe8d339381d036d6ec314a80
+SHA1: 6d82b06ef15911750aa589bd7448992776ff3d2a
+SHA256: c97d65ceb5821fa49676993afefca3fa7b0e8d1861e71fef4f875e9c1015a9a6
 
 Package: ocean-media-info
 Version: 1.0.0-1
@@ -65517,18 +65552,18 @@ SHA1: 037539e0a4a6a16f5ce55d45b1e440f614250a84
 SHA256: 55d17eb33d6ccb726ecd907c0871d57fe10ebe6003a13b896740c75c364005ba
 
 Package: ocean-python-site
-Version: 1.0.0-1+ocean1
+Version: 1.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
 Depends: python (>= 3.14.6)
 Description: Shared additive import path and entry point loader for upstream Python libraries
-Filename: pool/main/ocean-python-site_1.0.0-1+ocean1_all.deb
-Size: 1160
-MD5sum: 39663f7f090c7240fc542c8c53f2e84b
-SHA1: 3e961f49002e78c6973852d6315a939718c2b060
-SHA256: 23f1128950377512bafb9e28b0078bc7c6ecd9485acf7ad9178084cf36601974
+Filename: pool/main/ocean-python-site_1.0.0-1+ocean2_all.deb
+Size: 1152
+MD5sum: 72a9f11bc6a8e3f1c7f07e244f5d6cbb
+SHA1: da4f816abaa8214214378dd61175403eb1fea8c0
+SHA256: 69c7be70972e32a93b759788f25ebc6c0db25fabc2b7bf42d26c4a300b377fee
 
 Package: ocean-quick-settings
 Version: 1.0.0-1
@@ -65819,18 +65854,18 @@ SHA1: 5aec233229cb3c1abbbd8141efe67ff264e33112
 SHA256: da0c4ba7347a4fbb88814fb89d3bed470503834efdce6cb956a39302e983ae26
 
 Package: ocean-runtime-compat
-Version: 1.0.1-1+ocean1
+Version: 1.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: utils
 Depends: python
 Description: Inspect runtime compatibility, repair npm launchers and provide the missing Ocean shebang helper
-Filename: pool/main/ocean-runtime-compat_1.0.1-1+ocean1_all.deb
-Size: 3508
-MD5sum: 010399020967f4c014edd9543e4341f4
-SHA1: 1e5c699045907bcc7b2e5315ffbfb9ee9095e99d
-SHA256: 7f3641bf56a011ba97153f9164094489b70bf42460b2e63dd50663a17d6eef2a
+Filename: pool/main/ocean-runtime-compat_1.0.1-1+ocean2_all.deb
+Size: 3500
+MD5sum: d840d5b63be248377bd299f04610b6d4
+SHA1: 3e7f14035bd61e4012b0a7766c623cb217419a3c
+SHA256: 8672cfc0a2ff3cc01026686ddcd1faafd58b34dae7dca4fdd582f14c448bf244
 
 Package: ocean-runtime-ocean-workbench
 Version: 1.0.0-1
@@ -75359,7 +75394,7 @@ SHA1: aee72f0dce276963dd052926ce6043b02e121cc6
 SHA256: 26f66cf270bc1d6b53687d23132eecaf8c1d361e279897e72f1257d18f6657a5
 
 Package: ollama-cli
-Version: 0.35.0-1+ocean1
+Version: 0.35.0-1+ocean2
 Architecture: aarch64
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: libs
@@ -75367,11 +75402,11 @@ Priority: optional
 Provides: ollama
 Homepage: https://github.com/ollama/ollama
 Description: Upstream Android API 28 build of ollama-cli
-Filename: pool/main/ollama-cli_0.35.0-1+ocean1_aarch64.deb
-Size: 9500496
-MD5sum: 043e25164f3ddab8489fa5bf811a5a79
-SHA1: 529d66df14d4ebf6887c521fabbc81921f4b2bce
-SHA256: 17e581b3bc40e310ec313ec32bec482e97284eb22b3cbdd4f6e644d68a68d7de
+Filename: pool/main/ollama-cli_0.35.0-1+ocean2_aarch64.deb
+Size: 9505944
+MD5sum: 3a7f467bcb63963bd86263ee8e5d85b6
+SHA1: e8dba5f75c57e06676bab54d2bd7aef655f81624
+SHA256: f52d2a8a4c06088b1b949a02318c551f8fa8ad9ecbad9c48f2e893dbe3a3add6
 
 Package: one-gadget
 Version: 1.9.0
@@ -80887,559 +80922,559 @@ SHA1: 3f24a24a6171eeabe1b6712babb14b0a731ba72e
 SHA256: 20d377c1ff164dc0e729016728c8910cb616de83e7858deb9ab808ce1d094f13
 
 Package: python-aiofiles
-Version: 25.1.0-1+ocean1
+Version: 25.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/aiofiles/
 Description: File support for asyncio.
-Filename: pool/main/python-aiofiles_25.1.0-1+ocean1_all.deb
+Filename: pool/main/python-aiofiles_25.1.0-1+ocean2_all.deb
 Size: 12280
-MD5sum: cc95426aabe00e0150b2c0c3653f186a
-SHA1: abba17b7ac8c09add8fe47f2f1f8c0c1e77ac7b5
-SHA256: 3d855f7b5bf734681f17bedc520556e40961b43215de121cd5685e6dd9fbb8df
+MD5sum: 0b60141519da969203e40742f1a30af9
+SHA1: 9556fb386aa068543752aaef62d5547018e81d8f
+SHA256: c97277580c3a490bf0fb9ca56ed29d7454827575031dc52bb51efbd440bf1327
 
 Package: python-aiohappyeyeballs
-Version: 2.7.1-1+ocean1
+Version: 2.7.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/aiohappyeyeballs/
 Description: Happy Eyeballs for asyncio
-Filename: pool/main/python-aiohappyeyeballs_2.7.1-1+ocean1_all.deb
+Filename: pool/main/python-aiohappyeyeballs_2.7.1-1+ocean2_all.deb
 Size: 13488
-MD5sum: 1732570b266ab1a56a6810edc1419442
-SHA1: 0f5a89e99dacfec1b1dff78a5e82186faa51f417
-SHA256: ce31da6c4bf3f745b679830a0c12c662a5dbd67f0cf900cf0b75461ba5e02015
+MD5sum: 7b5c8e204aa46629f85fa30fddbb0df8
+SHA1: 4f0404ba01cf5e95a3add9286cecdd2008ab9614
+SHA256: 512d15490f912da1965caa8df494ca4fd60b51c193b18199d7bfe94683b0b930
 
 Package: python-aiosqlite
-Version: 0.22.1-1+ocean1
+Version: 0.22.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/aiosqlite/
 Description: asyncio bridge to the standard sqlite3 module
-Filename: pool/main/python-aiosqlite_0.22.1-1+ocean1_all.deb
-Size: 14096
-MD5sum: 1586d359d836fb44f1cf5adba81331df
-SHA1: 211d9d86de8b53a403e4256965bd044bcfbd3a2d
-SHA256: 3a9a3482ee155d9de1534991203f56ab7ca24f81681bb3295d6be62084475418
+Filename: pool/main/python-aiosqlite_0.22.1-1+ocean2_all.deb
+Size: 14108
+MD5sum: 9c20be10f85b000a4cf2a93681ce9941
+SHA1: 9b7969f7810dd41d28a62933fa1e21f4d4585044
+SHA256: 086d0769028f735b7d43bab608d09a1223260bdeffebaeb1b590acd856f3a947
 
 Package: python-annotated-doc
-Version: 0.0.5-1+ocean1
+Version: 0.0.5-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/annotated-doc/
 Description: Document parameters, class attributes, return types, and variables inline, with Annotated.
-Filename: pool/main/python-annotated-doc_0.0.5-1+ocean1_all.deb
-Size: 5360
-MD5sum: 52a76d379ddfdf64957df79194e21491
-SHA1: a7b27e50e822e7256d7285ef1f7785e5c649519f
-SHA256: 2d0f79739a8a21f532e750774356fc205c7375909b46cd90b9f01332bc981227
+Filename: pool/main/python-annotated-doc_0.0.5-1+ocean2_all.deb
+Size: 5364
+MD5sum: 86355ea9a8723cf9ae530cbfd696048b
+SHA1: b134934b58aa0b79e831458d1afd83db81b34ad5
+SHA256: f0c5c9ceab1cbd1e636de0626606b7397a0d202a8dea143ec9196b3d1285e269
 
 Package: python-annotated-types
-Version: 0.8.0-1+ocean1
+Version: 0.8.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/annotated-types/
 Description: Reusable constraint types to use with typing.Annotated
-Filename: pool/main/python-annotated-types_0.8.0-1+ocean1_all.deb
-Size: 12092
-MD5sum: 45de465a76b22d03c95548a352904544
-SHA1: bf981e2a3301b7006ad7af39dc777924d16bbe4f
-SHA256: d6c67707dc43928d8abfe2327179b9c0e21fae0eb81382c2ea7cb88b0e799902
+Filename: pool/main/python-annotated-types_0.8.0-1+ocean2_all.deb
+Size: 12088
+MD5sum: 733c2f8f314e983f1ed453ccf77be8ba
+SHA1: 20e95824f5733017d80d57b262bbb245eab83e11
+SHA256: e896b6265605578d0d0d6c7a01a9987884a5d88efb0a31170148843c855c4b30
 
 Package: python-anyio
-Version: 4.15.1-1+ocean1
+Version: 4.15.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-idna (= 3.20-1+ocean1), python-typing-extensions (= 4.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-idna (= 3.20-1+ocean2), python-typing-extensions (= 4.16.0-1+ocean2)
 Homepage: https://pypi.org/project/anyio/
 Description: High-level concurrency and networking framework on top of asyncio or Trio
-Filename: pool/main/python-anyio_4.15.1-1+ocean1_all.deb
-Size: 86672
-MD5sum: 99d90307e41f6ae202d1a6c53bc693cc
-SHA1: b6b437986256b2414a5757dc712543da0ef52c4a
-SHA256: c577f27c6fa14086025a487366054b46bab444168ab98f43d6d17a065a615954
+Filename: pool/main/python-anyio_4.15.1-1+ocean2_all.deb
+Size: 86692
+MD5sum: 9078be72cea2ef48a5646357566391a8
+SHA1: f055cbccf6ca48bc40722dd49e0e332cff07a4d2
+SHA256: 0655d663fdf6c2670f1501576cde39bbb94d4b1c3e3aa45f90c01060cfe21610
 
 Package: python-arrow
-Version: 1.4.0-1+ocean1
+Version: 1.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-python-dateutil (= 2.9.0.post0-1+ocean1), python-tzdata (= 2026.5-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-python-dateutil (= 2.9.0.post0-1+ocean2), python-tzdata (= 2026.5-1+ocean2)
 Homepage: https://pypi.org/project/arrow/
 Description: Better dates & times for Python
-Filename: pool/main/python-arrow_1.4.0-1+ocean1_all.deb
-Size: 55864
-MD5sum: adff1267bea28aa8d10399447d238739
-SHA1: 233bd1450348bf9eec7831eea6ecd5491c5cd923
-SHA256: 43ca9e14fe767f76b3accaa073c2d548fa1d69e2f689401ee015ce9afbb4ee7b
+Filename: pool/main/python-arrow_1.4.0-1+ocean2_all.deb
+Size: 55880
+MD5sum: f2fd6cd94bff189da1eccc3a27ca5852
+SHA1: 6ca91b6eb8b06aee5d2898f627c89a1d6bd02283
+SHA256: eff8a2d766c10da72d412c016f1acb7358565889f4e881c1ff15586ae3e201ff
 
 Package: python-asgiref
-Version: 3.12.1-1+ocean1
+Version: 3.12.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/asgiref/
 Description: ASGI specs, helper code, and adapters
-Filename: pool/main/python-asgiref_3.12.1-1+ocean1_all.deb
-Size: 21268
-MD5sum: 490357ddf7d632391c8f118fead0ddea
-SHA1: f590dd1a7f89d0ca394f33633677514f49eca2ae
-SHA256: 6111842899dc50826dd66c9fe44bd9bfa858e78d39e6475a0204dfc210f50471
+Filename: pool/main/python-asgiref_3.12.1-1+ocean2_all.deb
+Size: 21260
+MD5sum: 491d3ec0634c8efc3695377abb7d41ac
+SHA1: 5f4d63921c4abf0192ec2088aa2c4ad8c76a903b
+SHA256: 3b364915f223ccc05295a3c616994189fa1e4580b0f953e714d15f45f6f3e20c
 
 Package: python-asn1crypto
-Version: 1.5.1-1+ocean1
+Version: 1.5.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/asn1crypto/
 Description: Fast ASN.1 parser and serializer with definitions for private keys, public keys, certificates, CRL, OCSP, CMS, PKCS#3, PKCS#7, PKCS#8, PKCS#12, PKCS#5, X.509 and TSP
-Filename: pool/main/python-asn1crypto_1.5.1-1+ocean1_all.deb
-Size: 77156
-MD5sum: e6dfa136f959eea228f5bc62174e77c0
-SHA1: bf0327fcedb15b9689e4c33fac7e1a1f0fe0736c
-SHA256: 3ffe8bcdbf7ff3bd3c907320e2d7934e681cd7724ef59495f8788260e3b5de49
+Filename: pool/main/python-asn1crypto_1.5.1-1+ocean2_all.deb
+Size: 77144
+MD5sum: 20a8a8e8e8daebec8b75402ae8336f39
+SHA1: 59ca0bbed78feae2d194bc0a039170b406d43295
+SHA256: 56e82208553e439d5acd0e78f9d33e9fcfaa5a5ef2925e3e130e60026cfc5d7a
 
 Package: python-async-timeout
-Version: 5.0.1-1+ocean1
+Version: 5.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/async-timeout/
 Description: Timeout context manager for asyncio programs
-Filename: pool/main/python-async-timeout_5.0.1-1+ocean1_all.deb
-Size: 6060
-MD5sum: 079c859970fa2405950473e88b325cfd
-SHA1: 9b11d0f23ec2830d32bbdc6391682b2f2e0028f0
-SHA256: a7e4092f1d9bb1bab94740356f3c4930836c2de754f7c4ca58803a057f8a9cc4
+Filename: pool/main/python-async-timeout_5.0.1-1+ocean2_all.deb
+Size: 6064
+MD5sum: ceb2c4aaf78cf43c874cdf59c5d9a586
+SHA1: 45c257faf22d497a517cfe9a90e4c9e503ea3523
+SHA256: 23793672cc10e2f28c738835b8193466bbd8e7185f1c3b576e28cf64ed5c27ef
 
 Package: python-attrs
-Version: 26.1.0-1+ocean1
+Version: 26.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/attrs/
 Description: Classes Without Boilerplate
-Filename: pool/main/python-attrs_26.1.0-1+ocean1_all.deb
-Size: 50800
-MD5sum: b6c1a806870a7ff08c27814f8ea7a967
-SHA1: ebf872152045a8d2ea32d24b8cbb3e81a04a715b
-SHA256: dc0f74dfd7a9504f89c13ae3f37759c9e0bc1530512dfb5f9a0f82deae98da39
+Filename: pool/main/python-attrs_26.1.0-1+ocean2_all.deb
+Size: 50808
+MD5sum: 6aa9a4ac122289169df2750d671e4262
+SHA1: 6f9ffe94bea9a61fb8de0cbef4d8938e5aa185a1
+SHA256: e44cac81b098f556ff7cd379507a8a48d6a3ec5aaea174b85ced6db68a4d2f7b
 
 Package: python-backoff
-Version: 2.2.1-1+ocean1
+Version: 2.2.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/backoff/
 Description: Function decoration for backoff and retry
-Filename: pool/main/python-backoff_2.2.1-1+ocean1_all.deb
+Filename: pool/main/python-backoff_2.2.1-1+ocean2_all.deb
 Size: 12208
-MD5sum: bc9ad8f7b86c34791f32b33746cb07e1
-SHA1: 35774258f65a0fba93c0fda005ad0dbfdb6a1848
-SHA256: 77e12a5507da8d1e916c848a30a2bb9fb9bcfdcd872ad4e86f2089ddf34c15f3
+MD5sum: ab16a47dfc098664c7a640f8abc0d694
+SHA1: 2ecfa41113c148230ec750144e527629c32ffb37
+SHA256: 882b46f70f468034689c36226de10e362f1a1b312c0f1259eebbdc7b2878ca50
 
 Package: python-beautifulsoup4
-Version: 4.15.0-1+ocean1
+Version: 4.15.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-soupsieve (= 2.10-1+ocean1), python-typing-extensions (= 4.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-soupsieve (= 2.10-1+ocean2), python-typing-extensions (= 4.16.0-1+ocean2)
 Homepage: https://pypi.org/project/beautifulsoup4/
 Description: Screen-scraping library
-Filename: pool/main/python-beautifulsoup4_4.15.0-1+ocean1_all.deb
-Size: 82644
-MD5sum: 60d722b780dc7e23090788007d3c9ee7
-SHA1: df3dbb6f9e922a619a9e61c902d2ed270f4c10b6
-SHA256: 9885a3ebeb42ee661eda04f22bbcf1d463ad98d4115a8c4bc40e8964432d0bbb
+Filename: pool/main/python-beautifulsoup4_4.15.0-1+ocean2_all.deb
+Size: 82636
+MD5sum: ad7c98644a48dfd0a51b0f58d5e0f433
+SHA1: 106383eb534ccca514501f41d91bbd2fd486b1ad
+SHA256: 425f777e6cab74600bbb1e2fd92218c3bd0c875be9ccc6f16751843bb43690b6
 
 Package: python-bleach
-Version: 6.4.0-1+ocean1
+Version: 6.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-webencodings (= 0.6.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-webencodings (= 0.6.1-1+ocean2)
 Homepage: https://pypi.org/project/bleach/
 Description: An easy safelist-based HTML-sanitizing tool.
-Filename: pool/main/python-bleach_6.4.0-1+ocean1_all.deb
-Size: 120224
-MD5sum: 12c658eb5c7aade13588c808a979895e
-SHA1: 855bb4a77d2699dba96891181c12afd93bec7632
-SHA256: e890c2553d204adbfd3eea8965ea5cea2919d9a1db2d969a5ad90f10961b04ee
+Filename: pool/main/python-bleach_6.4.0-1+ocean2_all.deb
+Size: 120168
+MD5sum: 57bd202963efc235a9f5473f88aba265
+SHA1: c0d6106461724930add79c24b26d467d31e44f3b
+SHA256: 3847f0b34102779123348fab267861132c3135170b449704acb6bf644a88d977
 
 Package: python-blinker
-Version: 1.9.0-1+ocean1
+Version: 1.9.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/blinker/
 Description: Fast, simple object-to-object and broadcast signaling
-Filename: pool/main/python-blinker_1.9.0-1+ocean1_all.deb
-Size: 8232
-MD5sum: c8901196f6c52d68d318af298d8de01f
-SHA1: af573614b1e7966bf56135055c3020a77060d192
-SHA256: 964718a390a0bd3537116d3b6a2f0522e6033e318b7bcf19adc55a459e030422
+Filename: pool/main/python-blinker_1.9.0-1+ocean2_all.deb
+Size: 8224
+MD5sum: 9c298c2daab194cf5430d7095303532b
+SHA1: e9fb96260220460c0ce0630c4e33df5038c87543
+SHA256: 0f69103b374a3195b4fe2ddfd83305cc53dbe338ba4d0a5071bc0ae3ed83bafe
 
 Package: python-boltons
-Version: 26.2.0-1+ocean1
+Version: 26.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/boltons/
 Description: When they're not builtins, they're boltons.
-Filename: pool/main/python-boltons_26.2.0-1+ocean1_all.deb
-Size: 134228
-MD5sum: 281748d2883f5ef986bf45c3e7ff9235
-SHA1: 224a85ba01919c104cd2f99828fd2c245c58610a
-SHA256: e35d3adc27d85d5c54f1523fc5e16c18f05d9c5075bc52c997bf5702a87dc08a
+Filename: pool/main/python-boltons_26.2.0-1+ocean2_all.deb
+Size: 134240
+MD5sum: a913c90e0ccb4e435dc0535ceac56135
+SHA1: e74b882b71c02244c63f5d881506067f9eb14b10
+SHA256: 3bd75819ee69ce85eeb999b7142dc241134f28f149c381fe8cb57a3252251d8c
 
 Package: python-bottle
-Version: 0.13.4-1+ocean1
+Version: 0.13.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/bottle/
 Description: Fast and simple WSGI-framework for small web-applications.
-Filename: pool/main/python-bottle_0.13.4-1+ocean1_all.deb
-Size: 47472
-MD5sum: b374f9dabe2c9a47180eec1859cbb7e3
-SHA1: 895fa6f4f20fb7a5b04ce71f1b81dca4dfb213eb
-SHA256: ce11764d20febd27f37c6a779b010bb4ec539f9ba3347d95c6962a10c57d7e52
+Filename: pool/main/python-bottle_0.13.4-1+ocean2_all.deb
+Size: 47468
+MD5sum: e6aaab6d1d88fa36ce0ce46f01f41feb
+SHA1: 55e3ef79734a0a9e797f3ed4f2420fd37b8d84f1
+SHA256: 259acd3785d47533e905d39c754c0a2a0c4cd70621c6271a56b24c501bd7d193
 
 Package: python-bracex
-Version: 3.0.1-1+ocean1
+Version: 3.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/bracex/
 Description: Bash style brace expander.
-Filename: pool/main/python-bracex_3.0.1-1+ocean1_all.deb
+Filename: pool/main/python-bracex_3.0.1-1+ocean2_all.deb
 Size: 10204
-MD5sum: 26ebf99546e2282267598ee517a7f007
-SHA1: 3ce150ac6681370a50583fddc472daa3eee35948
-SHA256: 1f24dbdda8c630909adfeeb2d004eaa8448f9e28d7b8ac3df884b6b5e89b29f5
+MD5sum: 009b18c02cb72be131378722bc249d8b
+SHA1: 9bce70517f955ac67fa53460a89bb3674c6dbb16
+SHA256: 47ea5593bd31fccc10ba4c0c319829f69e4055ea8c3017b4f49b03d748f5683b
 
 Package: python-build
-Version: 1.6.1-1+ocean1
+Version: 1.6.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-packaging (= 26.3-1+ocean1), python-pyproject-hooks (= 1.3.3-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-packaging (= 26.3-1+ocean2), python-pyproject-hooks (= 1.3.3-1+ocean2)
 Homepage: https://pypi.org/project/build/
 Description: A simple, correct Python build frontend
-Filename: pool/main/python-build_1.6.1-1+ocean1_all.deb
+Filename: pool/main/python-build_1.6.1-1+ocean2_all.deb
 Size: 24772
-MD5sum: d2ef3020b974f46e7bd7bd83f56a7393
-SHA1: 506cd0cfa34b708997789896c689010b70aa4712
-SHA256: 5c25e0156346b6f5fe2830d9dcb3d1cab7538a82d99a2ceba46757babf8eabff
+MD5sum: e04bd77e7eb2f863eb9bcc01e0109494
+SHA1: 0a3c003a372038f6945cacfdc2cd31301cf4a7d3
+SHA256: 8e2730561637039b3574d15af1005afb38a26ff2781e4fefc0db6611e61bb5b4
 
 Package: python-cachetools
-Version: 7.2.0-1+ocean1
+Version: 7.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/cachetools/
 Description: Extensible memoizing collections and decorators
-Filename: pool/main/python-cachetools_7.2.0-1+ocean1_all.deb
-Size: 13832
-MD5sum: c850d0030235167144952b1c2af3540f
-SHA1: f92472703405d108bc0297e0614734a52fe849e5
-SHA256: dbb5cc62085759a7ccc42bc41d3a4839dde78ad10d22ad927d7ff00c3c6742ba
+Filename: pool/main/python-cachetools_7.2.0-1+ocean2_all.deb
+Size: 13828
+MD5sum: 3efb8443e6615fd96d959b4e91eb12b7
+SHA1: d9cc468a97a41295df8c476d963d247e2172060d
+SHA256: 900cb2b34039435e1f30b4643f48fcf6451f65f6f2eb414a232dec590ffc14c2
 
 Package: python-certifi
-Version: 2026.7.22-1+ocean1
+Version: 2026.7.22-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/certifi/
 Description: Python package for providing Mozilla's CA Bundle.
-Filename: pool/main/python-certifi_2026.7.22-1+ocean1_all.deb
-Size: 126676
-MD5sum: 96a085d11fa35164a45d1f982ff2bef1
-SHA1: dedb6712073615cd520bed5bbada57787bc2d6c0
-SHA256: f402c534f715f4e4b8e17a34ae6006f24b61cd433455f66f8c4c32dc69d715cd
+Filename: pool/main/python-certifi_2026.7.22-1+ocean2_all.deb
+Size: 126616
+MD5sum: 0d2f89c3b49b106c7643acc0d1502bd3
+SHA1: c6d292fb439b5f5d6e12084c5b3c970dd6880b35
+SHA256: 1aac8c3adb7577b5304c7b583414a588893c24ec853695e19b022c8d7512f725
 
 Package: python-charset-normalizer
-Version: 3.5.2-1+ocean1
+Version: 3.5.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/charset-normalizer/
 Description: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-Filename: pool/main/python-charset-normalizer_3.5.2-1+ocean1_all.deb
-Size: 53984
-MD5sum: b9cf9b2832217196f7f0ff129484cc8a
-SHA1: cf5700dd3f7aa5c50b43ed384e25e00483936eb9
-SHA256: d7c09b6a621fd9550b2a8a1779ba99272641a59657bb555baa9f1d2a3c0c9d56
+Filename: pool/main/python-charset-normalizer_3.5.2-1+ocean2_all.deb
+Size: 53944
+MD5sum: effc4bf7ced65890b208dee1d6fb6153
+SHA1: d5b4078dcb93d8f7bc758f8c986f84a0c128cf17
+SHA256: 9593e0bbe1983133f3280b79eab7dd853e891a0978b29da0c7d3717ad6e73567
 
 Package: python-click
-Version: 8.5.0-1+ocean1
+Version: 8.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/click/
 Description: Composable command line interface toolkit
-Filename: pool/main/python-click_8.5.0-1+ocean1_all.deb
-Size: 96804
-MD5sum: 3ce2c8339b0652011cad32437b338bb5
-SHA1: d60bf361534927a46bac2a3be8413ebb37c24e4f
-SHA256: 1f001aac5063345b196f9affcb46db4da4fdf56c39334051b8b3b22e67c883ba
+Filename: pool/main/python-click_8.5.0-1+ocean2_all.deb
+Size: 96792
+MD5sum: 989920086d93323dff73f2cd3c23980a
+SHA1: 3eb98e6148de30768f42e9eac2e096debe67f0f8
+SHA256: e947e30016c0451d32f2128bdf8fcd789c1fd53f9f11f068bd6d09990ee0ea23
 
 Package: python-cloudpickle
-Version: 3.1.2-1+ocean1
+Version: 3.1.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/cloudpickle/
 Description: Pickler class to extend the standard pickle.Pickler functionality
-Filename: pool/main/python-cloudpickle_3.1.2-1+ocean1_all.deb
+Filename: pool/main/python-cloudpickle_3.1.2-1+ocean2_all.deb
 Size: 19756
-MD5sum: f4cb87ad33bc47d1a72222890a32e108
-SHA1: 9b5925d083136ae5b190fc92b935c3d89ccd1e38
-SHA256: 0db453f4aa54e54bb47854ee180a85722ff9dd7011a96b39b8e4abf181c2b6c5
+MD5sum: 203e5bfa472e909d2c68fdf6b34983d8
+SHA1: 6051d25f8ba0ed057afa0bba3b733a4bdce1aed7
+SHA256: 88c5963a2f39cd9a7b4a8de96d5bdd05403bab2d5c7652df2d5a1cce4e4b89ef
 
 Package: python-colorama
-Version: 0.4.6-1+ocean1
+Version: 0.4.6-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/colorama/
 Description: Cross-platform colored terminal text.
-Filename: pool/main/python-colorama_0.4.6-1+ocean1_all.deb
+Filename: pool/main/python-colorama_0.4.6-1+ocean2_all.deb
 Size: 19932
-MD5sum: 821d7c82b8202ec8f2ad0644dc316a6b
-SHA1: 663bcbc9d2feac07bcf386d866be5514119f5264
-SHA256: 72834ea8ee143eb2e9bd24c0ea8581fbe91e7014a434a1b8182f3b0d7342fa2b
+MD5sum: 3a83ea4b8937ebc3ec4925b797c7f916
+SHA1: 3d2efb1b019c04fc9681adcd6b5893bec32321f0
+SHA256: 8cf283d8feeb15c834004fcc102e746b352d493124b0452e5120d3f1d1d85787
 
 Package: python-colorlog
-Version: 6.12.0-1+ocean1
+Version: 6.12.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/colorlog/
 Description: Add colours to the output of Python's logging module.
-Filename: pool/main/python-colorlog_6.12.0-1+ocean1_all.deb
-Size: 10436
-MD5sum: cd45f59434f527c3786bd71cc1bd0bbb
-SHA1: bd6dfbfe0c2fdd693af16bb12334c9b84ec52add
-SHA256: 8c46e025dc2054003709b22a323d179ee3f0c90511b15287e0278d42b0f7e7df
+Filename: pool/main/python-colorlog_6.12.0-1+ocean2_all.deb
+Size: 10424
+MD5sum: b2da268bf336fc38eb1e1224d11176a2
+SHA1: 9986958e6672a77f910a260462af8149e2017a65
+SHA256: 9b77fb7d4ee2ef33030f4173fdb36ff084650bb76de47ca722cb17871484e951
 
 Package: python-configargparse
-Version: 1.8.0-1+ocean1
+Version: 1.8.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/configargparse/
 Description: A drop-in replacement for argparse that allows options to also be set via config files and/or environment variables.
-Filename: pool/main/python-configargparse_1.8.0-1+ocean1_all.deb
-Size: 30524
-MD5sum: 4837dec5ac8fe4540920f7942f5425ad
-SHA1: f9d2f2371d50cb28a9f1f02843a3a325e64147e1
-SHA256: 83624e323c891f23530394794c3fa07d980d8cc6a05c66b05e89405418b17d1f
+Filename: pool/main/python-configargparse_1.8.0-1+ocean2_all.deb
+Size: 30516
+MD5sum: 3c031ce928e58ab00c1960acf5b34c96
+SHA1: a67827b7afcdb9d25bae235fd9187f30ed73ff22
+SHA256: c872c5425684c2270e81000a4df188cca5276ab1a9f3fdbd60b04ae1bc838c02
 
 Package: python-configobj
-Version: 5.0.9-1+ocean1
+Version: 5.0.9-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/configobj/
 Description: Config file reading, writing and validation.
-Filename: pool/main/python-configobj_5.0.9-1+ocean1_all.deb
-Size: 31368
-MD5sum: 3f304767abbdc36e682f640492bcdebd
-SHA1: fc0f4ee69ff2f2cf9ce547d2a87fca024e7cf603
-SHA256: e1d73446ba3e03f5bf26dff216ee95fa4cb77e004c7b78e0d19d4d72a82d9eca
+Filename: pool/main/python-configobj_5.0.9-1+ocean2_all.deb
+Size: 31360
+MD5sum: 527ff99ffbd68da56fdf1eff72472366
+SHA1: 7e53ccea132d827a4b7cc9c80372201ccee4e85b
+SHA256: 9a410ce4550e56e29cc22da7000a23417b300b7968e31831a4d9db9f108f7b4d
 
 Package: python-configparser
-Version: 7.2.0-1+ocean1
+Version: 7.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/configparser/
 Description: Updated configparser from stdlib for earlier Pythons.
-Filename: pool/main/python-configparser_7.2.0-1+ocean1_all.deb
+Filename: pool/main/python-configparser_7.2.0-1+ocean2_all.deb
 Size: 16468
-MD5sum: c5a83ea4b683acf1745636d2da5ecf4d
-SHA1: 0834fb17a1ea1aef25cf700d66c8896144c369a8
-SHA256: 97559164fe18f03176ae4d1c4db5ab13d5ba3b5703d6b59871f8b20292134403
+MD5sum: 42130cdf611c06f56a9e0354c4f99921
+SHA1: aed479786ede58897db4c7b5a36fac001ba76454
+SHA256: 43813e3fefc6b64e3f76038a9815251d680ed12eea9769cfe9c113087ffdee66
 
 Package: python-croniter
-Version: 6.2.4-1+ocean1
+Version: 6.2.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-python-dateutil (= 2.9.0.post0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-python-dateutil (= 2.9.0.post0-1+ocean2)
 Homepage: https://pypi.org/project/croniter/
 Description: croniter provides iteration for datetime object with cron like format
-Filename: pool/main/python-croniter_6.2.4-1+ocean1_all.deb
+Filename: pool/main/python-croniter_6.2.4-1+ocean2_all.deb
 Size: 38112
-MD5sum: 9a310787d6bc34eec870f7cdac3e8591
-SHA1: a0e3b645f3520723fef822f7d96015ca588040f0
-SHA256: 3e4a50af14595cd25a10b9bc83f79ff2562a6a3abec42aeb7d5521282ce069c2
+MD5sum: b5b0b58a1953b54b39a83eb85094fec6
+SHA1: e3bfec2fc20f2292f11484da06d2d3c1a945c513
+SHA256: 41c8570eb572d3a7afdb3808466a42c1e20f67337474073e77c64913034c5d0f
 
 Package: python-decorator
-Version: 5.3.1-1+ocean1
+Version: 5.3.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/decorator/
 Description: Decorators for Humans
-Filename: pool/main/python-decorator_5.3.1-1+ocean1_all.deb
-Size: 9284
-MD5sum: 98e8fbfb7a8ef24d93e9c3e148120784
-SHA1: 6352c5e755a2fa583050863fc0aa39ed090d6ba3
-SHA256: 6c56ca6f2c71950c206c2d4995be544a2a6ece443652e7295be2de4d2d0ff185
+Filename: pool/main/python-decorator_5.3.1-1+ocean2_all.deb
+Size: 9280
+MD5sum: a8fb1a17d69d2e5a3ce0e1fcf9c7482d
+SHA1: 7451f5aeb9f01248315f2d92306f72ba6833b7e4
+SHA256: 834541e8c33487934969fdb7a3fe1792172abbf4f4e8f57de3963eb4a4bf19b8
 
 Package: python-defusedxml
-Version: 0.7.1-1+ocean1
+Version: 0.7.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/defusedxml/
 Description: XML bomb protection for Python stdlib modules
-Filename: pool/main/python-defusedxml_0.7.1-1+ocean1_all.deb
-Size: 19308
-MD5sum: 09279500c37c7fa33fde74afbd20f325
-SHA1: fd8f0218400b25703ccdb3a293d49c9f6fbe90f5
-SHA256: 43d615d8c9817f67b506392242be2e9f8f3f86e3e533a2e5264a1ade776c5a8d
+Filename: pool/main/python-defusedxml_0.7.1-1+ocean2_all.deb
+Size: 19300
+MD5sum: 811cd1b5d68b9dd0a2529982782f3a38
+SHA1: a1a596abc0e2d5dd45f42c822e93655864c1f1b3
+SHA256: dd3247b9a136f11634b8c30f658381f8d717a3470377bd83fded771f56ebe80d
 
 Package: python-dill
-Version: 0.4.1-1+ocean1
+Version: 0.4.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/dill/
 Description: serialize all of Python
-Filename: pool/main/python-dill_0.4.1-1+ocean1_all.deb
+Filename: pool/main/python-dill_0.4.1-1+ocean2_all.deb
 Size: 79556
-MD5sum: c07719e1a13af48bbc4f6e0db2919de6
-SHA1: b280f33b2c57d08f1cc389330e77f7014ac26c54
-SHA256: 0ef473e3348afd3b3b64f2ba9436599bfe87410d1e5ce7955e1b18db869bec3b
+MD5sum: 8618848930f7c159a57952b5cc237ddb
+SHA1: 0bb9ccdf6c0e30a3de71be2ef0463d9243bac879
+SHA256: 791bfa127092fa3b07ccc1e93ae0f88979f69c019d60892a3371c15c6d616c0a
 
 Package: python-distlib
-Version: 0.4.3-1+ocean1
+Version: 0.4.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/distlib/
 Description: Distribution utilities
-Filename: pool/main/python-distlib_0.4.3-1+ocean1_all.deb
-Size: 249508
-MD5sum: ceada85f48d239b9a83ff42c9ee74e68
-SHA1: bb8a1f43814790e48a12652155d6d488b219c1d6
-SHA256: 49018e054025d5e401cdc6701f2dd2a76c40b482bd7b735270b96f11da8c3791
+Filename: pool/main/python-distlib_0.4.3-1+ocean2_all.deb
+Size: 249316
+MD5sum: 5e10229505a90e8c212ff926e9ea793a
+SHA1: 019abc99c0c1bf42552f5396d0a6b23cedf61d73
+SHA256: d1cf45519418327fb9b5d0d1d1d8f2f3615163b0bfb8f129aa92ef271cd9c29a
 
 Package: python-docutils
-Version: 0.23-1+ocean1
+Version: 0.23-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/docutils/
 Description: Docutils -- Python Documentation Utilities
-Filename: pool/main/python-docutils_0.23-1+ocean1_all.deb
-Size: 400404
-MD5sum: 79363c893308566466edcdfc0caa4db3
-SHA1: 065354657c0b24efa25679f460057910a8fa4f06
-SHA256: 05e02f12e1664303c1bdaff3be0aa71258f47ce928f7b5994edaee061ef058dc
+Filename: pool/main/python-docutils_0.23-1+ocean2_all.deb
+Size: 400348
+MD5sum: 30e6b641a4f53911805d8a6983bea939
+SHA1: efd5630235046d00a38501bfd12301002128e40a
+SHA256: e92ec77655f60129696078a291d8aeb893c97673ef94078b5c0a4ebfc8735afd
 
 Package: python-ecdsa
-Version: 0.19.2-1+ocean1
+Version: 0.19.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-six (= 1.17.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-six (= 1.17.0-1+ocean2)
 Homepage: https://pypi.org/project/ecdsa/
 Description: ECDSA cryptographic signature library (pure python)
-Filename: pool/main/python-ecdsa_0.19.2-1+ocean1_all.deb
-Size: 116060
-MD5sum: 1874e50188cb31b96707ddc04259adae
-SHA1: 3d531d544c73e592e03b50f9e910cfda3172d0f3
-SHA256: 680994abea5a83bfc033dabe58f4ff2c8f64fcf6cf3b71253237a95bb7703322
+Filename: pool/main/python-ecdsa_0.19.2-1+ocean2_all.deb
+Size: 116092
+MD5sum: d0bb1e907251a075a4726932fa37b1d7
+SHA1: 1e5b8c65b6846d3ad67e6c6b3a90f28d54a30573
+SHA256: 356dbe6a5496931f154abb6dc7db96e496ec5024772505df11d29cf7805d36d6
 
 Package: python-editables
-Version: 0.6-1+ocean1
+Version: 0.6-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/editables/
 Description: Editable installations
-Filename: pool/main/python-editables_0.6-1+ocean1_all.deb
-Size: 5560
-MD5sum: 9343aa7654d9a4da89969ad6143d97dd
-SHA1: 3cb21080906cd004835d589705a4c23398be7535
-SHA256: 940c4e5ff5828c9393dab31e649894b4b9ecebd6bd3e5200ba43d1fbf067dc95
+Filename: pool/main/python-editables_0.6-1+ocean2_all.deb
+Size: 5556
+MD5sum: 8e8991ab2f7d734638863052178e35a6
+SHA1: 4f8da621f6dc1bf955f81f9662edeaf69b96d62d
+SHA256: b93a8828bb3c13de7690de0c1088d2d331362b797843ac39faa100f02a1bd49b
 
 Package: python-ensurepip-wheels
 Architecture: all
@@ -81458,664 +81493,664 @@ SHA1: 089310a441fec284cef9056c1f7a489991dc4439
 SHA256: 957ec78a10a30a9e94bc19d409f1d7f4fc61dd4e7a5b5b45b523bb804c56deb3
 
 Package: python-exceptiongroup
-Version: 1.3.1-1+ocean1
+Version: 1.3.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/exceptiongroup/
 Description: Backport of PEP 654 (exception groups)
-Filename: pool/main/python-exceptiongroup_1.3.1-1+ocean1_all.deb
-Size: 14568
-MD5sum: c37015e05fb3e3f99680b40fd2629690
-SHA1: 74486946412194448c415f8228a1f6cf701ccded
-SHA256: 29d042faa5bb686b3f8b12dd10f88e47af28e9300cb762509621be2538d0b5d3
+Filename: pool/main/python-exceptiongroup_1.3.1-1+ocean2_all.deb
+Size: 14572
+MD5sum: 62e9d9a0d1ccfece7eb26ebc1963da5e
+SHA1: 4de5fd8250f5398723ee3badb6e5b96c14443cfe
+SHA256: 37abcdae9ccba20bde0f5926d49d6103ef8206476d14d0bb55d64a623a9ded85
 
 Package: python-fastjsonschema
-Version: 2.22.2-1+ocean1
+Version: 2.22.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/fastjsonschema/
 Description: Fastest Python implementation of JSON schema
-Filename: pool/main/python-fastjsonschema_2.22.2-1+ocean1_all.deb
-Size: 21540
-MD5sum: d703415263145ec9a6b7832f7a2451fd
-SHA1: e31d567e8434addb7aef427484e8422af0df0c12
-SHA256: 51e7c730fabe1a08bd6e096b4de3e5d14ea7acefed3c89ff22be0260651828b2
+Filename: pool/main/python-fastjsonschema_2.22.2-1+ocean2_all.deb
+Size: 21544
+MD5sum: 4e98914c1e328460aa6d8041a87749de
+SHA1: 41f7e253e8a4f02bff61a90ada65e775f694f89a
+SHA256: b424f3b5a49a5d6bcf4e19ac9265a3db0981b6421c69f81548e675f94dad85e9
 
 Package: python-feedparser
-Version: 6.0.14-1+ocean1
+Version: 6.0.14-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-feedparser-sgmllib (= 2.1.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-feedparser-sgmllib (= 2.1.0-1+ocean2)
 Homepage: https://pypi.org/project/feedparser/
 Description: Universal feed parser, handles RSS 0.9x, RSS 1.0, RSS 2.0, CDF, Atom 0.3, and Atom 1.0 feeds
-Filename: pool/main/python-feedparser_6.0.14-1+ocean1_all.deb
+Filename: pool/main/python-feedparser_6.0.14-1+ocean2_all.deb
 Size: 42656
-MD5sum: 136340e70aed65625d8d9e7da7d7a758
-SHA1: 465e06bb5abb6930f6a5935472247d5643483f15
-SHA256: c266d9e20760b9039a6ecc9371004c31768f911d751dba887d3b9366a78fc10b
+MD5sum: 0f03e205431916421140003061fab1aa
+SHA1: 593e03b92eef3cb5b9a93936d276996007690185
+SHA256: a3ea590f26bf44945efd9bfeb83c26d33b37c7b1f96bc7f8a9561d564e7aeef2
 
 Package: python-feedparser-sgmllib
-Version: 2.1.0-1+ocean1
+Version: 2.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/feedparser-sgmllib/
 Description: sgmllib from Python 2.7. For feedparser use only.
-Filename: pool/main/python-feedparser-sgmllib_2.1.0-1+ocean1_all.deb
-Size: 11228
-MD5sum: 4cdc18289738293d5d98e396eefdc1d6
-SHA1: 93e2ee7e4c2b6be5796dfbcacb7e556b9d9f17d3
-SHA256: c33ef404cae52ce347514c14a157a234bbbb82fad67f3181eb3024d45e01a782
+Filename: pool/main/python-feedparser-sgmllib_2.1.0-1+ocean2_all.deb
+Size: 11224
+MD5sum: 9bd1fa9a85eaf739aebb35260cba67e9
+SHA1: 50816cfb84d4a0faa3d31fd975f1369e4e8d3b25
+SHA256: a8b4cde347c7ac0d044488176d8faae3bd27ea37dd894e511c476b03b389b896
 
 Package: python-filelock
-Version: 4.0.10-1+ocean1
+Version: 4.0.10-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/filelock/
 Description: A platform independent file lock.
-Filename: pool/main/python-filelock_4.0.10-1+ocean1_all.deb
-Size: 75232
-MD5sum: e88caee13c871bd1aab5a9f947dc8e29
-SHA1: 725f6b886cd544a92428c7eb3905d606c15340e3
-SHA256: 604050e8eb88ea0bf8d3e07498b7d4d99d6fde28133c39d168c03e98b2a5200d
+Filename: pool/main/python-filelock_4.0.10-1+ocean2_all.deb
+Size: 75300
+MD5sum: e7630903e4bab988c0fe2c4c32e21cd2
+SHA1: 53a0c2c0a2e34b9614ef9a70592af7c75256aacf
+SHA256: 16597a00ef6bf5fc2f80695da5ac1cfebdfab266dec80301ef47eca7b318a96a
 
 Package: python-filetype
-Version: 1.2.0-1+ocean1
+Version: 1.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/filetype/
 Description: Infer file type and MIME type of any file/buffer. No external dependencies.
-Filename: pool/main/python-filetype_1.2.0-1+ocean1_all.deb
-Size: 14316
-MD5sum: 147ca3124d03bbc440d7c33d97be0c36
-SHA1: c1cd4395269f1346cb9f8ba0064abe1ac1847bb4
-SHA256: f34bd66e8eb23cddf79d468aa73a8816c3400c4ddc8f91991a333d5029c348e9
+Filename: pool/main/python-filetype_1.2.0-1+ocean2_all.deb
+Size: 14300
+MD5sum: 7d7954124f287cbe2e4a0e912ca0f5a6
+SHA1: e30692cdd0821a44ad9579d0cc1c813857afac75
+SHA256: 976aba5a39a64845f63f8f636769f129faa10b231b75154f33174fff5e82f736
 
 Package: python-flask
-Version: 3.1.3-1+ocean1
+Version: 3.1.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-blinker (= 1.9.0-1+ocean1), python-click (= 8.5.0-1+ocean1), python-itsdangerous (= 2.2.0-1+ocean1), python-jinja2 (= 3.1.6-1+ocean1), python-markupsafe (= 3.0.4-1+ocean1), python-werkzeug (= 3.1.9-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-blinker (= 1.9.0-1+ocean2), python-click (= 8.5.0-1+ocean2), python-itsdangerous (= 2.2.0-1+ocean2), python-jinja2 (= 3.1.6-1+ocean2), python-markupsafe (= 3.0.4-1+ocean2), python-werkzeug (= 3.1.9-1+ocean2)
 Homepage: https://pypi.org/project/flask/
 Description: A simple framework for building complex web applications.
-Filename: pool/main/python-flask_3.1.3-1+ocean1_all.deb
-Size: 72888
-MD5sum: 8995321a08e89ce7800193fd7a717f96
-SHA1: 028962ad78303542fd62dfeed3fb0e255967c943
-SHA256: b73656220164b54f8c3785d5488561ae13e967f17e33abfc69fadb2790d3a9cb
+Filename: pool/main/python-flask_3.1.3-1+ocean2_all.deb
+Size: 72856
+MD5sum: 693aab3308eec8781811686bf26feb96
+SHA1: 4659133f7ad68d24b5b7d495dff802022bf14c19
+SHA256: 402c50488eff92fe924d317fa3fe74de5b058ca06c2a30854dc395f128d2ceee
 
 Package: python-fsspec
-Version: 2026.9.0-1+ocean1
+Version: 2026.9.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/fsspec/
 Description: File-system specification
-Filename: pool/main/python-fsspec_2026.9.0-1+ocean1_all.deb
-Size: 150268
-MD5sum: 945d4963c2088bdcfe2f9ff87a099c20
-SHA1: 56dc7aec42223aa2a16bd60d3ff2cc07510628d9
-SHA256: 379dd6c05b7a6d71f440923031702eb4f32fe68448281e9bc4ce4f600607c346
+Filename: pool/main/python-fsspec_2026.9.0-1+ocean2_all.deb
+Size: 150260
+MD5sum: ee6aed5cbf6de81df83a0fc8906cc56e
+SHA1: de0682ea8349ccb3f1950d7478466dbf712109d2
+SHA256: d456a698cafff11a95e9b632e57427e7f1bd66dbca958c8fc31526410faf571c
 
 Package: python-funcy
-Version: 2.1-1+ocean1
+Version: 2.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/funcy/
 Description: A fancy and practical functional tools
-Filename: pool/main/python-funcy_2.1-1+ocean1_all.deb
-Size: 23480
-MD5sum: 03dab28309625748fa77b14a99a7bf36
-SHA1: 9dbebfbb6ac239eb93c1710f371601e0ec868e39
-SHA256: eac3a29e727047bc36894c8b0e742ef7773cfa73e419fa4d8f36ddc31cc0a11e
+Filename: pool/main/python-funcy_2.1-1+ocean2_all.deb
+Size: 23484
+MD5sum: 1c7395c0dfb37d2eb6dfbf4646e6aea1
+SHA1: 24e9223394917974b776a58a5eb25e116b6b538f
+SHA256: 128f09cb308b883153609bf2062ab1aacf53547b049b2845e67be57de333e8cc
 
 Package: python-h11
-Version: 0.16.0-1+ocean1
+Version: 0.16.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/h11/
 Description: A pure-Python, bring-your-own-I/O implementation of HTTP/1.1
-Filename: pool/main/python-h11_0.16.0-1+ocean1_all.deb
-Size: 30092
-MD5sum: b68bfe117bb971a4a940851d877df748
-SHA1: 3771e51f3a03b857a98cee569a9ba9e0f52251d2
-SHA256: 6d516ec011a89d2da3fa5a3c5b905904337512c72ed80099f511505b237a2fb2
+Filename: pool/main/python-h11_0.16.0-1+ocean2_all.deb
+Size: 30088
+MD5sum: 5dc8a54cc31accd4f70a666973246d19
+SHA1: 5dbd970f5a7ea3ad7ccac14f28ba9b74f83b7329
+SHA256: af27c0bb9336b24a62b0bc0704cec946508a2b466454dbe30325365dc216ccba
 
 Package: python-h2
-Version: 4.4.1-1+ocean1
+Version: 4.4.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-hpack (= 4.2.0-1+ocean1), python-hyperframe (= 6.1.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-hpack (= 4.2.0-1+ocean2), python-hyperframe (= 6.1.0-1+ocean2)
 Homepage: https://pypi.org/project/h2/
 Description: Pure-Python HTTP/2 protocol implementation
-Filename: pool/main/python-h2_4.4.1-1+ocean1_all.deb
-Size: 48388
-MD5sum: 84ed8c09cb3d1b1105ca0128c29eb105
-SHA1: 7c915695d426fbbf7e172a88de90f9835e52398b
-SHA256: 386fa4e55bfca139a996516f8fc521f65dcf879f89a9efdbff408504bf04abb0
+Filename: pool/main/python-h2_4.4.1-1+ocean2_all.deb
+Size: 48400
+MD5sum: 38536de04c4e16c8881d75d5f9eb971f
+SHA1: 650e00150a06deb8592d6841429a3356a2cb9807
+SHA256: 5e0cceabc6f4c462438210b74e44c6fde4a4d7fd03e74a34677154e01861e02d
 
 Package: python-hatch-vcs
-Version: 0.5.0-1+ocean1
+Version: 0.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-hatchling (= 1.32.4-1+ocean1), python-setuptools-scm (= 10.3.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-hatchling (= 1.32.4-1+ocean2), python-setuptools-scm (= 10.3.4-1+ocean2)
 Homepage: https://pypi.org/project/hatch-vcs/
 Description: Hatch plugin for versioning with your preferred VCS
-Filename: pool/main/python-hatch-vcs_0.5.0-1+ocean1_all.deb
-Size: 7160
-MD5sum: d976a6fbdffba6bef90b599c92beab02
-SHA1: e27c42ca097bc2c35d1725a88639a3f43bcbb542
-SHA256: 3a05958aa202c4c71d005837f85c1093218609c9a6150a7ff1f477f572a3f5b5
+Filename: pool/main/python-hatch-vcs_0.5.0-1+ocean2_all.deb
+Size: 7156
+MD5sum: 8f40c0287a7ed180044e4b4a317d6c06
+SHA1: 02bc3e90ec315ea0ea9def7323cfee66bb739de2
+SHA256: 7b9a3a05beca725dc4109c3767e9ffae3e846543e86a13d25a6dd15e9c1b3bee
 
 Package: python-hatchling
-Version: 1.32.4-1+ocean1
+Version: 1.32.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-packaging (= 26.3-1+ocean1), python-pathspec (= 1.1.1-1+ocean1), python-pluggy (= 1.6.0-1+ocean1), python-tomlkit (= 0.15.1-1+ocean1), python-trove-classifiers (= 2026.9.21.13-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-packaging (= 26.3-1+ocean2), python-pathspec (= 1.1.1-1+ocean2), python-pluggy (= 1.6.0-1+ocean2), python-tomlkit (= 0.15.1-1+ocean2), python-trove-classifiers (= 2026.9.21.13-1+ocean2)
 Homepage: https://pypi.org/project/hatchling/
 Description: Modern, extensible Python build backend
-Filename: pool/main/python-hatchling_1.32.4-1+ocean1_all.deb
-Size: 49300
-MD5sum: dcc267faffa8f397b99d8d753a94705b
-SHA1: 1cc8870bc6bdfbfa92cb0c7dd4adc9547be89380
-SHA256: e9c64397e12be32540828ef4eb8cd248251123c967b83a3f4dc2c3e6654bc300
+Filename: pool/main/python-hatchling_1.32.4-1+ocean2_all.deb
+Size: 49272
+MD5sum: 788640aa7c59f1eb73d4dbce85f07cec
+SHA1: de3f93157e6f2ac77908deb6ae188631ba3e25c8
+SHA256: f6e81ab838172db10eac388ce96d72e26054b47cb0b49b9633a0f53499b3e147
 
 Package: python-hpack
-Version: 4.2.0-1+ocean1
+Version: 4.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/hpack/
 Description: Pure-Python HPACK header encoding
-Filename: pool/main/python-hpack_4.2.0-1+ocean1_all.deb
-Size: 22808
-MD5sum: 7c9415835baa075915d55a5113763042
-SHA1: 787293b384836ed39756bb77a4dd7426b34b648c
-SHA256: 7c314256fd90dbc3325bf73c92627e4eb5bcfd5b0befe9cc0afba0baa0af5cd1
+Filename: pool/main/python-hpack_4.2.0-1+ocean2_all.deb
+Size: 22784
+MD5sum: d3e83812f1abf9dd486b242da8258d29
+SHA1: 36ae83b28b5b3acee393fa70b8653be3d4eaea8e
+SHA256: ee648578fdea033171c4c7143678eb23b5f1eab4f98ee0a6c552ba4527527939
 
 Package: python-html5lib
-Version: 1.1-1+ocean1
+Version: 1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-six (= 1.17.0-1+ocean1), python-webencodings (= 0.6.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-six (= 1.17.0-1+ocean2), python-webencodings (= 0.6.1-1+ocean2)
 Homepage: https://pypi.org/project/html5lib/
 Description: HTML parser based on the WHATWG HTML specification
-Filename: pool/main/python-html5lib_1.1-1+ocean1_all.deb
-Size: 83876
-MD5sum: be08020171a194094e24604ec26627da
-SHA1: 7d8bd1eebf059b87758943e81cfb60a337f93cf6
-SHA256: e92512024b8749b30ad3870342ce023a46ac197959d814bdd740730b3d11f9e0
+Filename: pool/main/python-html5lib_1.1-1+ocean2_all.deb
+Size: 83832
+MD5sum: 8e4d01ea7b000aceba1701854b798867
+SHA1: 5fdd1e64606188020fa37b562606b5297c273c1e
+SHA256: 4aa009c021122037b07e6860d9cdd8529d8ffe61e3668ea6ebcd1677552dfaf2
 
 Package: python-httpcore
-Version: 1.0.9-1+ocean1
+Version: 1.0.9-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-certifi (= 2026.7.22-1+ocean1), python-h11 (= 0.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-certifi (= 2026.7.22-1+ocean2), python-h11 (= 0.16.0-1+ocean2)
 Homepage: https://pypi.org/project/httpcore/
 Description: A minimal low-level HTTP client.
-Filename: pool/main/python-httpcore_1.0.9-1+ocean1_all.deb
-Size: 37464
-MD5sum: 43a8cab1df7a898add3bea51fc970a9a
-SHA1: f36dbf081ee75f4f476960e596e1d0d914f8b272
-SHA256: 742f0b9dd0037f328991b294224f93313bf656a80e4604cbc5529645cb70f5da
+Filename: pool/main/python-httpcore_1.0.9-1+ocean2_all.deb
+Size: 37444
+MD5sum: de1e65ab4e021a6b8c09d13ee3fe1f4f
+SHA1: de7101930711407fc1a4bdcea1964bf333ba30b6
+SHA256: dc8021887354a835f094e1eb530bb5362715a1276cc297d9ac0bfe3bda466703
 
 Package: python-httplib2
-Version: 0.32.0-1+ocean1
+Version: 0.32.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-pyparsing (= 3.3.3-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-pyparsing (= 3.3.3-1+ocean2)
 Homepage: https://pypi.org/project/httplib2/
 Description: A comprehensive HTTP client library.
-Filename: pool/main/python-httplib2_0.32.0-1+ocean1_all.deb
-Size: 84156
-MD5sum: 3bb5fd39fe95c2a904b0b4bc6ca6044c
-SHA1: 2247b72a18dad78cceadbb3d0a3671b77938a60b
-SHA256: 6eaa016fffffc68a50cd7bcb0fbea5e51680e8366cd59e4d3a63377e92d24285
+Filename: pool/main/python-httplib2_0.32.0-1+ocean2_all.deb
+Size: 84176
+MD5sum: d4ff895e5cbf81ec3af6a9fc43e432af
+SHA1: 836f5df907166c8967ff1de6622f163b64b74ffa
+SHA256: 6cb7a3882c43bef3aea3f44620e7a8727635199422e8ef8e34bd345dbcfc6113
 
 Package: python-httpx
-Version: 0.28.1-1+ocean1
+Version: 0.28.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-anyio (= 4.15.1-1+ocean1), python-certifi (= 2026.7.22-1+ocean1), python-httpcore (= 1.0.9-1+ocean1), python-idna (= 3.20-1+ocean1), python-socksio (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-anyio (= 4.15.1-1+ocean2), python-certifi (= 2026.7.22-1+ocean2), python-httpcore (= 1.0.9-1+ocean2), python-idna (= 3.20-1+ocean2), python-socksio (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/httpx/
 Description: The next generation HTTP client.
-Filename: pool/main/python-httpx_0.28.1-1+ocean1_all.deb
-Size: 54836
-MD5sum: d41692b7ad30bc233f1e316f19d8d555
-SHA1: d7a6a3c62845a3a9f1f2508f52e77d5e4d1f2289
-SHA256: f71c789a82561963626a3cec25858113f734338ecfa0a0ba7405c13a9cebe4c8
+Filename: pool/main/python-httpx_0.28.1-1+ocean2_all.deb
+Size: 54852
+MD5sum: 701c4e2e31f44452421e0fda55123fcf
+SHA1: bf973d05b313c6fe2023f4d6eb63b240e83a554e
+SHA256: 8a1487014ba921236e45e686d6da66ed31b4897931eaa2fe5fde580347766beb
 
 Package: python-humanize
-Version: 4.16.0-1+ocean1
+Version: 4.16.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/humanize/
 Description: Python humanize utilities
-Filename: pool/main/python-humanize_4.16.0-1+ocean1_all.deb
-Size: 55652
-MD5sum: 06a951480f9a36debd42f2ef9cb1167a
-SHA1: 1b72a9290f3814f1e11b8719eb6812f663113613
-SHA256: fed9dc26fc8363f54e3179cf79c94486a3cbd7c0442a95ed082502ea8b57405b
+Filename: pool/main/python-humanize_4.16.0-1+ocean2_all.deb
+Size: 55572
+MD5sum: ab4bd48d9fb9a889d90843c4fe2ecd2d
+SHA1: 51d0de055efcea03456b38a19f3061a40b91eb1e
+SHA256: 30c366db56a56981f60dca27b85af9a2a7fd8fbd9ba28089b24d4999aa2af320
 
 Package: python-hyperframe
-Version: 6.1.0-1+ocean1
+Version: 6.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/hyperframe/
 Description: Pure-Python HTTP/2 framing
-Filename: pool/main/python-hyperframe_6.1.0-1+ocean1_all.deb
-Size: 11572
-MD5sum: 14b29bc902d5df3e1d193df560183e36
-SHA1: 8b8724f6eb834af4ac22282c905da4f001d95172
-SHA256: 572c8331e127305f62aab3b064e76a8fa82c24a9da9d5178c3097d22903482b4
+Filename: pool/main/python-hyperframe_6.1.0-1+ocean2_all.deb
+Size: 11576
+MD5sum: ea2af6f58e7e5746ce1df66725cb9d53
+SHA1: 7a227490808a095b956acc70d46a76339f836191
+SHA256: 40c6cfffeee8864127829e04d3f1a90b76b3b1a98ae27b63f33c76397d5ed6bf
 
 Package: python-idna
-Version: 3.20-1+ocean1
+Version: 3.20-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/idna/
 Description: Internationalized Domain Names in Applications (IDNA)
-Filename: pool/main/python-idna_3.20-1+ocean1_all.deb
-Size: 37448
-MD5sum: 3af9bb76ec315bffc8bd4f2de911209a
-SHA1: 389d335573d786912e65b597760b66b12c7462a7
-SHA256: 26fc310536f59b740287d5d8ef3b165765012e9e86d8a45966307a6e9ecdc7bf
+Filename: pool/main/python-idna_3.20-1+ocean2_all.deb
+Size: 37596
+MD5sum: 297cb0bc19e25da0d0d148950e75c61c
+SHA1: 1df7b8a7f1b8881f254bf0189e1eba7357364a8e
+SHA256: c5b2bbdd3dd4be60e176779d13249461d20fd5e499df64b01350c8561d7aabdd
 
 Package: python-importlib-metadata
-Version: 9.0.1-1+ocean1
+Version: 9.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-zipp (= 4.1.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-zipp (= 4.1.1-1+ocean2)
 Homepage: https://pypi.org/project/importlib-metadata/
 Description: Read metadata from Python packages
-Filename: pool/main/python-importlib-metadata_9.0.1-1+ocean1_all.deb
+Filename: pool/main/python-importlib-metadata_9.0.1-1+ocean2_all.deb
 Size: 23404
-MD5sum: dad5c742cfe4cb6e192e5dbe58c2c33a
-SHA1: 2775dac8dcd6471bfe09bd9e9ee92f1a76f27cb4
-SHA256: f46bbc4187b384f78cac6dec8db7b2683708794baa938d38f07b2c525847143b
+MD5sum: 8102eea185ed9a571e59b55929cd3172
+SHA1: c05893c14a90896f1541f443406ef6e325508eaa
+SHA256: 8cb02965a38eb8c83f4a4c20091afe49aab23958fadaf779000b8aab3385158d
 
 Package: python-importlib-resources
-Version: 7.1.0-1+ocean1
+Version: 7.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/importlib-resources/
 Description: Read resources from Python packages
-Filename: pool/main/python-importlib-resources_7.1.0-1+ocean1_all.deb
-Size: 26036
-MD5sum: 0517e26e6b9d3db16291744be019eccb
-SHA1: 3082432de6b2962875137f4d76c6f274d3c158a9
-SHA256: 510408c744aaa88d2a78866ee4c4aebb5afeb1bf8b1ccbead0b7e6b7985a1f9e
+Filename: pool/main/python-importlib-resources_7.1.0-1+ocean2_all.deb
+Size: 26008
+MD5sum: 0f019fefab4b4541645997ccac7e69fd
+SHA1: 7804e8de5b427275f6f8df061cf51548873a45ca
+SHA256: 609537ec9a23c2b9e5bd0ced0c67b178d52d8f9c21bbe04afb02babb4effcba3
 
 Package: python-iniconfig
-Version: 2.3.0-1+ocean1
+Version: 2.3.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/iniconfig/
 Description: brain-dead simple config-ini parsing
-Filename: pool/main/python-iniconfig_2.3.0-1+ocean1_all.deb
-Size: 6904
-MD5sum: 1a077b4c7a2b24ba04d7ad71643e4cfe
-SHA1: e4b602f20b33b1eea99090586ecaef65721dda9d
-SHA256: 808fe6f8d2b2d1af3560e84a18cde3a19da15a1fb1d35c72c2281ca0ddc11e9c
+Filename: pool/main/python-iniconfig_2.3.0-1+ocean2_all.deb
+Size: 6896
+MD5sum: 7af09e2b1a56e7d890de54475f3af32d
+SHA1: c6aeb6756437222d8827c6c82443dc1a01295570
+SHA256: b789e6e8ebd72f88c0283bf45061af6a9be30557f5fc84a622e45d36a8d4499d
 
 Package: python-installer
-Version: 1.0.1-1+ocean1
+Version: 1.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/installer/
 Description: A library for installing Python wheels.
-Filename: pool/main/python-installer_1.0.1-1+ocean1_all.deb
-Size: 210420
-MD5sum: 0ed7096be7dfe803f91c8c165640a032
-SHA1: 2b4e83789ecc0a6f0ecfefd31d9ee5232521e892
-SHA256: 21d4a395dc8f51adf711c491d4b1ffb312db20f82d1fa47f56249a0d919fe187
+Filename: pool/main/python-installer_1.0.1-1+ocean2_all.deb
+Size: 210512
+MD5sum: f3216f97e0b6f288590b4ffe939296d3
+SHA1: a48a4a6a47b84a1573aedf30778b56722df59424
+SHA256: 3d6c21e9814e268f5278f17022f8c2f6683b9433dc37c10812ed3decd77b7570
 
 Package: python-itsdangerous
-Version: 2.2.0-1+ocean1
+Version: 2.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/itsdangerous/
 Description: Safely pass data to untrusted environments and back.
-Filename: pool/main/python-itsdangerous_2.2.0-1+ocean1_all.deb
-Size: 12804
-MD5sum: 04ce1d7e82949150d4165f8fa663dcf3
-SHA1: f01e2f737697df5696f620e796cb5bbaeaa95b7e
-SHA256: a36d6a14f42cb70b4a083724db3055b4aba8aa62ca3921d0c3d3212d14b65076
+Filename: pool/main/python-itsdangerous_2.2.0-1+ocean2_all.deb
+Size: 12792
+MD5sum: e049c565f46b57f8a610ca4668507916
+SHA1: eb5a34c78d520cd63c22b98704ff17a735a76b79
+SHA256: 7e9f9364b81bafc9ed1925a5138486f967a0609d8d8d214aecdda1e752c9e0b4
 
 Package: python-jinja2
-Version: 3.1.6-1+ocean1
+Version: 3.1.6-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-markupsafe (= 3.0.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-markupsafe (= 3.0.4-1+ocean2)
 Homepage: https://pypi.org/project/jinja2/
 Description: A very fast and expressive template engine.
-Filename: pool/main/python-jinja2_3.1.6-1+ocean1_all.deb
-Size: 102700
-MD5sum: 817a6e50f900decef8bb292f94ab8325
-SHA1: a8a2136b8ff243f5fc30805dd00660910806b034
-SHA256: bceb9314532fb18cbba371e840e6a069b8163e3623222a467b2ffdf689c4b093
+Filename: pool/main/python-jinja2_3.1.6-1+ocean2_all.deb
+Size: 102708
+MD5sum: 53823c466416045f517a7b59d4434e2b
+SHA1: 067d9a71ce716a52a55ddea52decee69a09527f5
+SHA256: 15748decdc0b08bd2e1c08af9cbb4455e4b9586ff2b701be16cb923576713462
 
 Package: python-joblib
-Version: 1.6.0-1+ocean1
+Version: 1.6.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-cloudpickle (= 3.1.2-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-cloudpickle (= 3.1.2-1+ocean2)
 Homepage: https://pypi.org/project/joblib/
 Description: Lightweight pipelining with Python functions
-Filename: pool/main/python-joblib_1.6.0-1+ocean1_all.deb
+Filename: pool/main/python-joblib_1.6.0-1+ocean2_all.deb
 Size: 203016
-MD5sum: cc270484d4830cb37d7a459bcfc6acf6
-SHA1: c2438892134b53e462ea2a32f2f4c7c9ec5f41ad
-SHA256: b0fe517bf27517ac616120e9535f57a6d09a4a11850151d34a4160ca82447e6a
+MD5sum: b77e7198547ce6ac2a0b706660c9f920
+SHA1: 31920adbb5e07fc47bbdcd824f33806423b8066a
+SHA256: a5d44a5da4331b2317b4d67ec60083324d4a5c9b2621283da75e6e81547c09a8
 
 Package: python-jsonpatch
-Version: 1.33-1+ocean1
+Version: 1.33-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-jsonpointer (= 3.1.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-jsonpointer (= 3.1.1-1+ocean2)
 Homepage: https://pypi.org/project/jsonpatch/
 Description: Apply JSON-Patches (RFC 6902)
-Filename: pool/main/python-jsonpatch_1.33-1+ocean1_all.deb
+Filename: pool/main/python-jsonpatch_1.33-1+ocean2_all.deb
 Size: 11300
-MD5sum: 0da95367f6efc198efd65f9a095439e7
-SHA1: 42d5a14894d8bccc9c797ff0007d2c30b186e5c5
-SHA256: a22866ead59783ca4b7b9d986e64059fb059267c65458f20f8b859861e91fbbd
+MD5sum: 2bde3d2258b5d2f459b397ec25b8538f
+SHA1: f077a7f6521eaa8e3bd307893e4c6d3e148df377
+SHA256: 4b308288681bbd2007a2ffc3c78f96908d2aad3ed70d59407b3c41fd7714a666
 
 Package: python-jsonpointer
-Version: 3.1.1-1+ocean1
+Version: 3.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/jsonpointer/
 Description: Identify specific nodes in a JSON document (RFC 6901)
-Filename: pool/main/python-jsonpointer_3.1.1-1+ocean1_all.deb
-Size: 6900
-MD5sum: 535d2b052287fa12ecdedde338fa638e
-SHA1: 7f522ac6cd1d18362be7abaeeae061d2d7f26c29
-SHA256: 084758a81978ea9438687166354a11aa1f431ec68bf72dcb548d80bed5e2e248
+Filename: pool/main/python-jsonpointer_3.1.1-1+ocean2_all.deb
+Size: 6904
+MD5sum: 01d88ae65e64399a95782c463cebf4c0
+SHA1: 77417d04f631b56e530252e7610825f7aea4fc33
+SHA256: 7c566b2a372b8baad6ccb8c610b1dd4d0b74dd7c107fcf0774395ec4100606ae
 
 Package: python-loguru
-Version: 0.7.3-1+ocean1
+Version: 0.7.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/loguru/
 Description: Python logging made (stupidly) simple
-Filename: pool/main/python-loguru_0.7.3-1+ocean1_all.deb
+Filename: pool/main/python-loguru_0.7.3-1+ocean2_all.deb
 Size: 50156
-MD5sum: 27c3e9f1793aca961387e0c4e1efdb68
-SHA1: f08dedbea667bdd66c67a809a07a9062e42e103a
-SHA256: d54f3af96de3bd00ff697cd51d422d5db4cbd6eab3bb5e9589d4f9aa920a394b
+MD5sum: cd3185dcb9b09b56b86cd55f01143546
+SHA1: a4a9fbf835b782129d31836e863c24df526088a6
+SHA256: f342ae9746aedc20c0bdcbb29e8f984953c55625ab7dda07e9e5eb497466da32
 
 Package: python-markdown
-Version: 3.11-1+ocean1
+Version: 3.11-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/markdown/
 Description: Python implementation of John Gruber's Markdown.
-Filename: pool/main/python-markdown_3.11-1+ocean1_all.deb
-Size: 72976
-MD5sum: 5c86a283bab98c4438b00ae2fcbbf329
-SHA1: 092503d1751045fe39c10182573ab70b92c5d3b1
-SHA256: 3b6561aa384a8b0f557013f4023f82ee40704d0263bacc5d9e748863848cdc5e
+Filename: pool/main/python-markdown_3.11-1+ocean2_all.deb
+Size: 72996
+MD5sum: 81e89b27c879a0bb4eb7069700cb0b63
+SHA1: a46cc115a29f57f34e71bd6962b78c97d9232ad9
+SHA256: 95789158cbc910aaa6a9e95c1bc533ebc3705d51805b0fc06360a8cf989263ff
 
 Package: python-markdown-it-py
-Version: 4.2.0-1+ocean1
+Version: 4.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-mdurl (= 0.1.2-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-mdurl (= 0.1.2-1+ocean2)
 Homepage: https://pypi.org/project/markdown-it-py/
 Description: Python port of markdown-it. Markdown parsing, done right!
-Filename: pool/main/python-markdown-it-py_4.2.0-1+ocean1_all.deb
-Size: 56604
-MD5sum: dc052f26ff32299314b79f636cdbafa3
-SHA1: 859fe0c63be4988feaf3d40797a362eaa07e1bfb
-SHA256: 6e424d67688d2028588e26cf9fe8cbe1c84ca12a1107b5e94b4935c49d6631b6
+Filename: pool/main/python-markdown-it-py_4.2.0-1+ocean2_all.deb
+Size: 56608
+MD5sum: 9e8d62cf196e1212b1ee59b48fd47133
+SHA1: e515c277bf6d0cff4100e0af0669f67169f4d719
+SHA256: d4ad1682029c0c1e4fd09e817f7681e0ba0fcc47bd611cd6ce39ac43d77f0e09
 
 Package: python-markdown2
-Version: 2.5.5-1+ocean1
+Version: 2.5.5-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/markdown2/
 Description: A fast and complete Python implementation of Markdown
-Filename: pool/main/python-markdown2_2.5.5-1+ocean1_all.deb
-Size: 48800
-MD5sum: a63c6b6bcf24264d1b9f0fbc37b97929
-SHA1: e85aceaead23f3df47a717bdcccbdbf905e79e91
-SHA256: 366c4329554be9443727f2d917fd2f01afb2193997730b9450dd0ebd6e43e629
+Filename: pool/main/python-markdown2_2.5.5-1+ocean2_all.deb
+Size: 48792
+MD5sum: 7a3b6a556dca42e617e99be7d9a1c237
+SHA1: f0739914330bda97236b5d1caa662ccba146381b
+SHA256: 4773decf9a508e564734c4ea557dbc0a607ceccef0a0ddde62ed463055bfca8f
 
 Package: python-markupsafe
-Version: 3.0.4-1+ocean1
+Version: 3.0.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/markupsafe/
 Description: Safely add untrusted strings to HTML/XML markup.
-Filename: pool/main/python-markupsafe_3.0.4-1+ocean1_all.deb
-Size: 8628
-MD5sum: dac8e28860ee895fe42955e34166bda2
-SHA1: 07682b98d8bb01f6bace8e18406771b6d078f0dd
-SHA256: 06f5f90098bfeb2ec1413abd4a6b419c7ac896f0fdc2b20eb715298f6c99557b
+Filename: pool/main/python-markupsafe_3.0.4-1+ocean2_all.deb
+Size: 8620
+MD5sum: b3f36701299ff04f795f080b83f433c7
+SHA1: 2775de36b106fbff418ae5a2546ff5e241b5482e
+SHA256: f1fe0b4c81209b035d93ec3f3e20b8a07bfb34f020d8a0c75225c0d8c5db4347
 
 Package: python-mdurl
-Version: 0.1.2-1+ocean1
+Version: 0.1.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/mdurl/
 Description: Markdown URL utilities
-Filename: pool/main/python-mdurl_0.1.2-1+ocean1_all.deb
-Size: 8364
-MD5sum: dbdd64cf79193953a12e70dfe6fd8f27
-SHA1: 5b7d005f3c5220d6cf54e0bf601ddf09d919dd41
-SHA256: bb7ee296dda4fd525db99965a4955da91faf599654c937d68a2e9e018e2d8af9
+Filename: pool/main/python-mdurl_0.1.2-1+ocean2_all.deb
+Size: 8356
+MD5sum: 052bab5f43525067a97d9b639953f0f7
+SHA1: 812822366d17655f38194781a3b909162c06a384
+SHA256: 4e63dbb67a7a7e1cbfdc9068041debdb50088692b528231b8a530a8739465354
 
 Package: python-mistune
-Version: 3.3.4-1+ocean1
+Version: 3.3.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/mistune/
 Description: A sane and fast Markdown parser with useful plugins and renderers
-Filename: pool/main/python-mistune_3.3.4-1+ocean1_all.deb
-Size: 43692
-MD5sum: 3ffaf782fe9ccf9b5f703a73d9a422cb
-SHA1: f3ec4fd3277a71c0848742d5eb373a7792b3e624
-SHA256: c0cf48c822ca82266ffa21ce34fba01f6dc8707795349cb60b11e438fad34479
+Filename: pool/main/python-mistune_3.3.4-1+ocean2_all.deb
+Size: 43708
+MD5sum: 3e896bc98f438e81f45cd6950a40ebab
+SHA1: f1fb783fe5e7710f7f0eefa47217085c183e7b0f
+SHA256: 83abdfb5df46444a0e39c29f2d6436029973f07342a142af0a78249f985814b2
 
 Package: python-more-itertools
-Version: 11.1.0-1+ocean1
+Version: 11.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/more-itertools/
 Description: More routines for operating on iterables, beyond itertools
-Filename: pool/main/python-more-itertools_11.1.0-1+ocean1_all.deb
+Filename: pool/main/python-more-itertools_11.1.0-1+ocean2_all.deb
 Size: 59432
-MD5sum: df612740ca9fa1c5b30c24cc67787ca9
-SHA1: 82821718861e4bb1ad7e1c62cd5eb24d6b59ba15
-SHA256: ef891984bdeb07b5377d35b48369b02591105c427bc651eb19837bd8661c35eb
+MD5sum: 78bcac10b5e98a4aa87cd80ccf047855
+SHA1: 59152688f9567e80084788f994bfa8dd349ac0f6
+SHA256: f877f603ea8a6666da68a50beac828212760b708684da891e57a78d698ff2794
 
 Package: python-networkx
-Version: 3.7-1+ocean1
+Version: 3.7-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/networkx/
 Description: Python package for creating and manipulating graphs and networks
-Filename: pool/main/python-networkx_3.7-1+ocean1_all.deb
-Size: 1489100
-MD5sum: 976b3a6d6a8d1d6a54aa4e787ad8e2a4
-SHA1: 68a58bcde7e9c18f631994ac4f7a188d6b77c190
-SHA256: e232485e6a9dbd041230083b819f447f94fbe4e5c2cf259910b87f74802a1365
+Filename: pool/main/python-networkx_3.7-1+ocean2_all.deb
+Size: 1489332
+MD5sum: dc1657b05b79d4824fe7820fcd48c739
+SHA1: 82cc337c46c1a054824584de494a0b08ff3dfa89
+SHA256: 52c186bd57b909e4f788972dcf91b7002c9f6926279a79aebfa83314a272401c
 
 Package: python-oauthlib
-Version: 4.0.0-1+ocean1
+Version: 4.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/oauthlib/
 Description: A generic, spec-compliant, thorough implementation of the OAuth request-signing logic
-Filename: pool/main/python-oauthlib_4.0.0-1+ocean1_all.deb
-Size: 89988
-MD5sum: 80e6ef55b9e457f6bc29459fe58b7b1d
-SHA1: 6949162752c7f9a5b8302b70dbf8689547057b9f
-SHA256: f002d10e91e36ccc4e6955f28abd8623195706fc10cfb540b279b849c292eef7
+Filename: pool/main/python-oauthlib_4.0.0-1+ocean2_all.deb
+Size: 89992
+MD5sum: 05817eab7885a2ae091386bd3c75e974
+SHA1: 4778d0dd95d5993a9b0da9c8a468061f12ff4f98
+SHA256: b78c2ad79073e40925cc2b6da1b2d1e1a0e57301a8689f1edc1f883855ddd8c0
 
 Package: python-outcome
-Version: 1.3.0.post0-1+ocean1
+Version: 1.3.0.post0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-attrs (= 26.1.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-attrs (= 26.1.0-1+ocean2)
 Homepage: https://pypi.org/project/outcome/
 Description: Capture the outcome of Python function calls.
-Filename: pool/main/python-outcome_1.3.0.post0-1+ocean1_all.deb
+Filename: pool/main/python-outcome_1.3.0.post0-1+ocean2_all.deb
 Size: 9612
-MD5sum: c2adbaec11ca27db167c7ac750d60846
-SHA1: 5405748a3fc9a5fbed3b73353ad42489e3ac7f72
-SHA256: 4fb2b916007118311ce97bdd011e5b40aa79c1313a455c02ed628e2838d87a54
+MD5sum: 1107748dcde94c75b92b9cd85954a81d
+SHA1: bad9fe3ff78026943665bcdab1d149a9d1ab2d47
+SHA256: 2db4d596d592c407532eefa9739cc46089e12b2e00d1eb061a458421f7a968fe
 
 Package: python-packaging
-Version: 26.3-1+ocean1
+Version: 26.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/packaging/
 Description: Core utilities for Python packages
-Filename: pool/main/python-packaging_26.3-1+ocean1_all.deb
-Size: 99724
-MD5sum: c6b210c229ad3720581988ac912b9449
-SHA1: 88895930e2932a32beaf35a1c7cef59e49e10b66
-SHA256: 947cf271e1d30d773404547dfff09f23380f1822ee9500cd41c3c072c0b20f08
+Filename: pool/main/python-packaging_26.3-1+ocean2_all.deb
+Size: 99764
+MD5sum: 27402a10a1f02fa84cf3f3d988818926
+SHA1: 27f3861386f89e3884f08ba9658598ecd5d77133
+SHA256: a7a6760caf4d709849763320109423ad445744e73cbebbc7644ba272b87ad9f9
 
 Package: python-pathspec
-Version: 1.1.1-1+ocean1
+Version: 1.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pathspec/
 Description: Utility library for gitignore style pattern matching of file paths.
-Filename: pool/main/python-pathspec_1.1.1-1+ocean1_all.deb
-Size: 34156
-MD5sum: 3834c827286a029c4641dbb51b0f9a31
-SHA1: 547fab6ab1a14a2d16b543290184d9cdbf6ebc60
-SHA256: 04ce5f238503f42bf3f53d4a4309a338dc265b2305e6619f197d41a17bd9587a
+Filename: pool/main/python-pathspec_1.1.1-1+ocean2_all.deb
+Size: 34152
+MD5sum: 110fedaf49f80170d210474cf79024ae
+SHA1: ae33743e95a28a3ac3f075160af34a90e9b34b6b
+SHA256: a4733d1488b088184b313371267652487f4389291b5a7e0b61b0db2101495d9e
 
 Package: python-pdm-backend
-Version: 2.5.0-1+ocean1
+Version: 2.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pdm-backend/
 Description: The build backend used by PDM that supports latest packaging standards
-Filename: pool/main/python-pdm-backend_2.5.0-1+ocean1_all.deb
-Size: 141820
-MD5sum: 8cd33e0ec4f1f7ed7a597dc23b7d8d84
-SHA1: d0cdc21b9cfd66e6d23d805058bd5afe895e1e68
-SHA256: e6f27baf32a86ebaa2736dcb1903ef09bcbc53eadbfc95dcce70f0a72251affb
+Filename: pool/main/python-pdm-backend_2.5.0-1+ocean2_all.deb
+Size: 141856
+MD5sum: 28a54fb0dc0fcba0815ba0e1bc2d2ef9
+SHA1: 2f8ff4b82643af00d6083e2add6415ddd544bd4c
+SHA256: bf5e2af76928c24acb3431696282ea69b2f6ae2714f77674ac53c9d9a6cbafc3
 
 Package: python-pip
 Architecture: all
@@ -82134,679 +82169,679 @@ SHA1: 9dcb5617e8a38eb64285b2559ff5c26b432971f2
 SHA256: 39568760373944b4f699c7dd9b7b22d4f2e5dd316d0a1c889b9eac70d169b503
 
 Package: python-platformdirs
-Version: 4.12.3-1+ocean1
+Version: 4.12.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/platformdirs/
 Description: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-Filename: pool/main/python-platformdirs_4.12.3-1+ocean1_all.deb
+Filename: pool/main/python-platformdirs_4.12.3-1+ocean2_all.deb
 Size: 23840
-MD5sum: 75303444b7d4c65716f9643782fb86de
-SHA1: eddce4e60b9586e35db4e5fd29d1c2aa0914366a
-SHA256: 43ea90e0fc4299b25a0cd209e130f76e397a198b53268db8af8f9e701f4513a3
+MD5sum: 336df485f613f9f4ab11a1bea3b6ca71
+SHA1: a35fc1807259f8c036e57441e94b475304976ea1
+SHA256: d12748a31e96106756c5629b6ae8da98210fbc6ca8d3f08e3317d285908fcdac
 
 Package: python-pluggy
-Version: 1.6.0-1+ocean1
+Version: 1.6.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pluggy/
 Description: plugin and hook calling mechanisms for python
-Filename: pool/main/python-pluggy_1.6.0-1+ocean1_all.deb
-Size: 17184
-MD5sum: 790a191492bf6fdf80749cd99692e88a
-SHA1: 081e124302b3924322900408cf82be235838018b
-SHA256: 2adca39d53e08e4ae8d82384a390273dffdbb15c338fae8c1690da65cb22e6dc
+Filename: pool/main/python-pluggy_1.6.0-1+ocean2_all.deb
+Size: 17172
+MD5sum: 5ae504a0cf13d4357937ed25317291c6
+SHA1: ac00ddb8bd487245d5aaed7b68be3095475ef286
+SHA256: 9b3511298bb9ef2d238f0bb005254a54d5bed28cb195ac38e57a9be52930a9e9
 
 Package: python-poetry-core
-Version: 2.5.0-1+ocean1
+Version: 2.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/poetry-core/
 Description: Poetry PEP 517 Build Backend
-Filename: pool/main/python-poetry-core_2.5.0-1+ocean1_all.deb
-Size: 282064
-MD5sum: 498648deaa0634bbbf137747a24821d7
-SHA1: ece2a47a3da76b3b46ab53cbed9b6523be15e59f
-SHA256: cddddfc4a6806dfe27499794af9aab12408b4732206583ace6bb02938a299eeb
+Filename: pool/main/python-poetry-core_2.5.0-1+ocean2_all.deb
+Size: 282108
+MD5sum: b0d35e33bf56ee9d1057158688bc57f4
+SHA1: aa5500e52ac58c92572b65f2c0e837c3f4a1c36f
+SHA256: 36bb6caaa069be5747af93b1faec251e49f8fd286d944f2a96c2651faf6d5849
 
 Package: python-prompt-toolkit
-Version: 3.0.53-1+ocean1
+Version: 3.0.53-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-wcwidth (= 0.9.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-wcwidth (= 0.9.1-1+ocean2)
 Homepage: https://pypi.org/project/prompt-toolkit/
 Description: Library for building powerful interactive command lines in Python
-Filename: pool/main/python-prompt-toolkit_3.0.53-1+ocean1_all.deb
-Size: 251948
-MD5sum: fc84c3bf55d1d3381a65d42a279139b4
-SHA1: 22f4f2c3be6d5ca4c53d4c7f277783cb4c10662a
-SHA256: ed5497a6bb0641991640baddc07fc7bf1c52d5fea964e225e599b38ca2b29a27
+Filename: pool/main/python-prompt-toolkit_3.0.53-1+ocean2_all.deb
+Size: 251988
+MD5sum: e5b9150a3a06a23496d486320162fd10
+SHA1: 01af411766f31ca5ec8c22507f707c46dc82b7b7
+SHA256: 22da5cb47af9007fda1c10a51caf424583efe1b0e21ff334d517ddbbb4723f96
 
 Package: python-pyasn1
-Version: 0.6.4-1+ocean1
+Version: 0.6.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pyasn1/
 Description: Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)
-Filename: pool/main/python-pyasn1_0.6.4-1+ocean1_all.deb
-Size: 54680
-MD5sum: b6968e19a4da65cfca88685d96a3d9ac
-SHA1: 95f66a9fee42523a221a44c915d48a8acbdd51d7
-SHA256: 3f71db5cc6c262ad2460208445f0f26f4417c082ec040559f8baa94278a46ff7
+Filename: pool/main/python-pyasn1_0.6.4-1+ocean2_all.deb
+Size: 54656
+MD5sum: 4aa4cca1222d619d73edd8e453d37ede
+SHA1: 774ae8e2e682561108a4a7fbf6e13cba9cd8becd
+SHA256: 5d6e6941b585e80645cbd8f87ed0b248d09896515c84b0c2c9281cc6cc987455
 
 Package: python-pyasn1-modules
-Version: 0.4.2-1+ocean1
+Version: 0.4.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-pyasn1 (= 0.6.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-pyasn1 (= 0.6.4-1+ocean2)
 Homepage: https://pypi.org/project/pyasn1-modules/
 Description: A collection of ASN.1-based protocols modules
-Filename: pool/main/python-pyasn1-modules_0.4.2-1+ocean1_all.deb
-Size: 80904
-MD5sum: a5ad9ebe9dbbb7ab004e0936035d6811
-SHA1: 4566046d31c1f8ec8da254a1a72e159f710723a7
-SHA256: a61c78bbfb782009b5bfbe5140577b7d5f7be9e9f646bd25218ea6b496c0b941
+Filename: pool/main/python-pyasn1-modules_0.4.2-1+ocean2_all.deb
+Size: 80884
+MD5sum: fb40c9b9878a89b5102456eca3d09b6c
+SHA1: 3fa6c94a7c106e2c3bae9e95094b94db3b2a0116
+SHA256: c1e5890ae4668d29c37f4d5031b51edf5f19ef47e6d9246575ff06ee876911d6
 
 Package: python-pygments
-Version: 2.21.0-1+ocean1
+Version: 2.21.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pygments/
 Description: Pygments is a syntax highlighting package written in Python.
-Filename: pool/main/python-pygments_2.21.0-1+ocean1_all.deb
-Size: 840296
-MD5sum: 109f18d5803709774a0b0c6d1a90b4d6
-SHA1: 1658e9606aed9c082de095de7c447dcc0e659dea
-SHA256: e2e04d524707bb85eb4bba552e4bc4b18e676e716b3d639c0baa74b42d060440
+Filename: pool/main/python-pygments_2.21.0-1+ocean2_all.deb
+Size: 840084
+MD5sum: 0afe6a73173508be4d86379ed0e6b16e
+SHA1: 8e57163c35a78c8348c468142a38539d453de5f0
+SHA256: 5c1a6af276c30f331d68592db90d2683ec5fac2e1b99ee3345b25d3968b52d38
 
 Package: python-pyjwt
-Version: 2.15.1-1+ocean1
+Version: 2.15.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pyjwt/
 Description: JSON Web Token implementation in Python
-Filename: pool/main/python-pyjwt_2.15.1-1+ocean1_all.deb
-Size: 26988
-MD5sum: 0782d73347c711da645628d8d067023a
-SHA1: a9dd7c6da0a05bc1fa62153899bc86ecd0aad37b
-SHA256: a71463701b9d2d97efc7fdb01540384c74a634a05cd6eb4381b4083ae08b9c56
+Filename: pool/main/python-pyjwt_2.15.1-1+ocean2_all.deb
+Size: 26980
+MD5sum: 5efc0da6d5e63f94014c1ccaaa89b2ce
+SHA1: f3066844abbf9b75d6e6e6073c3248dd9f889b72
+SHA256: 4c94b08d8abc4cd0bc6ea54f1021d4990d51515f361e2f000f9e6b6170e60b4b
 
 Package: python-pyparsing
-Version: 3.3.3-1+ocean1
+Version: 3.3.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pyparsing/
 Description: pyparsing - Classes and methods to define and execute parsing grammars
-Filename: pool/main/python-pyparsing_3.3.3-1+ocean1_all.deb
-Size: 97768
-MD5sum: 248ddd58ef6f4b61cd7d50d5e30ee11a
-SHA1: 4c9ceea097dec1e2f9dab48dd42307ee6094b2fb
-SHA256: 5fb143ffb88bd21279dd863e018d5028a99dfb065d14e89eeecb4787050b46bf
+Filename: pool/main/python-pyparsing_3.3.3-1+ocean2_all.deb
+Size: 97764
+MD5sum: 7c17d4b32a23686ced8d053038aa59af
+SHA1: 2827ba09771efdb3106d6fab75ad06f0168a0b8b
+SHA256: 0172896cb132dbced3b014759082244abb777f5fde974171f338801ddc614185
 
 Package: python-pyproject-hooks
-Version: 1.3.3-1+ocean1
+Version: 1.3.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pyproject-hooks/
 Description: Wrappers to call pyproject.toml-based build backend hooks.
-Filename: pool/main/python-pyproject-hooks_1.3.3-1+ocean1_all.deb
-Size: 9672
-MD5sum: 261c0aeb413fd14aedab8dc940cd6799
-SHA1: e39aad0cf55dc405f742e0d2d1565cd5d0f8d51c
-SHA256: 35ebbf926152a977be12e93e2b4235c2815e970cd4fb217d949fbb2072fbe6f4
+Filename: pool/main/python-pyproject-hooks_1.3.3-1+ocean2_all.deb
+Size: 9664
+MD5sum: b2a801953938faaa09ad69e76dc88cf8
+SHA1: fb3202c745a1ef7d0b6e7a83506cd2be52059b98
+SHA256: 814574545a0b6d4f1e2f7513e1d865e669baabb86199528d538840c37193bb3b
 
 Package: python-pysocks
-Version: 1.7.1-1+ocean1
+Version: 1.7.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pysocks/
 Description: A Python SOCKS client module. See https://github.com/Anorov/PySocks for more information.
-Filename: pool/main/python-pysocks_1.7.1-1+ocean1_all.deb
+Filename: pool/main/python-pysocks_1.7.1-1+ocean2_all.deb
 Size: 15148
-MD5sum: a71de12877534237276e05bf8e4bb3b4
-SHA1: aa18d9ac472b350a86aab0ef12ee24a7b6113ab6
-SHA256: 350594063d805e516ed33f9cf65250ee5de64f8fcd7d18976c038085de6cf80f
+MD5sum: c0432953534b2b240ee0882c98eef618
+SHA1: 5fdad781163a7b1e04546526f86707bf768e9c7e
+SHA256: 8e238c78f3dacea913617715eb05487c721cc366697f15b6d92cc853ab0b5eb2
 
 Package: python-pytest
-Version: 9.1.1-1+ocean1
+Version: 9.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-iniconfig (= 2.3.0-1+ocean1), python-packaging (= 26.3-1+ocean1), python-pluggy (= 1.6.0-1+ocean1), python-pygments (= 2.21.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-iniconfig (= 2.3.0-1+ocean2), python-packaging (= 26.3-1+ocean2), python-pluggy (= 1.6.0-1+ocean2), python-pygments (= 2.21.0-1+ocean2)
 Homepage: https://pypi.org/project/pytest/
 Description: pytest: simple powerful testing with Python
-Filename: pool/main/python-pytest_9.1.1-1+ocean1_all.deb
-Size: 273060
-MD5sum: f6c570f976b2d96b22fecd7bbfda64da
-SHA1: 766651fd3f0ea28482a709a8edf56586bc55eea4
-SHA256: 79ea98657d60abc6e5b62ed2550700922c1565b74c5962974141e522edf59810
+Filename: pool/main/python-pytest_9.1.1-1+ocean2_all.deb
+Size: 273052
+MD5sum: f97099201d6517cef0e4d35d88ff7355
+SHA1: cb114ac0f6f803656187e123cfc67ba48aac5181
+SHA256: 0872de1d8a52f2473f2cbde96837dfe600844b5abfdbf65b61493437c7a6963a
 
 Package: python-pytest-asyncio
-Version: 1.4.0-1+ocean1
+Version: 1.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-pytest (= 9.1.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-pytest (= 9.1.1-1+ocean2)
 Homepage: https://pypi.org/project/pytest-asyncio/
 Description: Pytest support for asyncio
-Filename: pool/main/python-pytest-asyncio_1.4.0-1+ocean1_all.deb
+Filename: pool/main/python-pytest-asyncio_1.4.0-1+ocean2_all.deb
 Size: 15928
-MD5sum: 279b22ba6bb8faac2cf4dc252a14090f
-SHA1: 0d7be616bc033378d90ce0ae17d6a5ba2ee38c35
-SHA256: 1a212f0cc943a1a894380a96d276b12cceef0fa31af5e9b1241878feb52f4d0c
+MD5sum: 34e4811a73e2317b32263cc878f18578
+SHA1: c97964d0c5dc23e6b603fc5ad6e2a7d0ca79687c
+SHA256: 138070c20519fd65e9d11a3b89fbe44da4afc4a2e703a027eadf1a90384b0c7f
 
 Package: python-pytest-timeout
-Version: 2.4.0-1+ocean1
+Version: 2.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-pytest (= 9.1.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-pytest (= 9.1.1-1+ocean2)
 Homepage: https://pypi.org/project/pytest-timeout/
 Description: pytest plugin to abort hanging tests
-Filename: pool/main/python-pytest-timeout_2.4.0-1+ocean1_all.deb
+Filename: pool/main/python-pytest-timeout_2.4.0-1+ocean2_all.deb
 Size: 13520
-MD5sum: c9f27ce56b706fb5d75edc86de63795a
-SHA1: 3fe7227805c283a05423b5ff854f95814cfcf9ab
-SHA256: e495a5262e5558b714cdd216db92b05dc8f2294be4ae62e3e1ba35add691590d
+MD5sum: 6f77eff04cf283da3a1ee24e5d7f4bf6
+SHA1: 55a056f9319c21e59be0646f200b826b0dd00889
+SHA256: 60bad70a77c49ba3bbeda3ee631d043a3584a602bbd89b469ab70ef1210ceaa7
 
 Package: python-python-dateutil
-Version: 2.9.0.post0-1+ocean1
+Version: 2.9.0.post0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-six (= 1.17.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-six (= 1.17.0-1+ocean2)
 Homepage: https://pypi.org/project/python-dateutil/
 Description: Extensions to the standard Python datetime module
-Filename: pool/main/python-python-dateutil_2.9.0.post0-1+ocean1_all.deb
-Size: 210112
-MD5sum: 0e60803d061a35df64ab396cd690f478
-SHA1: da87abd94a60399a8d13bda8418e1690b01534d9
-SHA256: 68006d6f7909385ded1b41b9031eeabeeb9ae6e91616030c67e12d91d2808970
+Filename: pool/main/python-python-dateutil_2.9.0.post0-1+ocean2_all.deb
+Size: 210080
+MD5sum: 86c753765c89427027c08546d5814b09
+SHA1: 21f1f4efafc7d33468a5b88bf1d277d9f496e6e4
+SHA256: 60f1a7ba173918a94ab18ad6dc63cea289f22887778164291aba627e83c1331d
 
 Package: python-python-discovery
-Version: 1.6.1-1+ocean1
+Version: 1.6.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-filelock (= 4.0.10-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-filelock (= 4.0.10-1+ocean2)
 Homepage: https://pypi.org/project/python-discovery/
 Description: Python interpreter discovery
-Filename: pool/main/python-python-discovery_1.6.1-1+ocean1_all.deb
-Size: 29456
-MD5sum: 5bdf2934a03b0c024c0acd5155c7d18a
-SHA1: fd0440be602d88b8382354884e7b178c0540c4c1
-SHA256: 53e5c58a876a82981724c4c8f3520801e8c4fdbcdadcf8ed4b0c803840ecf178
+Filename: pool/main/python-python-discovery_1.6.1-1+ocean2_all.deb
+Size: 29448
+MD5sum: 3ada05f3f5bfb0ddcdb3f85c0d0f31dd
+SHA1: 5b0318133c234e96281a4a21c43aa60a57fd59bc
+SHA256: 224dd6f3c2954e7b60aad0245588a79f65a60c0284a83652fe7c06be5e3492fc
 
 Package: python-python-dotenv
-Version: 1.2.4-1+ocean1
+Version: 1.2.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/python-dotenv/
 Description: Read key-value pairs from a .env file and set them as environment variables
-Filename: pool/main/python-python-dotenv_1.2.4-1+ocean1_all.deb
-Size: 20132
-MD5sum: 1f8060520327c835aeea3b4d562a384f
-SHA1: 1674109c7ba7032dec2f5f3731feea5dd8b4d7b9
-SHA256: 5876132d5c2b2376175f83165e749bf9265f26fe324920b7db6f278ce0941dab
+Filename: pool/main/python-python-dotenv_1.2.4-1+ocean2_all.deb
+Size: 20128
+MD5sum: aad4e4313f4b13032636e4d1762c6f0b
+SHA1: e77b2a26517fda600492e01d376d8783d8245634
+SHA256: a705f0f94b66c50ba9d7fbc8d44e9e9ac34dbc87f1b70d8102f9a9335b00b260
 
 Package: python-python-jose
-Version: 3.5.0-1+ocean1
+Version: 3.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-ecdsa (= 0.19.2-1+ocean1), python-pyasn1 (= 0.6.4-1+ocean1), python-rsa (= 4.9.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-ecdsa (= 0.19.2-1+ocean2), python-pyasn1 (= 0.6.4-1+ocean2), python-rsa (= 4.9.1-1+ocean2)
 Homepage: https://pypi.org/project/python-jose/
 Description: JOSE implementation in Python
-Filename: pool/main/python-python-jose_3.5.0-1+ocean1_all.deb
-Size: 25668
-MD5sum: 40bbc863d0971110d2a18fa137e1abe6
-SHA1: 5b6bc14fe512b9c3b5bf3f192b63c1cf6b09e524
-SHA256: 5dfa54a4322a5f24bfef63a8f666a2a5b68110e7d07770ee0b90f95d92206d9c
+Filename: pool/main/python-python-jose_3.5.0-1+ocean2_all.deb
+Size: 25680
+MD5sum: da26dbfda1cc87c48f028ec02d6f96eb
+SHA1: cf6c6a9641483ec884b3acf23e38816129a9d862
+SHA256: f10f2b5cf4cdf131053ba1be288e0f88b8b9be4893152c7b1e162e26ca8b52fa
 
 Package: python-python-json-logger
-Version: 4.2.0-1+ocean1
+Version: 4.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/python-json-logger/
 Description: JSON Log Formatter for the Python Logging Package
-Filename: pool/main/python-python-json-logger_4.2.0-1+ocean1_all.deb
-Size: 11416
-MD5sum: c6321d2aefbd39aac53bed13b44eab6a
-SHA1: 6539ebbb3a736354f2fe0a4ca038fb9a869687f6
-SHA256: ada2a34fc7abef4edc574f644436cf41716d3554e16b7f5dd9d20e653c4ca1ac
+Filename: pool/main/python-python-json-logger_4.2.0-1+ocean2_all.deb
+Size: 11404
+MD5sum: fde6579ed709ec8ebecfc024fc152062
+SHA1: ccd339ce4ced1e641a67fd7d588447ef85acf364
+SHA256: 305f1745caab2816fd96323f4fa48fa9452aaf1b38b8200bb035bf6ddd6573fc
 
 Package: python-python-multipart
-Version: 0.0.32-1+ocean1
+Version: 0.0.32-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/python-multipart/
 Description: A streaming multipart parser for Python
-Filename: pool/main/python-python-multipart_0.0.32-1+ocean1_all.deb
-Size: 25592
-MD5sum: 981924f6fff7335b9f7d1ddac11cc10d
-SHA1: 7f30a2d24ec830a26ff015d911ade8b22015fe5d
-SHA256: 5f56969cfee9b5bf333b353e0e93cf0cab57b3ab57f1f027ef7fa273d6ab9de5
+Filename: pool/main/python-python-multipart_0.0.32-1+ocean2_all.deb
+Size: 25588
+MD5sum: 355894b06f723937100d7b2309b35513
+SHA1: 3307cb1e1f8bc9c36ac72262b91c1d242f816edc
+SHA256: 0ad5007a8612826e8235ec2ca747a8af07f7cb4355a41895fb3c0e9f7259ecad
 
 Package: python-python-slugify
-Version: 9.1.2-1+ocean1
+Version: 9.1.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-text-unidecode (= 1.3-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-text-unidecode (= 1.3-1+ocean2)
 Homepage: https://pypi.org/project/python-slugify/
 Description: A Python slugify application that also handles Unicode
-Filename: pool/main/python-python-slugify_9.1.2-1+ocean1_all.deb
+Filename: pool/main/python-python-slugify_9.1.2-1+ocean2_all.deb
 Size: 12864
-MD5sum: 279da3ae410c2d9dfb5e9457929d0fd6
-SHA1: 0996e9b81bda485262050bc46a42da0e9bbf8b63
-SHA256: d7c3d3000bedd3a12410bd8f2a34866e53066698fdbd881fc85c6064900d2c46
+MD5sum: 873d1fecc37e7d8fe95fade8d41c405c
+SHA1: 04be3b937d53a3681f3e23579fa9a3807be4eb8b
+SHA256: c1d32605c27f551eb3e89f504c3371bd93ed50812d29a4afd68baac82daa3c66
 
 Package: python-python-socks
-Version: 3.1.1-1+ocean1
+Version: 3.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/python-socks/
 Description: Proxy (SOCKS4, SOCKS5, HTTP CONNECT) client for Python
-Filename: pool/main/python-python-socks_3.1.1-1+ocean1_all.deb
-Size: 23412
-MD5sum: 90fe63a10cbf90fe7be084e0523ffc84
-SHA1: 0802d6120922b9f8721a158d1b541fcbf500bcd5
-SHA256: 33797217688a75c23ce0b344aa3d665c0df75b46406dd98b42ab35cab62a9b22
+Filename: pool/main/python-python-socks_3.1.1-1+ocean2_all.deb
+Size: 23404
+MD5sum: eadf8ce348906b2438fb76c6df6dfe9e
+SHA1: ca91cb307f553153ca844e7b0bb122262674e9f6
+SHA256: 15c8a4840505211b33f40fa6b40de85856146913b6daf26e98905abf52830ca2
 
 Package: python-pytz
-Version: 2026.5-1+ocean1
+Version: 2026.5-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/pytz/
 Description: World timezone definitions, modern and historical
-Filename: pool/main/python-pytz_2026.5-1+ocean1_all.deb
-Size: 142300
-MD5sum: ee66a65bc39761ad3939026457a728f1
-SHA1: 23f4d37ffb068a539322ab648e7318ffd7a8d53b
-SHA256: b9024763f292ad582d1ed6d4b238c59df4af69a753566f2b74165ad3261a2fc8
+Filename: pool/main/python-pytz_2026.5-1+ocean2_all.deb
+Size: 142240
+MD5sum: aa830d024437bc6956b1e37e18163fd3
+SHA1: e67bbc1adc5b9c152fba341b5c3da27798573fc1
+SHA256: 0507c4b119b7e0e53d5ef630c1d529f78adbe597e6bb2a518b612527da0411d6
 
 Package: python-questionary
-Version: 2.1.1-1+ocean1
+Version: 2.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-prompt-toolkit (= 3.0.53-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-prompt-toolkit (= 3.0.53-1+ocean2)
 Homepage: https://pypi.org/project/questionary/
 Description: Python library to build pretty command line user prompts ������
-Filename: pool/main/python-questionary_2.1.1-1+ocean1_all.deb
-Size: 22656
-MD5sum: 0c0e49e5cd1e88fb7227b32473e85e1a
-SHA1: e6331ac1a97b26d35eb1e9250fdda9b4afcd5bcd
-SHA256: bfb1110d51e14c838264832b8598371266382cf81a8636a27aea5f650c53f9ce
+Filename: pool/main/python-questionary_2.1.1-1+ocean2_all.deb
+Size: 22648
+MD5sum: f8ea110d36d25b0eed9446e0ac5c5f0d
+SHA1: 0229c2a313a462eae6c0490c1d4957963c5c2423
+SHA256: f3235bf8e42301c4be5e62dc21c84aeb6f83fb7be2d547e517fa061f1ca6737e
 
 Package: python-requests
-Version: 2.34.2-1+ocean1
+Version: 2.34.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-certifi (= 2026.7.22-1+ocean1), python-charset-normalizer (= 3.5.2-1+ocean1), python-idna (= 3.20-1+ocean1), python-pysocks (= 1.7.1-1+ocean1), python-urllib3 (= 2.8.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-certifi (= 2026.7.22-1+ocean2), python-charset-normalizer (= 3.5.2-1+ocean2), python-idna (= 3.20-1+ocean2), python-pysocks (= 1.7.1-1+ocean2), python-urllib3 (= 2.8.0-1+ocean2)
 Homepage: https://pypi.org/project/requests/
 Description: Python HTTP for Humans.
-Filename: pool/main/python-requests_2.34.2-1+ocean1_all.deb
-Size: 55896
-MD5sum: aa2b4db37222aa36e496ead54129c8ee
-SHA1: 004f1ab604e0d513774c9e1b36b5d7f677fc7aa7
-SHA256: 0b8955544ebc6f4ea8a53b57af386913280ed6abe77c30523680cd86abfd4982
+Filename: pool/main/python-requests_2.34.2-1+ocean2_all.deb
+Size: 55908
+MD5sum: 75d4df24b80a479e2a2f1f7c06642fb9
+SHA1: 4ce0ed80bf53156883bbe2a9744b98ae57f65595
+SHA256: 6c1557c3075e36800d3672e30a6f9fefd46a09663589219a5acb1dd5f71dd471
 
 Package: python-requests-oauthlib
-Version: 2.0.0-1+ocean1
+Version: 2.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-oauthlib (= 4.0.0-1+ocean1), python-requests (= 2.34.2-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-oauthlib (= 4.0.0-1+ocean2), python-requests (= 2.34.2-1+ocean2)
 Homepage: https://pypi.org/project/requests-oauthlib/
 Description: OAuthlib authentication support for Requests.
-Filename: pool/main/python-requests-oauthlib_2.0.0-1+ocean1_all.deb
-Size: 18012
-MD5sum: 7c85fc3002fb853b9866d403d2672dc2
-SHA1: 1c89052d9a65176fd6f52b3f7745f177f426dc1f
-SHA256: 58031dad89fa94306d1964316cfa247bc5dbc70905150d5dcb9b68b168260080
+Filename: pool/main/python-requests-oauthlib_2.0.0-1+ocean2_all.deb
+Size: 18000
+MD5sum: d383585688e99b75f3471bfd87b91f26
+SHA1: 38098ee8429fb4c90041bde15704b3ec293ea154
+SHA256: 9a6f9209d4f5fa7070b36947ab7bfac7f1e85de1e965725d6e835fd57e1eeaa8
 
 Package: python-requests-toolbelt
-Version: 1.0.0-1+ocean1
+Version: 1.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-requests (= 2.34.2-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-requests (= 2.34.2-1+ocean2)
 Homepage: https://pypi.org/project/requests-toolbelt/
 Description: A utility belt for advanced users of python-requests
-Filename: pool/main/python-requests-toolbelt_1.0.0-1+ocean1_all.deb
-Size: 38076
-MD5sum: afc104a4ef0fc48a70091b53d4d67edd
-SHA1: ed51cd30d9b48371addecf739b0152cc4c25dcca
-SHA256: a8fb91888f6bfbeb927abd949ce6d4584f664329f3eacc647c1efaebac54abcb
+Filename: pool/main/python-requests-toolbelt_1.0.0-1+ocean2_all.deb
+Size: 38072
+MD5sum: 8115fedeeef6781c187d65d1b616c19c
+SHA1: 1b483a37f85f725f9f472b98bb231d7a70d2a428
+SHA256: df077708b3aa4ef370aaef83d5a57afdc7d2dfbf9d4345dd5d842f6287f579c8
 
 Package: python-resolvelib
-Version: 1.2.1-1+ocean1
+Version: 1.2.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/resolvelib/
 Description: Resolve abstract dependencies into concrete ones
-Filename: pool/main/python-resolvelib_1.2.1-1+ocean1_all.deb
-Size: 15032
-MD5sum: b50b68bd079045ea8e234816d18372a9
-SHA1: 99b9ba9e68070d48d17b6f73d20064ceb8476aa7
-SHA256: 94097295d39c0ae64f4bab253b9411bcdeca9e83b98ebfa307719fba1a9054ca
+Filename: pool/main/python-resolvelib_1.2.1-1+ocean2_all.deb
+Size: 15028
+MD5sum: 6ce52cd67539db51b48247c601f72059
+SHA1: ff367242a7f7928434b19621277e603ba0c64f78
+SHA256: 6f7638554a5829783c88166e25ef738078abaadf44a7bf697863b7ceee7d41ee
 
 Package: python-retrying
-Version: 1.4.2-1+ocean1
+Version: 1.4.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/retrying/
 Description: Retrying
-Filename: pool/main/python-retrying_1.4.2-1+ocean1_all.deb
+Filename: pool/main/python-retrying_1.4.2-1+ocean2_all.deb
 Size: 10236
-MD5sum: 8f5c5ea148340be9cd25e6573d3464f5
-SHA1: 08d5df878ef14ca99e720c8f5f4b78ecdee41353
-SHA256: ab405bc599072ada05693c860b3f603db68f0d70efb7690c977ab1640af5a357
+MD5sum: 2402ee482677df550c49807a9f92ae73
+SHA1: 2edf60839ff31ac76adbb8f1c23445cede3c93e7
+SHA256: 99938590614e42879982b45b44a26b8b297ea64ad7bb8d04cd1f75193225782f
 
 Package: python-rich
-Version: 15.0.0-1+ocean1
+Version: 15.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-markdown-it-py (= 4.2.0-1+ocean1), python-pygments (= 2.21.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-markdown-it-py (= 4.2.0-1+ocean2), python-pygments (= 2.21.0-1+ocean2)
 Homepage: https://pypi.org/project/rich/
 Description: Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal
-Filename: pool/main/python-rich_15.0.0-1+ocean1_all.deb
-Size: 174356
-MD5sum: 7c3d505d1a9b98da26bab849e00732fd
-SHA1: 011860194b3592356e35265e5d0d890555911c84
-SHA256: 5be8317b4dff71d8a221dcb3be1228fd99300ba074a88cc0779214a1b2ff0d60
+Filename: pool/main/python-rich_15.0.0-1+ocean2_all.deb
+Size: 174344
+MD5sum: 439fb41091e09e3c0e4ed53ac55a6229
+SHA1: f35612c619606d60ce9ff86e2de4f5d643d38237
+SHA256: 8947dff5041150c91b993e5f2bf0ee260ac2e5c5248ef49cae9b7b1e48391b29
 
 Package: python-rsa
-Version: 4.9.1-1+ocean1
+Version: 4.9.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-pyasn1 (= 0.6.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-pyasn1 (= 0.6.4-1+ocean2)
 Homepage: https://pypi.org/project/rsa/
 Description: Pure-Python RSA implementation
-Filename: pool/main/python-rsa_4.9.1-1+ocean1_all.deb
-Size: 23744
-MD5sum: f039a100c92aaffdfd5f27337cd445f2
-SHA1: 6a5002492fa1d36dbb8ebce46daac6cf54043ddc
-SHA256: c3cfa016486ce2f6a27add71069cc31f7178c33f37d63544055bb5bb6d7ad678
+Filename: pool/main/python-rsa_4.9.1-1+ocean2_all.deb
+Size: 23736
+MD5sum: 9050b3c2ff586101c32971c026d8a249
+SHA1: a9796c0ab612919b87f4bbb0b66d7f0ee4a7ac67
+SHA256: 88e187464a624f393ed3e005aabada1a425f24332accb6083548201ea364ba95
 
 Package: python-schedule
-Version: 1.2.2-1+ocean1
+Version: 1.2.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/schedule/
 Description: Job scheduling for humans.
-Filename: pool/main/python-schedule_1.2.2-1+ocean1_all.deb
+Filename: pool/main/python-schedule_1.2.2-1+ocean2_all.deb
 Size: 11636
-MD5sum: d3f7aa12ee6a65336b09e3ce23d83075
-SHA1: ab787fb635ab1e5641f4c4c36be607f461ce8793
-SHA256: e1dc72037d2c24e76bdc10dc61d2b624ba6aa0c7b9ef9f0b1476d73464eae5b4
+MD5sum: 9a0670b16e4ca987f3d059b599b41adb
+SHA1: 559fd43ba8da12664253765fa11c7fb4ec593db1
+SHA256: 3a6f226ee2bb78b29a22f2e82253db5f27e8bcbabfe708d02e81c317dee5cda9
 
 Package: python-semantic-version
-Version: 2.10.0-1+ocean1
+Version: 2.10.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/semantic-version/
 Description: A library implementing the 'SemVer' scheme.
-Filename: pool/main/python-semantic-version_2.10.0-1+ocean1_all.deb
+Filename: pool/main/python-semantic-version_2.10.0-1+ocean2_all.deb
 Size: 14112
-MD5sum: 0f2478e1bc1cea04336ada7b7a83d655
-SHA1: c3ff20718250ebbceba0c4a86323731a0523d901
-SHA256: 5166ef7189c6b5b58b22129d982865ecd19e971014ac5802f6522f19f9274c8a
+MD5sum: 70ba904d998dea7b6df03c804886dbd0
+SHA1: 80677afec9519bab5fec0c69ee5de905d73acbdb
+SHA256: 3e7a2dfaaf66c829b898b1fac60890d1d54ef9c3c57db6a839c56250d1654a2c
 
 Package: python-semver
-Version: 3.1.0-1+ocean1
+Version: 3.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/semver/
 Description: Python helper for Semantic Versioning (https://semver.org)
-Filename: pool/main/python-semver_3.1.0-1+ocean1_all.deb
-Size: 15584
-MD5sum: 7cc53743a69679eb680712542701ca07
-SHA1: 41213d1f916e613627aa3ae06e4225f9367f1859
-SHA256: 2e04c586bae8de3f2605496e95362626aaafed0b1c0512291e1f08d9a39b5841
+Filename: pool/main/python-semver_3.1.0-1+ocean2_all.deb
+Size: 15568
+MD5sum: dcc20f581deed5fb466faaf9fe67401e
+SHA1: 72f4da5158c34a8776659b012c3a3bef061fbd3a
+SHA256: 00b8bad67b6e82b17c0b4e73ed4fd3f33ee8f3aaab25b5d4a369cd84421b9874
 
 Package: python-send2trash
-Version: 2.1.0-1+ocean1
+Version: 2.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/send2trash/
 Description: Send file to trash natively under Mac OS X, Windows and Linux
-Filename: pool/main/python-send2trash_2.1.0-1+ocean1_all.deb
-Size: 12568
-MD5sum: fdf3274702d72ab49b5f3b3e22d85620
-SHA1: 03b9bb40c970045950819ac29554ea463c669b78
-SHA256: 89df45bacb6fa90e7f791ecd3bd5e646ee1c4ce64785b7909f05e4d86e861924
+Filename: pool/main/python-send2trash_2.1.0-1+ocean2_all.deb
+Size: 12564
+MD5sum: a62162592788c7cc0041e2da7c35c4bb
+SHA1: 2cca77b03f16324351f303338f3c6d2727287389
+SHA256: c02dd50bde62cd6ec42db6d924c5a9ea23b8c19071b0a11453ba21f09bb8cf8f
 
 Package: python-setuptools
-Version: 84.0.0-1+ocean1
+Version: 84.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/setuptools/
 Description: Most extensible Python build backend with support for C/C++ extension modules
-Filename: pool/main/python-setuptools_84.0.0-1+ocean1_all.deb
-Size: 492436
-MD5sum: f82394b9914500fd879669df1ddde4b9
-SHA1: f997cbd826feac86842f78d96e44fea3b11ee70e
-SHA256: 0cc2b96244135e7608de5fc6d7e0a501e8204e9ecd50f90e4c4b303783109c0f
+Filename: pool/main/python-setuptools_84.0.0-1+ocean2_all.deb
+Size: 492480
+MD5sum: 88efaf2a40736883fa22f4a2b4979658
+SHA1: e28a69db5705491a889427c1d0b97a8a262aadc5
+SHA256: 53218711388e4e2fb8ed644b39761c259c2b9adbc53bc8ffa68e89bb34f16b8e
 
 Package: python-setuptools-scm
-Version: 10.3.4-1+ocean1
+Version: 10.3.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-packaging (= 26.3-1+ocean1), python-setuptools (= 84.0.0-1+ocean1), python-vcs-versioning (= 2.5.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-packaging (= 26.3-1+ocean2), python-setuptools (= 84.0.0-1+ocean2), python-vcs-versioning (= 2.5.0-1+ocean2)
 Homepage: https://pypi.org/project/setuptools-scm/
 Description: the blessed package to manage your versions by scm tags
-Filename: pool/main/python-setuptools-scm_10.3.4-1+ocean1_all.deb
+Filename: pool/main/python-setuptools-scm_10.3.4-1+ocean2_all.deb
 Size: 23024
-MD5sum: 5c91a328c225eb06d55ca79ff2fe7c8d
-SHA1: 5f771be61ec07f4e41bd0d2b2f9aca5baba8c372
-SHA256: 13656b34d3963437459309fbc37566b22db23951361205c9b32f31faaaa0e58e
+MD5sum: c904e5d0ac8580fae4479e71406e7e18
+SHA1: 4265406c340718c3fbefe30cd0f0aa81344ca3c7
+SHA256: a21339e954baa7467d9a56a9c51a5bed50d9fbba98058192380b4dd1106ae690
 
 Package: python-shellingham
-Version: 1.5.4-1+ocean1
+Version: 1.5.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/shellingham/
 Description: Tool to Detect Surrounding Shell
-Filename: pool/main/python-shellingham_1.5.4-1+ocean1_all.deb
+Filename: pool/main/python-shellingham_1.5.4-1+ocean2_all.deb
 Size: 8316
-MD5sum: 503dc0773f43adb91fae2911100da9bb
-SHA1: e29e9d8f22b77a33fa4d5c243e4f4b056980ee99
-SHA256: e00426c76352319dcb501c16d88b1019a16da5899f7dc731f727192d631abcea
+MD5sum: a17d1f6ff8753f0bfd2a09831beb5d61
+SHA1: f4584e7324b85afd7d2e4713ca50bb7f58b49c20
+SHA256: 90e5c6d65abb5eae2aaa6a83512254f6ea468bb71c52f8c63ae87c59d7eac9c0
 
 Package: python-six
-Version: 1.17.0-1+ocean1
+Version: 1.17.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/six/
 Description: Python 2 and 3 compatibility utilities
-Filename: pool/main/python-six_1.17.0-1+ocean1_all.deb
-Size: 10496
-MD5sum: 1efc64ff38c36b00d27bba43fa20366d
-SHA1: 95930c25eea19ebc35e760c1b1b16393f24d8d29
-SHA256: e3f34e291408c475364a9dd29b302cda62c11a72ccd73a3cd50b13c0abdbf8c9
+Filename: pool/main/python-six_1.17.0-1+ocean2_all.deb
+Size: 10492
+MD5sum: 310c86db3f43e7034b90ee8ecb71e6ac
+SHA1: 3e181df6bf2410b0ba388b9601d8fecce7b2bd43
+SHA256: cbed2cedc6df0231f578342b1ca9b3e59e2348c8884d27a568d562037ae64667
 
 Package: python-sniffio
-Version: 1.3.1-1+ocean1
+Version: 1.3.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/sniffio/
 Description: Sniff out which async library your code is running under
-Filename: pool/main/python-sniffio_1.3.1-1+ocean1_all.deb
+Filename: pool/main/python-sniffio_1.3.1-1+ocean2_all.deb
 Size: 9076
-MD5sum: 1f400c7269cd00a1d6351fa830514a0a
-SHA1: ac14fc690137907280a1bab8fe7692a6378c8b43
-SHA256: 881448fe7845893f9fe6d657ae3e4587251080ea041ba2601ba51b53e771ebfc
+MD5sum: 44af222716575978712fdbf273ef6d90
+SHA1: cab1df7ff9be6af00d3cd45501dbb7eb2bd2383c
+SHA256: 9b5fa9c126f5f103aef9a96ba3ea53d33f4cbd9fe060d4e4c988ca3f7b35a813
 
 Package: python-socksio
-Version: 1.0.0-1+ocean1
+Version: 1.0.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/socksio/
 Description: Sans-I/O implementation of SOCKS4, SOCKS4A, and SOCKS5.
-Filename: pool/main/python-socksio_1.0.0-1+ocean1_all.deb
-Size: 10424
-MD5sum: 1d3d43b84b10fd6cc9eb40aba16ff514
-SHA1: 38ca839777d466c2e55ba16b436463ab87da2edc
-SHA256: be1ca0ac9c79f7166e7ad964a3d2ce7961ff262faf044d1da36f82d6d3cec381
+Filename: pool/main/python-socksio_1.0.0-1+ocean2_all.deb
+Size: 10420
+MD5sum: 0f36faba5ca6cd663c0377b8c2c737b9
+SHA1: 1bade9090186854524c565debf470987f9061a6f
+SHA256: e4c91a0dc867b7b948587429914e2aec7c6689e98060217fb34eaba552eb79bb
 
 Package: python-sortedcontainers
-Version: 2.4.0-1+ocean1
+Version: 2.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/sortedcontainers/
 Description: Sorted Containers -- Sorted List, Sorted Dict, Sorted Set
-Filename: pool/main/python-sortedcontainers_2.4.0-1+ocean1_all.deb
+Filename: pool/main/python-sortedcontainers_2.4.0-1+ocean2_all.deb
 Size: 22396
-MD5sum: 1cb048eaf48c735e592f4bd904d4ecd1
-SHA1: acdebcaf612effa9f424f53d0f0ee71acebb6ee0
-SHA256: 28149d18a63993669fecc024dbfbc09f9e093e37db68745b9878178a588c391d
+MD5sum: 126e18bf2136b4ee2609dc520f07e993
+SHA1: c38ea50a468881f0fc7bb3c9db684ea154207008
+SHA256: 04eb3875a5212e6abba767eb877652c2161495b86f4ca13505f3422c22c9d8e9
 
 Package: python-soupsieve
-Version: 2.10-1+ocean1
+Version: 2.10-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/soupsieve/
 Description: A modern CSS selector implementation for Beautiful Soup.
-Filename: pool/main/python-soupsieve_2.10-1+ocean1_all.deb
-Size: 31840
-MD5sum: e501bdcb4ac57172b9baf156cce9b913
-SHA1: 1b698d86a966ec69d60d8969e09e87088430be68
-SHA256: d1a9ae8f3834019d4904f95f260fe844e9dc90141ee58f0324bdfb765ec9d74c
+Filename: pool/main/python-soupsieve_2.10-1+ocean2_all.deb
+Size: 31844
+MD5sum: e64738da03cf4692e7177c942401d8a0
+SHA1: be4cce3061f39b0799413bf9f4054fc7c5426df5
+SHA256: 69fe6cd8f713791ad5fd25c76c75affe1461f7fd213a2bdf8ccee0d555721027
 
 Package: python-sse-starlette
-Version: 3.5.0-1+ocean1
+Version: 3.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-anyio (= 4.15.1-1+ocean1), python-starlette (= 1.7.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-anyio (= 4.15.1-1+ocean2), python-starlette (= 1.7.0-1+ocean2)
 Homepage: https://pypi.org/project/sse-starlette/
 Description: SSE plugin for Starlette
-Filename: pool/main/python-sse-starlette_3.5.0-1+ocean1_all.deb
-Size: 15544
-MD5sum: c836dd92cadccbd9fdbc0aba2e0de526
-SHA1: e8a0adc7b0ab7ad27f470fba39ab5be07c748c55
-SHA256: 7069c0d6d2820e169964971f6b22c15d930acd50c833c24a1639e66e50fc4220
+Filename: pool/main/python-sse-starlette_3.5.0-1+ocean2_all.deb
+Size: 15552
+MD5sum: 0d72eb4e99f85b57cdb14886839bde0f
+SHA1: 0a0889af5370b183794b809a660256fddc4bde3c
+SHA256: cde2a87ed3626308353a2ffee10b0e6badce0efef9b211251f11cfaac043cf83
 
 Package: python-starlette
-Version: 1.7.0-1+ocean1
+Version: 1.7.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-anyio (= 4.15.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-anyio (= 4.15.1-1+ocean2)
 Homepage: https://pypi.org/project/starlette/
 Description: The little ASGI library that shines.
-Filename: pool/main/python-starlette_1.7.0-1+ocean1_all.deb
-Size: 53800
-MD5sum: a2632214ece7333ec4fedf6f4b088129
-SHA1: 00f172421aed6558d291059efb531d72a5568985
-SHA256: 825ead09fbb21d1ead09146024ff5b583fbc178f4ca9b999271a37d74ba97c1a
+Filename: pool/main/python-starlette_1.7.0-1+ocean2_all.deb
+Size: 53792
+MD5sum: 71c5550846fcae1cbabbfbe8ea501757
+SHA1: c06b8441515d2dc9ac4dae7d424d6d123e1d6658
+SHA256: b24a111c7d7282c7b4aaa435e0a6889dd447d0022df2ed1e018d5a1adc9b51a3
 
 Package: python-static
 Architecture: aarch64
@@ -82823,49 +82858,49 @@ SHA1: f8753bbbaffd91f3261ad1ac2faa4072cfae219e
 SHA256: 5c0db196253fe143eabe7eda52a6c18d41cbf9f79a7c827d35145e8a6d63b5c4
 
 Package: python-structlog
-Version: 26.1.0-1+ocean1
+Version: 26.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/structlog/
 Description: Structured Logging for Python
-Filename: pool/main/python-structlog_26.1.0-1+ocean1_all.deb
-Size: 52360
-MD5sum: 22537c970766efda040f092927454fb7
-SHA1: d75af57d59a6312ddc89ba88511d1de5889d4d36
-SHA256: 431e7c7a88c0d2295f8f1963358b01e51e2fe96db6ecab42e2861aa8a5fb058f
+Filename: pool/main/python-structlog_26.1.0-1+ocean2_all.deb
+Size: 52344
+MD5sum: 1a02884adea64c09968e23aa3f4a3fb3
+SHA1: 194aeb155edbea371512ceefc088b7f8f7b26322
+SHA256: c0926cc057694f5aa34799a0ed572bc41a2584461ca628e8f4dbdb9551293ec8
 
 Package: python-tenacity
-Version: 9.1.4-1+ocean1
+Version: 9.1.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/tenacity/
 Description: Retry code until it succeeds
-Filename: pool/main/python-tenacity_9.1.4-1+ocean1_all.deb
-Size: 18584
-MD5sum: b1877f14f43146cd1793763cf2056199
-SHA1: 51e57a345298afc65276040060ca99d1b7152b7f
-SHA256: bc666fb222159b4a7f6bfbc3e0d920d817e0323ec08efc23b8f535f3fb9718ec
+Filename: pool/main/python-tenacity_9.1.4-1+ocean2_all.deb
+Size: 18600
+MD5sum: 4e77b96a7ff09ad050ce858318c4de6e
+SHA1: b3c5cbd3c0153d4f196aa17cae07355e68ff2ad8
+SHA256: 9598b00f8dd83842bdccd0a9db4656cc76ef5f837d19568a0d363a76a12f79aa
 
 Package: python-text-unidecode
-Version: 1.3-1+ocean1
+Version: 1.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/text-unidecode/
 Description: The most basic Text::Unidecode port
-Filename: pool/main/python-text-unidecode_1.3-1+ocean1_all.deb
-Size: 55436
-MD5sum: 6923df66ca897985ff2576994055c528
-SHA1: f5d12ec5bf10a95fdee4520d1ec303c1ffdb9e25
-SHA256: f541010a1e675b2650c97bacf40542cbd229858bb5e6a123c551b768c31fb917
+Filename: pool/main/python-text-unidecode_1.3-1+ocean2_all.deb
+Size: 55336
+MD5sum: 8c02aa07aec808bff8d8aee801d36029
+SHA1: 9f97093014214734370af5bcd12c0082b62fc77b
+SHA256: a522a7474d8c0d1c36468d7aed5d45063c27eacc6417e5dc312939edf3c12807
 
 Package: python-tkinter
 Architecture: aarch64
@@ -82884,379 +82919,379 @@ SHA1: 60cc5ac8fef49c9e8b2271ba7eb92bce29d61d6e
 SHA256: 990912e00fec3be9c3343790ff555ac9109c3914f3b6e8ff5b251f12dfe1b0d9
 
 Package: python-toml
-Version: 0.10.2-1+ocean1
+Version: 0.10.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/toml/
 Description: Python Library for Tom's Obvious, Minimal Language
-Filename: pool/main/python-toml_0.10.2-1+ocean1_all.deb
+Filename: pool/main/python-toml_0.10.2-1+ocean2_all.deb
 Size: 14856
-MD5sum: a14a570c6591ece31412d644fef84953
-SHA1: bbe5bc81af641f64b8894fe8dca6e98090eddb70
-SHA256: 73a6a075063b8b1a24d107489f57bbd46e4c68602ed2057a55bde9794a220cc4
+MD5sum: e9128afd6791643685414e5f793e01f6
+SHA1: e8edd12558b156a6e58f7dd3099b40cb46990fe0
+SHA256: 89a6185606d07d08ba9ddc4156799b2e7ce44218013437aa9e38fc0abb9b7e37
 
 Package: python-tomli
-Version: 2.4.1-1+ocean1
+Version: 2.4.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/tomli/
 Description: A lil' TOML parser
-Filename: pool/main/python-tomli_2.4.1-1+ocean1_all.deb
-Size: 13408
-MD5sum: 38119d035ed368842c90ce5bec9e85a8
-SHA1: fd37e71b733aae675b7f2f05fb4dd2768809f8a9
-SHA256: 6bb5046d12d95856dcf9fc66c8f814a3df377ca6269f8b79a5ebfb85db094ad1
+Filename: pool/main/python-tomli_2.4.1-1+ocean2_all.deb
+Size: 13404
+MD5sum: cc99f68e0a326af264fbb2b8a91cd214
+SHA1: b0772959b15d28b67e25d156871d6dc220e37f86
+SHA256: 96c10c1268896cb3ed04243f2ec35ad8915cf1daa99012e603dc8b2d8ee0c823
 
 Package: python-tomli-w
-Version: 1.2.0-1+ocean1
+Version: 1.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/tomli-w/
 Description: A lil' TOML writer
-Filename: pool/main/python-tomli-w_1.2.0-1+ocean1_all.deb
+Filename: pool/main/python-tomli-w_1.2.0-1+ocean2_all.deb
 Size: 6860
-MD5sum: 3ef32be8a8c3f69bd0a9615a9acb3ea6
-SHA1: 881fd0c0a58df3f3a62101542db7c264a6c26acf
-SHA256: 5bf4df317109722e82d72c99394950e6599c6ffe5c7b82527ee7459e18fed361
+MD5sum: d44eeeee485500989b83e517eb885f2a
+SHA1: 60234cea123030ffc2a93fa1301e320b2937346c
+SHA256: 4fb3431786084aa189c04258104faf262b48c3025110539771f1bbf13d0dccba
 
 Package: python-tomlkit
-Version: 0.15.1-1+ocean1
+Version: 0.15.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/tomlkit/
 Description: Style preserving TOML library
-Filename: pool/main/python-tomlkit_0.15.1-1+ocean1_all.deb
-Size: 40092
-MD5sum: 9d29a3ee293a30dfedfdae10ea805486
-SHA1: aaeb29d7bdc0f671b445820861749e44adf28322
-SHA256: f7b1ce3a11b483af1ba7473f6f8eab96111f46edc82fba62b9aacdd424bcd6b0
+Filename: pool/main/python-tomlkit_0.15.1-1+ocean2_all.deb
+Size: 40068
+MD5sum: f37ad54ba75c7a33b4861479387fb8d0
+SHA1: c2213bc703a0599914b43ff4257e37fc4b74b9cc
+SHA256: e0cf0faae37368d9dc7aaa28eb41a4ae927ea18ab7d9796a0a8f0a55121c7a1d
 
 Package: python-toolz
-Version: 1.1.0-1+ocean1
+Version: 1.1.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/toolz/
 Description: List processing tools and functional utilities
-Filename: pool/main/python-toolz_1.1.0-1+ocean1_all.deb
-Size: 44560
-MD5sum: 2c281b23fe8fe3ac2192a05caf007fe6
-SHA1: a0391df72eaae797bd6d9100fe1e1345a2727af9
-SHA256: fa54d4a07796f7718bc9245f0f0ae9056774f3db42344efa0a5a133018db96e9
+Filename: pool/main/python-toolz_1.1.0-1+ocean2_all.deb
+Size: 44536
+MD5sum: 04b50e02ff9ca458f7e17fc854be5236
+SHA1: a2070fc96ff78bf8866e77082f9954231ef62bc9
+SHA256: 898ab9458fc7b5aa02f79b3de0527f48ce2ba90106cb9a429a569292d2a7ae24
 
 Package: python-trio
-Version: 0.34.0-1+ocean1
+Version: 0.34.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-attrs (= 26.1.0-1+ocean1), python-idna (= 3.20-1+ocean1), python-outcome (= 1.3.0.post0-1+ocean1), python-sniffio (= 1.3.1-1+ocean1), python-sortedcontainers (= 2.4.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-attrs (= 26.1.0-1+ocean2), python-idna (= 3.20-1+ocean2), python-outcome (= 1.3.0.post0-1+ocean2), python-sniffio (= 1.3.1-1+ocean2), python-sortedcontainers (= 2.4.0-1+ocean2)
 Homepage: https://pypi.org/project/trio/
 Description: A friendly Python library for async concurrency and I/O
-Filename: pool/main/python-trio_0.34.0-1+ocean1_all.deb
-Size: 338712
-MD5sum: cb4d5c7398151a00b30ea81796b08c0f
-SHA1: faee0cceaa3297d55e100028ae83e37aca681876
-SHA256: c64c80aea9e20c01b8c4d9869aae2379d3d3931eda904f4e74752ca2ab4b0b0b
+Filename: pool/main/python-trio_0.34.0-1+ocean2_all.deb
+Size: 338660
+MD5sum: ae5d515f54b52507d58bb356a109ac82
+SHA1: b041ae3b0be875bd2bc7e664b3acac7f687acae5
+SHA256: 74dfe71dfdc46da2d0d5170cfe9a2871b582a4707738f1b669ca20664427b650
 
 Package: python-trove-classifiers
-Version: 2026.9.21.13-1+ocean1
+Version: 2026.9.21.13-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/trove-classifiers/
 Description: Canonical source for classifiers on PyPI (pypi.org).
-Filename: pool/main/python-trove-classifiers_2026.9.21.13-1+ocean1_all.deb
-Size: 12732
-MD5sum: d8dcf4fb6920816c582925440947c672
-SHA1: efaf9a75c0e930064cbf13809b5b414286274c0d
-SHA256: 632ed1c8a1c92cf4777e11e425aa573d1294df3cb09d7e7e4740690de9384c14
+Filename: pool/main/python-trove-classifiers_2026.9.21.13-1+ocean2_all.deb
+Size: 12724
+MD5sum: 25a259c7c45778997f6afe531d4cad97
+SHA1: c33f110b327ae88053f9ca67e2511e8e130b7f08
+SHA256: 54b9013fe28604e01d914d2e333e154138117302fbea3072c19d9e2ea650f6ae
 
 Package: python-typer
-Version: 0.27.2-1+ocean1
+Version: 0.27.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-annotated-doc (= 0.0.5-1+ocean1), python-rich (= 15.0.0-1+ocean1), python-shellingham (= 1.5.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-annotated-doc (= 0.0.5-1+ocean2), python-rich (= 15.0.0-1+ocean2), python-shellingham (= 1.5.4-1+ocean2)
 Homepage: https://pypi.org/project/typer/
 Description: Typer, build great CLIs. Easy to code. Based on Python type hints.
-Filename: pool/main/python-typer_0.27.2-1+ocean1_all.deb
-Size: 90052
-MD5sum: 060bda31856580cae462d0249e86e031
-SHA1: edd8da512ae04dc083d242e451eeb42f33111a25
-SHA256: 6704bc4e130fcfbdd11dc5426fce148a6f1b9331408645317e0b0cf7af4ebf56
+Filename: pool/main/python-typer_0.27.2-1+ocean2_all.deb
+Size: 90032
+MD5sum: 873163889b9d4716a49cb2f5d8a645d9
+SHA1: 4b49be109c89d8ef2275162acf3d1d1f50094e36
+SHA256: a82f717ced9b3fca2a108777cc67189e6e486cd1420ac9ff0f9f4a1d95e359e3
 
 Package: python-typing-extensions
-Version: 4.16.0-1+ocean1
+Version: 4.16.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/typing-extensions/
 Description: Backported and Experimental Type Hints for Python 3.9+
-Filename: pool/main/python-typing-extensions_4.16.0-1+ocean1_all.deb
+Filename: pool/main/python-typing-extensions_4.16.0-1+ocean2_all.deb
 Size: 40176
-MD5sum: a195da3096bd5b52ef42daa0dde2e563
-SHA1: e768e6e39de689b759f980ded244fbc608b0ec72
-SHA256: 5ff0a5a5184ccc927ef10951dd64e2317d81dd9ec986aa59f7d686769e3d31db
+MD5sum: 8925e6416a6fc4478bf776a1b8f5c304
+SHA1: a8a6578b8267eb5c4e3487905ba081e97c7027fd
+SHA256: 857f642f3ebe0df44e0d7ea7893ab6cdce134d0e6e2da94411b52d944581bfde
 
 Package: python-typing-inspection
-Version: 0.4.4-1+ocean1
+Version: 0.4.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-typing-extensions (= 4.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-typing-extensions (= 4.16.0-1+ocean2)
 Homepage: https://pypi.org/project/typing-inspection/
 Description: Runtime typing introspection tools
-Filename: pool/main/python-typing-inspection_0.4.4-1+ocean1_all.deb
+Filename: pool/main/python-typing-inspection_0.4.4-1+ocean2_all.deb
 Size: 12608
-MD5sum: d51b46120a79a27f718bc02309442dee
-SHA1: f70305b346a3b40933587584c7041c331e1fa409
-SHA256: dd5f9e7e74dd0d9eb0cd64c15ab17da55e262db524001d57cef8c59f9f21ed5c
+MD5sum: 4e9e30b8e85ae36d1ea857025e744213
+SHA1: 4323f5c67df7a4f70ded9a40e9ac716f8218f6ad
+SHA256: 3baf21cc281f54eacc7e6082839c5fa6dd25d36eae1afcf8a656540483417565
 
 Package: python-tzdata
-Version: 2026.5-1+ocean1
+Version: 2026.5-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/tzdata/
 Description: Provider of IANA time zone data
-Filename: pool/main/python-tzdata_2026.5-1+ocean1_all.deb
-Size: 104708
-MD5sum: eba8ca648f9e55fcdbcb2a251c3b1e06
-SHA1: 119c3852fefdea6f2169c61073ae12e24b4a41c0
-SHA256: 5401060c7d8dcb46fceaa6f1e7fe030bbd49651ced2a28bacf5b4c980cc7361c
+Filename: pool/main/python-tzdata_2026.5-1+ocean2_all.deb
+Size: 104604
+MD5sum: 71a4a758b2aff7c6e7c0d2c79f23114e
+SHA1: cdbedb96dc37b9024c3ddef85eecdab478874940
+SHA256: 154ba1123b16bc8dc350d1cd03168a81194a4b3cd58c6a74b2dab34134a3582c
 
 Package: python-unidecode
-Version: 1.4.0-1+ocean1
+Version: 1.4.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/unidecode/
 Description: ASCII transliterations of Unicode text
-Filename: pool/main/python-unidecode_1.4.0-1+ocean1_all.deb
-Size: 118864
-MD5sum: 14319ce33ad378b99b56428994fb766a
-SHA1: 1d5c0b380f9bccd3d4813afd24dc1b48ec938016
-SHA256: 983203bf79bcd03fd308f8ae4997fd8a9f306119e2a256392ddee64a94429300
+Filename: pool/main/python-unidecode_1.4.0-1+ocean2_all.deb
+Size: 119164
+MD5sum: 04144a9e85962f4963d20d4ae9eb7c7d
+SHA1: 268d382d35bd1b3026fbd065ecc3836172ed751b
+SHA256: eb8bfb107da7f60713027e50286e390d64b933ac96b837692b872355aac87851
 
 Package: python-uritemplate
-Version: 4.2.0-1+ocean1
+Version: 4.2.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/uritemplate/
 Description: Implementation of RFC 6570 URI Templates
-Filename: pool/main/python-uritemplate_4.2.0-1+ocean1_all.deb
-Size: 9816
-MD5sum: 6274543ddb1f4e7ba3a75f77e97b6704
-SHA1: 6ea2964071e7f0ca47f83673a29518b11c50dfe9
-SHA256: 90aab8d3b37f4333eac8d939e70c50f844beccf9b71a7d8f40871e5fa4494dfd
+Filename: pool/main/python-uritemplate_4.2.0-1+ocean2_all.deb
+Size: 9812
+MD5sum: 17f991d0e32dfec98544746a9059e161
+SHA1: a7138004f4ffc382759e28cb119ed6444738c879
+SHA256: 0312f0a49e5f50bcf80ad60bbc91f5b8afad2e0f18affa4f0d95da5a2b0f7395
 
 Package: python-urllib3
-Version: 2.8.0-1+ocean1
+Version: 2.8.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/urllib3/
 Description: HTTP library with thread-safe connection pooling, file post, and more.
-Filename: pool/main/python-urllib3_2.8.0-1+ocean1_all.deb
-Size: 95820
-MD5sum: 153dea7e2c7aa52aebffc376d43d66b2
-SHA1: 8c0e2bf2c05af28d1d1d7c1198990e6a08805432
-SHA256: 8ec9e101afc2e3cf9beb2630104791fd412bb0088b6a1fffff298a903e201312
+Filename: pool/main/python-urllib3_2.8.0-1+ocean2_all.deb
+Size: 95824
+MD5sum: 950759edc459e988cf090fe82b1fafdc
+SHA1: f22c2dff6924e0f97319e67fb806dec6a7948bdf
+SHA256: 879913a937d5c96d2a7ae15951bf3a03f5998d34047da1ba0fe9570994987044
 
 Package: python-uvicorn
-Version: 0.54.0-1+ocean1
+Version: 0.54.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-click (= 8.5.0-1+ocean1), python-h11 (= 0.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-click (= 8.5.0-1+ocean2), python-h11 (= 0.16.0-1+ocean2)
 Homepage: https://pypi.org/project/uvicorn/
 Description: The lightning-fast ASGI server.
-Filename: pool/main/python-uvicorn_0.54.0-1+ocean1_all.deb
-Size: 49532
-MD5sum: e0b2e2a4f3e9a4df8ed091f5284f2422
-SHA1: 6c471a56b1d9f2bb8999b2d577bb3efba79dbf22
-SHA256: f59171722e6030ed1955d4d24ee6741a11102f52ceb495e6033b22e98386e4f4
+Filename: pool/main/python-uvicorn_0.54.0-1+ocean2_all.deb
+Size: 49524
+MD5sum: fd436021546f94f1c93b9f1a26302e81
+SHA1: 39ce153f5f54f20c37bdc0a8298411d724e85e1c
+SHA256: 2ef1ec45937e0085e45449117c8b3672b71d1d94b2c7757fb04ffa37312b2638
 
 Package: python-vcs-versioning
-Version: 2.5.0-1+ocean1
+Version: 2.5.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-packaging (= 26.3-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-packaging (= 26.3-1+ocean2)
 Homepage: https://pypi.org/project/vcs-versioning/
 Description: the blessed package to manage your versions by vcs metadata
-Filename: pool/main/python-vcs-versioning_2.5.0-1+ocean1_all.deb
-Size: 79660
-MD5sum: 9341f12c30e9ebe51ebe7a08e108271f
-SHA1: a1fa8b5e3b6e483c76b7ecc9e260978db27ae1eb
-SHA256: 9dd837ec76f87bc8997755cf927f3db2f3e3317af71f04d7d8c7b1284f8919c3
+Filename: pool/main/python-vcs-versioning_2.5.0-1+ocean2_all.deb
+Size: 79688
+MD5sum: af3732f770ce92f0bf4937588fb7a9e0
+SHA1: 62c9fa7d15931f51f985b2b39db67f2c4f99ba9c
+SHA256: b9048a529a7cf2f317ec7c0f7f72dee201c8eeec3028806be67a17e8ae4f292a
 
 Package: python-virtualenv
-Version: 21.14.5-1+ocean1
+Version: 21.14.5-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-distlib (= 0.4.3-1+ocean1), python-filelock (= 4.0.10-1+ocean1), python-packaging (= 26.3-1+ocean1), python-platformdirs (= 4.12.3-1+ocean1), python-python-discovery (= 1.6.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-distlib (= 0.4.3-1+ocean2), python-filelock (= 4.0.10-1+ocean2), python-packaging (= 26.3-1+ocean2), python-platformdirs (= 4.12.3-1+ocean2), python-python-discovery (= 1.6.1-1+ocean2)
 Homepage: https://pypi.org/project/virtualenv/
 Description: Virtual Python Environment builder
-Filename: pool/main/python-virtualenv_21.14.5-1+ocean1_all.deb
-Size: 3979788
-MD5sum: 1257bb7191c4835492af4a2f13d15821
-SHA1: 9da603b05be7befc05ca909285489aec90a7d0c1
-SHA256: 3b891d4a7de60c89248eb04018d3f60f6098a4f4d0cb6b70e9e16719a408e9e2
+Filename: pool/main/python-virtualenv_21.14.5-1+ocean2_all.deb
+Size: 3979636
+MD5sum: 44e308c5d7fcd4235e10523e61bda731
+SHA1: dba468880128b930695415f60c4ee8999aad445e
+SHA256: 764c719eb38e03cbc82f883f1c32964d71cb91a71a3281a32227274a698bb743
 
 Package: python-waitress
-Version: 3.0.2-1+ocean1
+Version: 3.0.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/waitress/
 Description: Waitress WSGI server
-Filename: pool/main/python-waitress_3.0.2-1+ocean1_all.deb
-Size: 42084
-MD5sum: fb17e3a99469b8e9e8b96790fc88d6ea
-SHA1: d876dc4a2f21b9553283020dbd95df63fd5685ab
-SHA256: 5c9dbda784d2d96e6290646befa5b2f2fc8627ce73a1125a64bb239c38b612d4
+Filename: pool/main/python-waitress_3.0.2-1+ocean2_all.deb
+Size: 42088
+MD5sum: da591cb595613247c201471f30e11afd
+SHA1: f0a9d4eac824135aa6c956a3db56858452496541
+SHA256: 795d0842e6980c690102f8dc73ed6b0241ef7497859a0033351351b7e5a43482
 
 Package: python-wcmatch
-Version: 11.0.1-1+ocean1
+Version: 11.0.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-bracex (= 3.0.1-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-bracex (= 3.0.1-1+ocean2)
 Homepage: https://pypi.org/project/wcmatch/
 Description: Wildcard/glob file name matcher.
-Filename: pool/main/python-wcmatch_11.0.1-1+ocean1_all.deb
-Size: 34028
-MD5sum: 969daa888f79e3b163f46375bdd08b89
-SHA1: 4eb36b949fdfee2162fb1aa163bb138d1c5617fc
-SHA256: a1b094428ef222271eca7df1b89d5c8fce1993147dc3d9f8a600683559366f83
+Filename: pool/main/python-wcmatch_11.0.1-1+ocean2_all.deb
+Size: 34040
+MD5sum: 1684234457ca878fe13e42f4041b4f86
+SHA1: 66c3a8d1b41cec3b2438ec5d5ad5d48ffa19192f
+SHA256: 5429c163738e18f78a3a5bb67905cda4187fc9d84e33ad93b9b0af88b61263c9
 
 Package: python-wcwidth
-Version: 0.9.1-1+ocean1
+Version: 0.9.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/wcwidth/
 Description: Measures the displayed width of unicode strings in a terminal
-Filename: pool/main/python-wcwidth_0.9.1-1+ocean1_all.deb
-Size: 108824
-MD5sum: c53eb7915d083784fce6a0be4d24df29
-SHA1: 8afbe57a5cd9586c41d0618421724a357eca77a6
-SHA256: 6dce01a1d101e836642f0cf6776df6639d969369dbb58b4b0b16d42b535f9ac1
+Filename: pool/main/python-wcwidth_0.9.1-1+ocean2_all.deb
+Size: 109580
+MD5sum: 550699414e2748f60fc4edf773882428
+SHA1: 52e79f1c38a1f296de560a803d9c4c56ff0b08e7
+SHA256: 841ef4b1e08010c0b58e952c917dd143c1e6a3f2df1ab0c9425d7ed0391aa858
 
 Package: python-webencodings
-Version: 0.6.1-1+ocean1
+Version: 0.6.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/webencodings/
 Description: Character encoding aliases for legacy web content
-Filename: pool/main/python-webencodings_0.6.1-1+ocean1_all.deb
+Filename: pool/main/python-webencodings_0.6.1-1+ocean2_all.deb
 Size: 8200
-MD5sum: 12c42643dde64e1f3dbece6d70d2955a
-SHA1: 198abae97bd9b7470c2d178dbd1c993f77b213ab
-SHA256: 3c6878b9c4879b5e6f3f2c5e3c52467ee21bcfae0c2d8a81343fd1d5d0615f76
+MD5sum: a2561525e6bc598fc806477919ceadf9
+SHA1: e6baa8f5d3b26d778b3654f907cb6d278d6e54e0
+SHA256: c1b648265a6977bf8af9b143c16420a4cb35a164285b22c6b9cd2d05b493ac3c
 
 Package: python-websocket-client
-Version: 1.9.2-1+ocean1
+Version: 1.9.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/websocket-client/
 Description: WebSocket client for Python with low level API options
-Filename: pool/main/python-websocket-client_1.9.2-1+ocean1_all.deb
-Size: 61004
-MD5sum: 5ab6096f7860a86b5375d32833e3fe62
-SHA1: eac010fea41444972bf8ec203d279aadf8750059
-SHA256: b614264edfe967a9afc38e29993bb7fad90060bcd199d2d813c7dd6e0299ff21
+Filename: pool/main/python-websocket-client_1.9.2-1+ocean2_all.deb
+Size: 61020
+MD5sum: 255c3b8a540b14ed9fdfa098c3a52c10
+SHA1: 09faaec3685905629cfcb381b7bea5711b41f04e
+SHA256: 431b6478c089da5de17080eb1345ff4f5eb08487ee1bddbeba7afca33f57bc38
 
 Package: python-werkzeug
-Version: 3.1.9-1+ocean1
+Version: 3.1.9-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-markupsafe (= 3.0.4-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-markupsafe (= 3.0.4-1+ocean2)
 Homepage: https://pypi.org/project/werkzeug/
 Description: The comprehensive WSGI web application library.
-Filename: pool/main/python-werkzeug_3.1.9-1+ocean1_all.deb
-Size: 159804
-MD5sum: 6977f5d5496196f155aa8fbba1f4222a
-SHA1: 32e6d7888eb61ac73217fd36d409aca682b9c1ed
-SHA256: 0b85376738e7f03683db1b77f62b0081ad8fabc2d3e5110dce4e1382b2a6b102
+Filename: pool/main/python-werkzeug_3.1.9-1+ocean2_all.deb
+Size: 159824
+MD5sum: aaf12c4d7437efd00d66366269a3a483
+SHA1: 15d747233e86b64aa0403d40341ec2a0db418ef2
+SHA256: 7ddf98eda5545cdfe9ec11dd109cf8201b9f9074a38337e13570afc9c4a057f7
 
 Package: python-wheel
-Version: 0.48.0-1+ocean1
+Version: 0.48.0-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-packaging (= 26.3-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-packaging (= 26.3-1+ocean2)
 Homepage: https://pypi.org/project/wheel/
 Description: Command line tool for manipulating wheel files
-Filename: pool/main/python-wheel_0.48.0-1+ocean1_all.deb
-Size: 26264
-MD5sum: 6dab40e65f625f0a2a71604dea05b945
-SHA1: b21a67efb377675a63f0881f222234969406c260
-SHA256: 7c13f3c84ed25868dfa6ab83866789ae35474a7a27b60763a45b5a123a64c771
+Filename: pool/main/python-wheel_0.48.0-1+ocean2_all.deb
+Size: 26260
+MD5sum: c36f7c2c66b8e51607e6ebebb2857ed0
+SHA1: 0d92d21a26df9ddfedc61accd0debf3fb5a8c32d
+SHA256: 6641e3c449eb20b84f7d667debfb8b017abd6f801096a93d9d7f4c3a3b8d9db7
 
 Package: python-wsproto
-Version: 1.3.2-1+ocean1
+Version: 1.3.2-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1), python-h11 (= 0.16.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2), python-h11 (= 0.16.0-1+ocean2)
 Homepage: https://pypi.org/project/wsproto/
 Description: Pure-Python WebSocket protocol implementation
-Filename: pool/main/python-wsproto_1.3.2-1+ocean1_all.deb
-Size: 19680
-MD5sum: 9ca17422b975247a11ba6b89ecf010c5
-SHA1: 778c9faf57532243d1fb8bd0ef2d08a5741c02ce
-SHA256: 440bef6713448351b624ba397496aaab82954ed5a0b588c7ce3f17d2ae04dbde
+Filename: pool/main/python-wsproto_1.3.2-1+ocean2_all.deb
+Size: 19664
+MD5sum: c63c40db69774f3ff73c718a2bf9c91b
+SHA1: 83fb12ecc3439aaff5cc5dd2b3b335d6f09d1559
+SHA256: 8833ca56c459aeddec2c71c904c5850a76101b8fe0b79feda3815b1b31353904
 
 Package: python-xcbgen
 Architecture: all
@@ -83276,49 +83311,49 @@ SHA1: 5d2531d0cc53686fd115f739f9ec407b3fba5a1c
 SHA256: 858436a0c78d6da74778518bbd6d18dbd4ab83c0725c8a68689ec6fe5ba6fb07
 
 Package: python-xmltodict
-Version: 1.0.4-1+ocean1
+Version: 1.0.4-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/xmltodict/
 Description: Makes working with XML feel like you are working with JSON
-Filename: pool/main/python-xmltodict_1.0.4-1+ocean1_all.deb
-Size: 12972
-MD5sum: 4927069549c72a01081f9365800f4219
-SHA1: 39fa5ec605eec628a60efd893bb3ee76398560d3
-SHA256: 28910cf0150c6bea4988a82f470624fb5db7c37d37eb57bbb518c4562347b39a
+Filename: pool/main/python-xmltodict_1.0.4-1+ocean2_all.deb
+Size: 12968
+MD5sum: 1a2e9d0ff5e277d7ecd1c79bb43a2d18
+SHA1: 192334c6dd8ed9a17a0c299ac052e16fee6580df
+SHA256: 86c3f7d905fcd563698d76fe46c92899f159632abceb7d5e850efde0939ba5ec
 
 Package: python-zipp
-Version: 4.1.1-1+ocean1
+Version: 4.1.1-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/zipp/
 Description: Backport of pathlib-compatible object wrapper for zip files
-Filename: pool/main/python-zipp_4.1.1-1+ocean1_all.deb
-Size: 9808
-MD5sum: d9cacde5b9d9dcffc67f80d17ab6875c
-SHA1: 7b836581357ea7882ebab1bb61fb1f1603f44526
-SHA256: c32d0b014b149a3261d3deae1d790785889ba4b6b972115d1a02d79349cf2ab6
+Filename: pool/main/python-zipp_4.1.1-1+ocean2_all.deb
+Size: 9804
+MD5sum: 8145a4427a03857a001043242b2d5f80
+SHA1: 636e247be76300ff8d4734224721d908f57bfd17
+SHA256: c0b0aa8ba7f33c38d82e460a0a38787e861ea89c7d9c32412c682cb4910f13ec
 
 Package: python-zipstream-ng
-Version: 1.9.3-1+ocean1
+Version: 1.9.3-1+ocean2
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Priority: optional
 Section: python
-Depends: ocean-python-site (= 1.0.0-1+ocean1)
+Depends: ocean-python-site (= 1.0.0-1+ocean2)
 Homepage: https://pypi.org/project/zipstream-ng/
 Description: A modern and easy to use streamable zip file generator
-Filename: pool/main/python-zipstream-ng_1.9.3-1+ocean1_all.deb
-Size: 21324
-MD5sum: cb19b2c3f6ec16453cfcb7a32d9465ac
-SHA1: ae68ceaac0f0075dde78cc7766e2d2fd34569b78
-SHA256: 4146680c3f416a6097014a0d2ab14404e47abf45f20b25362290d9c88f7221a2
+Filename: pool/main/python-zipstream-ng_1.9.3-1+ocean2_all.deb
+Size: 21328
+MD5sum: 08a9b0a659c0553e1ddf62597e560fb7
+SHA1: 3946da25d93b24848f82b243c9207f5d0df2e13e
+SHA256: dff22591096687a5aff7667293802dcf7785ebfaac7bad0aaf15a47a0d3eff00
 
 Package: pyunbound
 Architecture: aarch64
