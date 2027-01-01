@@ -12,8 +12,8 @@
     "package": "libmbedcrypto",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libmbedcrypto_3.6.4-1+ocean1_aarch64.deb",
-    "sha256": "8f56c0c978ade756e52939de2c2a511281d2c1fe63455f7db6706348d5aad0a4"
+    "artifact": "libmbedcrypto_3.6.4-1+ocean2_aarch64.deb",
+    "sha256": "d2a6aa95ea645d62f80e457548dfc9add80286013bf8a41812f66e46c355960f"
   },
   {
     "name": "mbedtls",
@@ -28,8 +28,8 @@
     "package": "libmbedx509",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libmbedx509_3.6.4-1+ocean1_aarch64.deb",
-    "sha256": "80be5fb02b02079c31a6ae4f1ea550d5acb257cb5f6bf9d291cd98a444226509"
+    "artifact": "libmbedx509_3.6.4-1+ocean2_aarch64.deb",
+    "sha256": "c140ff8fdadda9f03c5905aedc290f86610f07451b624f5c2f1b144bf3814e65"
   },
   {
     "name": "mbedtls",
@@ -44,8 +44,8 @@
     "package": "libmbedtls",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libmbedtls_3.6.4-1+ocean1_aarch64.deb",
-    "sha256": "9f91b484bbeb2aabb7dac0ea7fe757d0c512a5d2e4e47fc95c97d168a056d381"
+    "artifact": "libmbedtls_3.6.4-1+ocean2_aarch64.deb",
+    "sha256": "ff389d44ef8845336f59422b242b033815dee430900e6dcb2e0d5ac9e93529fd"
   },
   {
     "name": "ffmpeg",
@@ -65,8 +65,8 @@
     "package": "libavcodec",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libavcodec_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "33a2770e380b55e4896ce283ebd669e6f767278a35de686f9a89ccf13bca6d43"
+    "artifact": "libavcodec_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "91d1d210b8bb6f36a3b123a3df162398ddd59933a716a8ff99279e7fed27277f"
   },
   {
     "name": "ffmpeg",
@@ -86,8 +86,8 @@
     "package": "libavformat",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libavformat_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "142f38e748b401631852fea0798a6fd1636eb8cd2c7baa0b6488dcd1abf1c6cf"
+    "artifact": "libavformat_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "d9c9fd6a5c1c2366905c55fe33ef4941de662079f26e61641f287147cb40777f"
   },
   {
     "name": "ffmpeg",
@@ -107,8 +107,8 @@
     "package": "libavutil",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libavutil_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "4c38d85536395c17e454652c71ae8dc7c4e9b7d3f5edfe5349dab0a7a8fb2bd3"
+    "artifact": "libavutil_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "73922871c277e4f13d91cc8e55afe7a474c9bfad300f29310eaa9cbb92f732de"
   },
   {
     "name": "ffmpeg",
@@ -128,8 +128,8 @@
     "package": "libavfilter",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libavfilter_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "33f52fff8bd6d81e45a3e984397116b939565d391994fb6189e1a7c4f26e77cf"
+    "artifact": "libavfilter_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "712c663b189ab3f25b555ebc8bdf66868186c2213a0f8bb6c68b9ba3dc4ba19e"
   },
   {
     "name": "ffmpeg",
@@ -149,8 +149,8 @@
     "package": "libavdevice",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libavdevice_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "70a5f5fbb61e0773ca84bec25a1ab42ef7a6dc6710a1795fcb98d7cba0c89330"
+    "artifact": "libavdevice_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "8f3b398a0de559235692261366534dfdee2b06360f3d82da402b18a674420e1e"
   },
   {
     "name": "ffmpeg",
@@ -170,8 +170,8 @@
     "package": "libswresample",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libswresample_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "33f69c73b9c5551f5df616f904b610f4e6fd9c92d911333ef47d7519d2b3a5a2"
+    "artifact": "libswresample_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "75936d28f7c8ea243e073446f83eeeb8d48f14395529df2047b36ee61c07de10"
   },
   {
     "name": "ffmpeg",
@@ -191,8 +191,8 @@
     "package": "libswscale",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libswscale_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "d41aa1b3252cbc16624ecf9269bbe7e7b7ec063a7f65ccce3adfec627484f4da"
+    "artifact": "libswscale_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "3b0c645f5d83165ccd53c137c4e796f8ebaa2adec04eba7068cfc76474e937ee"
   },
   {
     "name": "ffmpeg",
@@ -212,8 +212,8 @@
     "package": "ocean-ffmpeg-native",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "ocean-ffmpeg-native_8.1.2-1+ocean1_aarch64.deb",
-    "sha256": "e45f3660853e938a62218b21331ab86644a9bf9bc571fc6d0381aab71d7aa4f4"
+    "artifact": "ocean-ffmpeg-native_8.1.2-1+ocean2_aarch64.deb",
+    "sha256": "68b49de311e199bfeb4a27fc9a6a7642e84e370adf3a074d995ff789fcba6d66"
   },
   {
     "name": "libwebsockets",
@@ -226,8 +226,8 @@
     "package": "libwebsockets",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "libwebsockets_4.3.3-1+ocean1_aarch64.deb",
-    "sha256": "49fb8160a9b8a3dfb722505d59bdbfb3d98de6967974ca44d04d0f505f722b79"
+    "artifact": "libwebsockets_4.3.3-1+ocean2_aarch64.deb",
+    "sha256": "82a861d04696f6702c87afa262b107c05b575f9d12cf49edc4c1692700aa0e0e"
   },
   {
     "name": "llama.cpp",
@@ -240,8 +240,8 @@
     "package": "ocean-llama-runtime",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "ocean-llama-runtime_10818-1+ocean1_aarch64.deb",
-    "sha256": "4ca8516e2d3b6a4eb50b03a8c10efc6eaa3b822cdc51edfe5503a520d1cd0678"
+    "artifact": "ocean-llama-runtime_10818-1+ocean2_aarch64.deb",
+    "sha256": "ea1a11bf3f2ef3579fa5fa33b863393dfde2f6a8650cb2ce3155dead9507447f"
   },
   {
     "name": "ollama",
@@ -255,13 +255,13 @@
     "package": "ollama-cli",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "ollama-cli_0.35.0-1+ocean1_aarch64.deb",
-    "sha256": "cc757d3ceffb99b9f38ef7ece43037139e7c76e3eba1018b63ad58e0fa2e3ee4"
+    "artifact": "ollama-cli_0.35.0-1+ocean2_aarch64.deb",
+    "sha256": "f52d2a8a4c06088b1b949a02318c551f8fa8ad9ecbad9c48f2e893dbe3a3add6"
   },
   {
     "name": "mandoc",
     "url": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz",
-    "sha256": "c00ca982fe80a26782dc8c5149642a61d9d464b303729f2650626b88b8da02df",
+    "sha256": "d41a551034bbbbb09908619890d519978a86867345441a3b6ab17951f558bdc5",
     "version": "1.14.6",
     "packages": [
       "mandoc"
@@ -269,6 +269,6 @@
     "package": "mandoc",
     "target": "aarch64-linux-android28",
     "physicalDeviceTested": false,
-    "artifact": "mandoc_1.14.6-1+ocean1_aarch64.deb"
+    "artifact": "mandoc_1.14.6-1+ocean2_aarch64.deb"
   }
 ]
