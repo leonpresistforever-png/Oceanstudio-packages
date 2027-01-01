@@ -105,7 +105,8 @@ def pack_deb(stage: pathlib.Path, out_dir: pathlib.Path, meta: dict, readelf: pa
         " Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.\n"
     )
     (debian / "control").write_text(ctrl, encoding="utf-8")
-    out_deb = out_dir / f"{meta['name']}_{meta['version']}_aarch64.deb"
+    safe_ver = meta["version"].split(":", 1)[-1]
+    out_deb = out_dir / f"{meta['name']}_{safe_ver}_aarch64.deb"
     clamp_mtimes(stage)
     run(
         ["dpkg-deb", "--root-owner-group", "-Zxz", "-z6", "--build", str(stage), str(out_deb)],
@@ -198,6 +199,17 @@ def main() -> None:
                     (dst_prefix / "bin/tree").chmod(0o755)
 
                 elif name == "dash":
+                    sys_h = src / "src/system.h"
+                    stxt = sys_h.read_text(encoding="utf-8")
+                    if "sigsetmask(0);" in stxt:
+                        sys_h.write_text(
+                            stxt.replace(
+                                "sigsetmask(0);",
+                                "{ sigset_t _ocean_m; sigemptyset(&_ocean_m); sigprocmask(SIG_SETMASK, &_ocean_m, NULL); }",
+                                1,
+                            ),
+                            encoding="utf-8",
+                        )
                     run(["./autogen.sh"], cwd=src)
                     env = dict(
                         os.environ,
@@ -269,7 +281,6 @@ def main() -> None:
                             f"--cc={cc}",
                             f"--ar={ar}",
                             f"--strip={strip}",
-                            "--cross-prefix=aarch64-linux-android-",
                             f"--extra-cflags={cflags}",
                             f"--extra-ldflags={ldflags}",
                         ],
