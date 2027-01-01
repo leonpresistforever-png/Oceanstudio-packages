@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "packageVersion": "21.0.13-1+ocean1",
+  "target": "aarch64-linux-android28",
+  "ndkVersion": "27.2.12479018",
+  "prefix": "/data/data/studio.ocean.app/files/usr",
+  "jvmDir": "/data/data/studio.ocean.app/files/usr/lib/jvm/java-21-openjdk",
+  "vendor": "OceanStudio",
+  "policy": "Official upstream OpenJDK 21 source build for Android API 28 aarch64. Zero Termux paths, zero Termux symlinks, zero libandroid-shmem/libandroid-spawn/libc++_shared.so dependencies, zero binary hex-patching.",
+  "sources": {
+    "openjdk": {
+      "name": "jdk21u",
+      "url": "https://github.com/openjdk/jdk21u.git",
+      "tag": "jdk-21.0.13-ga",
+      "commit": "ba94eace682733f66e623c089bcafcf4a1b8e39c",
+      "license": "GPL-2.0-only WITH Classpath-exception-2.0"
+    },
+    "freetype": {
+      "name": "freetype",
+      "version": "2.14.3",
+      "url": "https://downloads.sourceforge.net/project/freetype/freetype2/2.14.3/freetype-2.14.3.tar.xz",
+      "sha256": "36bc4f1cc413335368ee656c42afca65c5a3987e8768cc28cf11ba775e785a5f"
+    },
+    "cups": {
+      "name": "cups",
+      "version": "2.4.21",
+      "url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz",
+      "sha256": "7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f"
+    }
+  }
+}

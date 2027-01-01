@@ -184,12 +184,19 @@ def build(args):
                 else:
                     # This build supplies HTTP/WebSocket transport. TLS remains in
                     # the separate Mbed TLS packages; do not claim WSS in this library.
-                    options += ['-DLWS_WITH_SHARED=ON', '-DLWS_WITH_STATIC=OFF', '-DLWS_WITH_SSL=OFF',
+                    options += ['-DCMAKE_POLICY_VERSION_MINIMUM=3.5',
+                                '-DLWS_WITH_SHARED=ON', '-DLWS_WITH_STATIC=OFF', '-DLWS_WITH_SSL=OFF',
                                 '-DLWS_WITH_ZLIB=OFF', '-DLWS_WITHOUT_TESTAPPS=ON']
                 if item['name'] == 'llama.cpp':
                     options = options[:6] + ['-DANDROID_STL=c++_static', '-DBUILD_SHARED_LIBS=OFF',
-                                             '-DGGML_OPENMP=OFF', '-DLLAMA_CURL=OFF',
-                                             '-DLLAMA_BUILD_TESTS=OFF', '-DLLAMA_BUILD_SERVER=ON']
+                                             '-DGGML_NATIVE=OFF', '-DGGML_CPU_ARM_ARCH=armv8-a',
+                                             '-DGGML_OPENMP=OFF', '-DGGML_BACKEND_DL=OFF',
+                                             '-DGGML_CPU_ALL_VARIANTS=OFF', '-DLLAMA_CURL=OFF',
+                                             '-DLLAMA_BUILD_TESTS=OFF', '-DLLAMA_BUILD_EXAMPLES=OFF',
+                                             '-DLLAMA_BUILD_SERVER=ON', '-DLLAMA_BUILD_TOOLS=ON',
+                                             '-DLLAMA_BUILD_UI=OFF', '-DLLAMA_USE_PREBUILT_UI=OFF',
+                                             '-DLLAMA_OPENSSL=OFF',
+                                             '-DCMAKE_EXE_LINKER_FLAGS=-Wl,-z,max-page-size=16384']
                 run(['cmake', '-S', source, '-B', build_dir] + options)
                 run(['cmake', '--build', build_dir, '--parallel', args.jobs])
                 run(['cmake', '--install', build_dir], env=dict(os.environ, DESTDIR=str(install)))

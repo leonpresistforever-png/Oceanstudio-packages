@@ -159,6 +159,22 @@ class PublicationTests(unittest.TestCase):
             self.publish()
         self.assertEqual(self.snapshot(), before)
 
+    def test_conflicting_older_staged_superseded_by_higher_staged_version(self):
+        self.build(version="1.0-1", group="first", content="published\n")
+        self.publish()
+        stale = self.build(version="1.0-1", group="rebuilt-stale", content="rebuilt\n")
+        newer = self.build(version="1.0-2", group="bumped", content="bumped\n")
+        _, plan = indexer.select_packages(self.root)
+        self.assertEqual(
+            plan["supersededStagedConflicts"][0]["path"],
+            stale.relative_to(self.root).as_posix(),
+        )
+        self.publish()
+        self.assertTrue(stale.is_file())
+        self.assertTrue(newer.is_file())
+        self.assertEqual(self.records()[0]["Version"], "1.0-2")
+        self.assertEqual(audit(self.root)["errors"], [])
+
     def test_missing_private_key_leaves_all_live_files_untouched(self):
         self.build()
         before = self.snapshot()

@@ -1,0 +1,264 @@
+{
+  "date": "2027-01-01",
+  "sourceAudit": "audits/package-termux-verification-20261223.json",
+  "remediatedInStaging": [
+    {
+      "package": "ocean-apk",
+      "previousVersion": "1.1.0",
+      "newVersion": "1.1.0-1+ocean1",
+      "artifact": "staging/ocean-termux-clean/ocean-apk_1.1.0-1+ocean1_all.deb",
+      "fix": "Extracted Ocean-owned script into packages/ocean-apk/ocean-apk and replaced /data/data/com.termux/files/home search fallback with /data/data/studio.ocean.app/files/home."
+    }
+  ],
+  "sourceBuildWorkflowReady": [
+    {
+      "package": "openjdk-21 / openjdk-21-jre-headless",
+      "previousVersion": "21.0.12-1+ocean4",
+      "targetVersion": "21.0.13-1+ocean1",
+      "workflow": ".github/workflows/build-openjdk21-android.yml",
+      "script": "scripts/build-openjdk21-android.py",
+      "manifest": "sources/openjdk-21/manifest.json",
+      "status": "workflow_ready_pending_dispatch"
+    }
+  ],
+  "remainingRequiresUpstreamRebuild": [
+    {
+      "package": "apt",
+      "version": "2.8.1-2",
+      "architecture": "aarch64",
+      "category": "text-config-in-upstream-package",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "argp",
+      "version": "1.5.0-1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "dash",
+      "version": "0.5.12",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "fish",
+      "version": "4.9.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "fmt",
+      "version": "1:11.2.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "git-cliff",
+      "version": "2.8.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "guile",
+      "version": "3.0.11-1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "jujutsu",
+      "version": "0.26.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libdw",
+      "version": "0.193-1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libelf",
+      "version": "0.193-1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libgc",
+      "version": "8.2.12",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libthread-db",
+      "version": "22-2",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libtirpc",
+      "version": "1.3.6",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "libzopfli",
+      "version": "1.0.3-5",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "lsof",
+      "version": "4.99.4",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "m4",
+      "version": "1.4.19",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "ndk-sysroot",
+      "version": "29-2",
+      "architecture": "aarch64",
+      "category": "text-config-in-upstream-package",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "nmap",
+      "version": "7.95",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "nuclei",
+      "version": "3.3.8",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "ocean-apksigner",
+      "version": "1.0.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "oha",
+      "version": "1.6.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "psmisc",
+      "version": "23.7",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "quickjs",
+      "version": "2026.06.04",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "rust",
+      "version": "1.98.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "rust-std-aarch64-linux-android",
+      "version": "1.98.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "tcpdump",
+      "version": "4.99.6",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "tealdeer",
+      "version": "1.7.1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "tree",
+      "version": "2.1.3",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "unzip",
+      "version": "6.0-10",
+      "architecture": "aarch64",
+      "category": "text-config-in-upstream-package",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "vhs",
+      "version": "0.8.0",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "wasmer",
+      "version": "5.0.4",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "websocat",
+      "version": "1.14.1",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "wireguard-tools",
+      "version": "1.0.20260223",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    },
+    {
+      "package": "zsh",
+      "version": "5.9.2",
+      "architecture": "aarch64",
+      "category": "native-elf-upstream-rebuild",
+      "policy": "Must rebuild cleanly from verified upstream source with /data/data/studio.ocean.app/files/usr prefix; no binary hex-patching."
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from functools import cmp_to_key
 import gzip
 import hashlib
 import io
@@ -205,7 +206,7 @@ def select_packages(root):
     """
     root = Path(root).resolve()
     apt, dists = root / "apt", root / "apt/dists/stable"
-    selected, original, conflicts = {}, {}, []
+    selected, original, conflicts, superseded_conflicts = {}, {}, [], []
     rejected_staging: list[dict[str, object]] = []
     try:
         from package_quality import assess_deb
@@ -253,6 +254,16 @@ def select_packages(root):
         if previous:
             comparison = compare_versions(control["Version"], previous[1]["Version"])
             if comparison < 0:
+                if not from_pool:
+                    canonical = original.get(key, {})
+                    if canonical.get("Version") == control["Version"] and canonical.get("SHA256") != digest["sha256"]:
+                        superseded_conflicts.append({
+                            "path": deb.relative_to(root).as_posix(),
+                            "package": control["Package"],
+                            "version": control["Version"],
+                            "sha256": digest["sha256"],
+                            "supersededBy": previous[1]["Version"],
+                        })
                 return
             if comparison == 0:
                 if digest["sha256"] != previous[1].get("SHA256"):
@@ -291,6 +302,7 @@ def select_packages(root):
             continue  # Already checked above, including exact staging recovery.
         text, digest = parse_deb(deb)
         consider(deb, text, digest, True)
+    accepted_staged = []
     for deb, text, digest in staged:
         if assess_deb is not None:
             verdict = assess_deb(deb, text)
@@ -303,6 +315,21 @@ def select_packages(root):
                     }
                 )
                 continue
+        ctrl = fields(text)
+        accepted_staged.append((identity(ctrl), ctrl["Version"], deb, text, digest))
+
+    def _compare_staged(left, right):
+        if left[0] != right[0]:
+            return -1 if left[0] < right[0] else 1
+        version_cmp = compare_versions(left[1], right[1])
+        if version_cmp != 0:
+            return -version_cmp
+        return -1 if left[2] < right[2] else (1 if left[2] > right[2] else 0)
+
+    # Evaluate higher versions first so retained older conflicting staged
+    # archives are skipped safely once superseded, while still rejecting any
+    # same-version conflict that lacks a bumped replacement.
+    for _, _, deb, text, digest in sorted(accepted_staged, key=cmp_to_key(_compare_staged)):
         consider(deb, text, digest, False)
     destinations = {}
     for _, control, _ in selected.values():
@@ -320,6 +347,7 @@ def select_packages(root):
     return selected, {"indexedBefore": len(original), "indexedAfter": len(selected),
                       "poolFiles": len(pool), "stagedFiles": len(staged),
                       "updates": updates, "retainedPoolConflicts": conflicts,
+                      "supersededStagedConflicts": superseded_conflicts,
                       "rejectedStaging": rejected_staging,
                       "runtimeTested": False}
 

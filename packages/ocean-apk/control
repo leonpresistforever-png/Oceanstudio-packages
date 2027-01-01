@@ -1,0 +1,10 @@
+Package: ocean-apk
+Version: 1.1.0-1+ocean1
+Architecture: all
+Maintainer: OceanStudio <maintainer@ocean.studio>
+Depends: aapt | aapt2, unzip
+Section: utils
+Priority: optional
+Homepage: https://ocean.studio
+Description: Native system-level Android APK and package management utility
+ Clean Ocean-independent build replacing the legacy search path fallback.

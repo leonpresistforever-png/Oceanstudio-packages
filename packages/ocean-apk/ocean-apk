@@ -1,0 +1,307 @@
+#!/data/data/studio.ocean.app/files/usr/bin/sh
+# ocean-apk: Native system-level Android APK and package management utility
+# Ocean OS Core Toolchain
+set -eu
+
+VERSION="1.1.0-1+ocean1"
+
+usage() {
+    cat << "EOF_USAGE"
+ocean-apk - Native Android APK & Package Tool (Ocean OS)
+
+Usage:
+  ocean-apk <command> [options] [target] [args...]
+
+Package & Extraction Commands:
+  extract <package|apk> [dest]   Extract installed package APK or archive contents
+  path <package>                 Print filesystem path to the installed APK
+  list [filter|apk]              List installed packages or contents of an APK file
+
+APK Inspection Commands (Standalone):
+  info <package|apk>             Display summary (package, version, SDK, permissions)
+  badging <package|apk>          Dump AAPT badging information
+  manifest <package|apk>         Dump decoded AndroidManifest.xml tree
+  permissions <package|apk>      List all permissions requested by the APK
+  dex <package|apk> [out-dir]    Extract all classes*.dex files to target directory
+  cert <package|apk>             Display APK signature and certificate entries
+  verify <package|apk>           Verify APK ZIP integrity and signature schemes
+  version                        Display version information
+  help                           Display this help message
+EOF_USAGE
+    exit "${1:-0}"
+}
+
+die() {
+    echo "ocean-apk error: $*" >&2
+    exit 1
+}
+
+warn() {
+    echo "ocean-apk warning: $*" >&2
+}
+
+resolve_apk() {
+    local target="$1"
+
+    # 1. Directly accessible file path
+    if [ -f "$target" ]; then
+        echo "$target"
+        return 0
+    fi
+
+    # 2. Check if local loopback bridge is responding (non-intrusive query, no daemon launch)
+    if command -v curl >/dev/null 2>&1; then
+        local bridge_resp
+        bridge_resp=$(curl -s -m 1 "http://127.0.0.1:28129/api/package/path?pkg=${target}" 2>/dev/null || true)
+        if [ -n "$bridge_resp" ] && [ -f "$bridge_resp" ]; then
+            echo "$bridge_resp"
+            return 0
+        fi
+    fi
+
+    # 3. Query Android pm / cmd package
+    if command -v pm >/dev/null 2>&1; then
+        local pm_out
+        pm_out=$(pm path "$target" 2>/dev/null | head -n 1 | sed "s/^package://" || true)
+        if [ -n "$pm_out" ] && [ -f "$pm_out" ]; then
+            echo "$pm_out"
+            return 0
+        fi
+    fi
+
+    if command -v cmd >/dev/null 2>&1; then
+        local cmd_out
+        cmd_out=$(cmd package path "$target" 2>/dev/null | head -n 1 | sed "s/^package://" || true)
+        if [ -n "$cmd_out" ] && [ -f "$cmd_out" ]; then
+            echo "$cmd_out"
+            return 0
+        fi
+    fi
+
+    # 4. Fallback to dumpsys package
+    if command -v dumpsys >/dev/null 2>&1; then
+        local dump_out
+        dump_out=$(dumpsys package "$target" 2>/dev/null | awk -F= "/codePath=/{print \$2; exit}" || true)
+        if [ -n "$dump_out" ]; then
+            if [ -f "$dump_out" ]; then
+                echo "$dump_out"
+                return 0
+            elif [ -f "${dump_out}/base.apk" ]; then
+                echo "${dump_out}/base.apk"
+                return 0
+            fi
+        fi
+    fi
+
+    # 5. Fallback: Search /data/app and public external storage mirrors
+    local found=""
+    for d in "/data/app" "/sdcard/Download" "/storage/emulated/0/Download" "/data/data/studio.ocean.app/files/home" "$HOME"; do
+        if [ -d "$d" ]; then
+            found=$(find "$d" -maxdepth 3 \( -name "*${target}*.apk" -o -name "base.apk" \) 2>/dev/null | grep "$target" | head -n 1 || true)
+            if [ -n "$found" ] && [ -f "$found" ]; then
+                echo "$found"
+                return 0
+            fi
+        fi
+    done
+
+    die "Unable to locate APK for '$target'. Ensure package name is correct and accessible."
+}
+
+cmd_path() {
+    local target="$1"
+    local resolved
+    resolved=$(resolve_apk "$target")
+    echo "$resolved"
+}
+
+cmd_extract() {
+    local target="$1"
+    local dest="${2:-}"
+    local apk
+    apk=$(resolve_apk "$target")
+
+    if [ -z "$dest" ]; then
+        dest="./$(basename "$apk")"
+        if [ "$dest" = "./base.apk" ]; then
+            dest="./${target}.apk"
+        fi
+    fi
+
+    if [ "${dest%.apk}" != "$dest" ] && [ ! -d "$dest" ]; then
+        # Destination is an APK filename: copy binary directly
+        mkdir -p "$(dirname "$dest")"
+        cp -f "$apk" "$dest"
+        echo "Extracted APK package to: $dest"
+    else
+        # Destination is a directory: unpack contents
+        mkdir -p "$dest"
+        if command -v unzip >/dev/null 2>&1; then
+            unzip -q -o "$apk" -d "$dest"
+            # Also keep a copy of the base APK
+            cp -f "$apk" "${dest}/$(basename "$apk")"
+            echo "Extracted APK and contents to: $dest"
+        else
+            cp -f "$apk" "${dest}/$(basename "$apk")"
+            echo "Copied APK to: ${dest}/$(basename "$apk")"
+        fi
+    fi
+}
+
+cmd_list() {
+    local filter="${1:-}"
+    if [ -n "$filter" ] && [ -f "$filter" ]; then
+        # Target is an existing APK file
+        if command -v unzip >/dev/null 2>&1; then
+            unzip -l "$filter"
+        else
+            tar -tf "$filter" 2>/dev/null || die "unzip required to list APK contents"
+        fi
+        return 0
+    fi
+
+    # List system packages
+    if command -v pm >/dev/null 2>&1; then
+        pm list packages ${filter:+"$filter"} | sed "s/^package://" | sort
+    elif command -v cmd >/dev/null 2>&1; then
+        cmd package list packages ${filter:+"$filter"} | sed "s/^package://" | sort
+    else
+        echo "Installed packages (filesystem scan):"
+        find /data/app -maxdepth 2 -type d 2>/dev/null | grep -E "${filter:-.}" | sed "s#/data/app/##"
+    fi
+}
+
+cmd_info() {
+    local apk
+    apk=$(resolve_apk "$1")
+    echo "=== APK Metadata: $(basename "$apk") ==="
+    echo "Path: $apk"
+    echo "Size: $(wc -c < "$apk" | tr -d " ") bytes"
+    if command -v aapt >/dev/null 2>&1; then
+        aapt dump badging "$apk" 2>/dev/null | awk '
+            /^package:/ { print "Package:    " $0 }
+            /^sdkVersion:/ { print "Min SDK:    " $0 }
+            /^targetSdkVersion:/ { print "Target SDK: " $0 }
+            /^application-label:/ { print "App Label:  " $0; exit }
+        '
+    fi
+}
+
+cmd_badging() {
+    local apk
+    apk=$(resolve_apk "$1")
+    if command -v aapt >/dev/null 2>&1; then
+        aapt dump badging "$apk"
+    elif command -v aapt2 >/dev/null 2>&1; then
+        aapt2 dump badging "$apk"
+    else
+        die "aapt or aapt2 required for badging"
+    fi
+}
+
+cmd_manifest() {
+    local apk
+    apk=$(resolve_apk "$1")
+    if command -v axml-decode >/dev/null 2>&1; then
+        axml-decode "$apk"
+    elif command -v aapt >/dev/null 2>&1; then
+        aapt dump xmltree "$apk" AndroidManifest.xml
+    else
+        die "axml-decode or aapt required for manifest inspection"
+    fi
+}
+
+cmd_permissions() {
+    local apk
+    apk=$(resolve_apk "$1")
+    if command -v aapt >/dev/null 2>&1; then
+        aapt dump permissions "$apk" 2>/dev/null || true
+    elif command -v aapt2 >/dev/null 2>&1; then
+        aapt2 dump permissions "$apk" 2>/dev/null || true
+    else
+        die "aapt or aapt2 required for permissions inspection"
+    fi
+}
+
+cmd_dex() {
+    local apk
+    apk=$(resolve_apk "$1")
+    local dest="${2:-.}"
+    mkdir -p "$dest"
+    if command -v unzip >/dev/null 2>&1; then
+        unzip -o "$apk" "classes*.dex" -d "$dest"
+        echo "Extracted DEX bytecode to: $dest"
+    else
+        die "unzip required to extract DEX files"
+    fi
+}
+
+cmd_cert() {
+    local apk
+    apk=$(resolve_apk "$1")
+    echo "=== APK Signature & Certificate Files in META-INF ==="
+    if command -v unzip >/dev/null 2>&1; then
+        unzip -l "$apk" "META-INF/*" 2>/dev/null || echo "No META-INF signature files found."
+    fi
+}
+
+cmd_verify() {
+    local apk
+    apk=$(resolve_apk "$1")
+    if command -v ocean-apksigner >/dev/null 2>&1; then
+        ocean-apksigner verify -v "$apk"
+    elif command -v apksigner >/dev/null 2>&1; then
+        apksigner verify --verbose "$apk"
+    else
+        echo "[1/2] Testing ZIP integrity..."
+        unzip -t -q "$apk"
+        echo "      ZIP archive integrity OK."
+        echo "[2/2] Checking core manifest..."
+        unzip -l "$apk" "AndroidManifest.xml" >/dev/null 2>&1 || die "Missing AndroidManifest.xml"
+        echo "      AndroidManifest.xml present."
+        echo "=== APK Integrity Passed ==="
+    fi
+}
+
+if [ "$#" -lt 1 ]; then
+    usage 1
+fi
+
+ACTION="$1"
+case "$ACTION" in
+    path)
+        [ "$#" -ge 2 ] || die "Package name required for 'ocean-apk path'"
+        cmd_path "$2"
+        ;;
+    extract)
+        [ "$#" -ge 2 ] || die "Target required for 'ocean-apk extract'"
+        shift
+        cmd_extract "$@"
+        ;;
+    list)
+        shift
+        cmd_list "$@"
+        ;;
+    info|badging|manifest|permissions|cert|verify)
+        [ "$#" -ge 2 ] || die "Target required for 'ocean-apk $ACTION'"
+        "cmd_$ACTION" "$2"
+        ;;
+    dex)
+        [ "$#" -ge 2 ] || die "Target required for 'ocean-apk dex'"
+        shift
+        cmd_dex "$@"
+        ;;
+    version|-v|--version)
+        echo "ocean-apk version $VERSION (Ocean OS Native System Tool)"
+        ;;
+    help|-h|--help)
+        usage 0
+        ;;
+    *)
+        if [ -f "$ACTION" ]; then
+            cmd_info "$ACTION"
+        else
+            die "Unknown command '$ACTION'. Run 'ocean-apk help' for usage."
+        fi
+        ;;
+esac
