@@ -7313,20 +7313,21 @@ SHA1: 699ae4263f5c3ecca8790e0157002cdee44a75a1
 SHA256: 8eea072fa954cbd1534b78aada0dc08c644b143af80d5b6cdb6bf5153305d7cf
 
 Package: asciinema
-Version: 2.4.0
+Version: 2.4.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Record and share terminal sessions with high fidelity
 Depends: python
-Filename: pool/main/asciinema_2.4.0_all.deb
-Size: 954
-MD5sum: 897cdf3dd0d1cfe86b887fb2bdac17e2
-SHA1: 1e28d809327d5f997cfdf1ade2b303524c225129
-SHA256: d2ac0f8e7c587965374e37b8c2d4b7d549ae9b880ce8e11c9ca703a8282929a6
+Homepage: https://asciinema.org
+Description: Terminal session recorder
+ Real upstream asciinema pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/asciinema_2.4.0-1+ocean1_all.deb
+Size: 73232
+MD5sum: e1cbc92efdc842bf96d3cf52695ba364
+SHA1: c05b2ad38a4ef80b25686d89267464aa73f5222f
+SHA256: 5017d041d20bab33d57bf956c1be25286bc6eea1e795dcb6188a11e10e1727a6
 
 Package: asdf-vm
 Version: 0.16.0
@@ -9655,20 +9656,21 @@ SHA1: bc96948c1609c81b66353443e49a25d38a0e2fd7
 SHA256: 67ca36b744cd2e1e28dd7e332230c2c7dfaaf871f57e7f42c0f19c676bafec34
 
 Package: black
-Version: 24.2.0
+Version: 26.12.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: The uncompromising Python code formatter
 Depends: python
-Filename: pool/main/black_24.2.0_all.deb
-Size: 964
-MD5sum: 349f257515620baff0ab5e987626381a
-SHA1: 3cabe2d55c9ce665dd830c6bfb4db12cb82ae0f1
-SHA256: 5ea01f16b37928e9e2416aa2fc459b750bed66dd54d3d4035fb2ea56aefb2212
+Homepage: https://pypi.org/project/black/
+Description: The uncompromising code formatter.
+ Real upstream black pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/black_26.12.0-1+ocean1_all.deb
+Size: 488884
+MD5sum: 08a65429f58b7d436be5854683d3e905
+SHA1: f0b83060e1104ed8903eb6ab3de4f8cd981880f9
+SHA256: 2083c7345dbcce7f087a11a7aada3c2d4af40508350fb2be19a0e82b5e99d0ad
 
 Package: blackbox-exporter
 Version: 1.0.0-1
@@ -15344,19 +15346,19 @@ SHA1: c47c34f8e23301d116ab5f15ed80f1bc659f9346
 SHA256: 66ae6ae027e001a40cefdbb532107fadbb73337360b0598fb3ba99a916e172b4
 
 Package: coding-ecosystem-suite
-Version: 1.0.0-1
+Version: 1.0.0-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: metapackages
 Priority: optional
-Depends: pytest (= 1.0.0-1), pytest-help (= 1.0.0-1), pytest-version (= 1.0.0-1), pytest-install (= 1.0.0-1), pytest-upgrade (= 1.0.0-1), tox (= 1.0.0-1), tox-help (= 1.0.0-1), tox-version (= 1.0.0-1), tox-install (= 1.0.0-1), tox-upgrade (= 1.0.0-1), nox (= 1.0.0-1), nox-help (= 1.0.0-1), nox-version (= 1.0.0-1), nox-install (= 1.0.0-1), nox-upgrade (= 1.0.0-1), pre-commit (= 1.0.0-1), pre-commit-help (= 1.0.0-1), pre-commit-version (= 1.0.0-1), pre-commit-install (= 1.0.0-1), pre-commit-upgrade (= 1.0.0-1), hatch (= 1.0.0-1), hatch-help (= 1.0.0-1), hatch-version (= 1.0.0-1), hatch-install (= 1.0.0-1), hatch-upgrade (= 1.0.0-1), copier (= 1.0.0-1), copier-help (= 1.0.0-1), copier-version (= 1.0.0-1), copier-install (= 1.0.0-1), copier-upgrade (= 1.0.0-1), mkdocs (= 1.0.0-1), mkdocs-help (= 1.0.0-1), mkdocs-version (= 1.0.0-1), mkdocs-install (= 1.0.0-1), mkdocs-upgrade (= 1.0.0-1), sphinx (= 1.0.0-1), sphinx-help (= 1.0.0-1), sphinx-version (= 1.0.0-1), sphinx-install (= 1.0.0-1), sphinx-upgrade (= 1.0.0-1), httpie (= 1.0.0-1), httpie-help (= 1.0.0-1), httpie-version (= 1.0.0-1), httpie-install (= 1.0.0-1), httpie-upgrade (= 1.0.0-1), poetry (= 1.0.0-1), poetry-help (= 1.0.0-1), poetry-version (= 1.0.0-1), poetry-install (= 1.0.0-1), poetry-upgrade (= 1.0.0-1), pdm (= 1.0.0-1), pdm-help (= 1.0.0-1), pdm-version (= 1.0.0-1), pdm-install (= 1.0.0-1), pdm-upgrade (= 1.0.0-1), typer (= 1.0.0-1), typer-help (= 1.0.0-1), typer-version (= 1.0.0-1), typer-install (= 1.0.0-1), typer-upgrade (= 1.0.0-1), invoke (= 1.0.0-1), invoke-help (= 1.0.0-1), invoke-version (= 1.0.0-1), invoke-install (= 1.0.0-1), invoke-upgrade (= 1.0.0-1), watchfiles (= 1.0.0-1), watchfiles-help (= 1.0.0-1), watchfiles-version (= 1.0.0-1), watchfiles-install (= 1.0.0-1), watchfiles-upgrade (= 1.0.0-1), ipython (= 1.0.0-1), ipython-help (= 1.0.0-1), ipython-version (= 1.0.0-1), ipython-install (= 1.0.0-1), ipython-upgrade (= 1.0.0-1), jupyterlab (= 1.0.0-1), jupyterlab-help (= 1.0.0-1), jupyterlab-version (= 1.0.0-1), jupyterlab-install (= 1.0.0-1), jupyterlab-upgrade (= 1.0.0-1), pyright (= 1.0.0-1), pyright-help (= 1.0.0-1), pyright-version (= 1.0.0-1), pyright-install (= 1.0.0-1), pyright-upgrade (= 1.0.0-1), eslint (= 1.0.0-1), eslint-help (= 1.0.0-1), eslint-version (= 1.0.0-1), eslint-install (= 1.0.0-1), eslint-upgrade (= 1.0.0-1), prettier (= 1.0.0-1), prettier-help (= 1.0.0-1), prettier-version (= 1.0.0-1), prettier-install (= 1.0.0-1), prettier-upgrade (= 1.0.0-1), vite (= 1.0.0-1), vite-help (= 1.0.0-1), vite-version (= 1.0.0-1), vite-install (= 1.0.0-1), vite-upgrade (= 1.0.0-1)
+Depends: pytest (= 1.0.0-1), pytest-help (= 1.0.0-1), pytest-version (= 1.0.0-1), pytest-install (= 1.0.0-1), pytest-upgrade (= 1.0.0-1), tox (= 1.0.0-1), tox-help (= 1.0.0-1), tox-version (= 1.0.0-1), tox-install (= 1.0.0-1), tox-upgrade (= 1.0.0-1), nox (= 1.0.0-1), nox-help (= 1.0.0-1), nox-version (= 1.0.0-1), nox-install (= 1.0.0-1), nox-upgrade (= 1.0.0-1), pre-commit (= 1.0.0-1), pre-commit-help (= 1.0.0-1), pre-commit-version (= 1.0.0-1), pre-commit-install (= 1.0.0-1), pre-commit-upgrade (= 1.0.0-1), hatch (= 1.0.0-1), hatch-help (= 1.0.0-1), hatch-version (= 1.0.0-1), hatch-install (= 1.0.0-1), hatch-upgrade (= 1.0.0-1), copier (= 1.0.0-1), copier-help (= 1.0.0-1), copier-version (= 1.0.0-1), copier-install (= 1.0.0-1), copier-upgrade (= 1.0.0-1), mkdocs (= 1.0.0-1), mkdocs-help (= 1.0.0-1), mkdocs-version (= 1.0.0-1), mkdocs-install (= 1.0.0-1), mkdocs-upgrade (= 1.0.0-1), sphinx (= 1.0.0-1), sphinx-help (= 1.0.0-1), sphinx-version (= 1.0.0-1), sphinx-install (= 1.0.0-1), sphinx-upgrade (= 1.0.0-1), httpie (= 1.0.0-1), httpie-help (= 1.0.0-1), httpie-version (= 1.0.0-1), httpie-install (= 1.0.0-1), httpie-upgrade (= 1.0.0-1), poetry (= 1.0.0-1), poetry-help (= 1.0.0-1), poetry-version (= 1.0.0-1), poetry-install (= 1.0.0-1), poetry-upgrade (= 1.0.0-1), pdm (= 1.0.0-1), pdm-help (= 1.0.0-1), pdm-version (= 1.0.0-1), pdm-install (= 1.0.0-1), pdm-upgrade (= 1.0.0-1), typer (= 1.0.0-1), typer-help (= 1.0.0-1), typer-version (= 1.0.0-1), typer-install (= 1.0.0-1), typer-upgrade (= 1.0.0-1), invoke (= 3.0.4-1+ocean1), invoke-help (= 1.0.0-1), invoke-version (= 1.0.0-1), invoke-install (= 1.0.0-1), invoke-upgrade (= 1.0.0-1), watchfiles (= 1.0.0-1), watchfiles-help (= 1.0.0-1), watchfiles-version (= 1.0.0-1), watchfiles-install (= 1.0.0-1), watchfiles-upgrade (= 1.0.0-1), ipython (= 1.0.0-1), ipython-help (= 1.0.0-1), ipython-version (= 1.0.0-1), ipython-install (= 1.0.0-1), ipython-upgrade (= 1.0.0-1), jupyterlab (= 1.0.0-1), jupyterlab-help (= 1.0.0-1), jupyterlab-version (= 1.0.0-1), jupyterlab-install (= 1.0.0-1), jupyterlab-upgrade (= 1.0.0-1), pyright (= 1.0.0-1), pyright-help (= 1.0.0-1), pyright-version (= 1.0.0-1), pyright-install (= 1.0.0-1), pyright-upgrade (= 1.0.0-1), eslint (= 1.0.0-1), eslint-help (= 1.0.0-1), eslint-version (= 1.0.0-1), eslint-install (= 1.0.0-1), eslint-upgrade (= 1.0.0-1), prettier (= 1.0.0-1), prettier-help (= 1.0.0-1), prettier-version (= 1.0.0-1), prettier-install (= 1.0.0-1), prettier-upgrade (= 1.0.0-1), vite (= 1.0.0-1), vite-help (= 1.0.0-1), vite-version (= 1.0.0-1), vite-install (= 1.0.0-1), vite-upgrade (= 1.0.0-1)
 Description: Ocean coding, testing, docs and web-development ecosystem suite
  Installs the complete Ocean capability shard.
-Filename: pool/main/coding-ecosystem-suite_1.0.0-1_all.deb
-Size: 914
-MD5sum: 5f9ffab36a55ab6e7d547a8d125f7c59
-SHA1: a0962d2a07be5b352bf25d550748e6721fb2552d
-SHA256: 690bd1912c2ba7b223d207c29c8fa7067f35712a5790cc3cd24a54dd43681c67
+Filename: pool/main/coding-ecosystem-suite_1.0.0-1+ocean1_all.deb
+Size: 1128
+MD5sum: 3a8ecd5674acdff8d49949dce68e0ca7
+SHA1: 15a919799e5e32f9abc1d151cde7a6ab7ab2a990
+SHA256: 8767a1244f7617596e45394e59d646ef50ec0936ae64d65d41914323f9d9e883
 
 Package: coff-symbol-table-dump
 Version: 1.0.0-2+ocean1
@@ -16083,18 +16085,18 @@ Package: coreutils
 Architecture: aarch64
 Installed-Size: 2788
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 9.11-1
+Version: 9.11-1+ocean1
 Homepage: https://www.gnu.org/software/coreutils/
 Breaks: chroot, busybox (<< 1.30.1-4)
 Depends: libandroid-selinux, libandroid-support, libgmp, libiconv, openssl (>= 1:3.5.0-1)
 Essential: yes
 Replaces: chroot, busybox (<< 1.30.1-4)
 Description: Basic file, shell and text manipulation utilities from the GNU project
-Filename: pool/main/coreutils_9.11-1_aarch64.deb
-Size: 812028
-MD5sum: 210d8276a9ce4b1141e03ea9ddc025ec
-SHA1: 9c78f7d3d1e78606a9dcec57f60b3b30e7613a80
-SHA256: be2b1a67144490999c8e0272fac4c1172e90c79ded77115f5d99171759523cc1
+Filename: pool/main/coreutils_9.11-1+ocean1_aarch64.deb
+Size: 812084
+MD5sum: 885c3b0a0ef4b379c8193f9c6b1fa417
+SHA1: 9fa784322f47df7f9cf14ba20e5607afee89f479
+SHA256: c97993e4da86741b08bc3a738de06aa262bfb6c7ca170dfc556ea53391432933
 
 Package: corex-blob-base64
 Version: 1.0.0-1
@@ -17789,20 +17791,21 @@ SHA1: 028c1e616d3cfc1683f2ee779d120e5b9a6ea897
 SHA256: 2a4be67875a9de61b409fc3862ad4c60e255e2306ef7c7166d9d130837393b86
 
 Package: cowsay
-Version: 1.0.0-1
+Version: 6.1-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Depends: nix-ocean
-Description: editors, terminals, shells and Unix administration - cowsay
- Open-source bridge to nixpkgs#cowsay; invokes upstream command cowsay on demand.
- No network activity or source download is performed by APT maintainer scripts.
-Filename: pool/main/cowsay_1.0.0-1_all.deb
-Size: 1098
-MD5sum: 5c1dba8ace4b171044ff367a7c8ca1d1
-SHA1: f788086957432dc6e72d28397a30fdb38e24ca01
-SHA256: 588a66206c8139356101c0adc0a4374abb3a42d593ef9b4af5e1fe3ac977684f
+Depends: python
+Homepage: https://github.com/VaasuDevanS/cowsay-python
+Description: The famous cowsay for GNU/Linux is now available for python
+ Real upstream cowsay pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/cowsay_6.1-1+ocean1_all.deb
+Size: 21236
+MD5sum: e05ebeda27f5b0a88c718e249e26c6e8
+SHA1: e6f16f0516709af06cf69f6d27df71aed63c2c65
+SHA256: a94a132c086a45fbe632134eb545722cb7eef8a84f912ff920c55f75caf5e808
 
 Package: cowsay-collection
 Version: 3.7.0-1
@@ -19024,18 +19027,19 @@ SHA1: 90f3c47a3108d322de544e167ad976737c44b940
 SHA256: 3ccbbe2baeb72e9d6e21bccaacf1cea2152ff890fefeb3b05313e600a33bfced
 
 Package: dash
-Version: 0.5.12
+Version: 0.5.12-1+ocean1
 Architecture: aarch64
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Section: utils
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: shells
 Priority: optional
-Homepage: https://ocean.studio
-Description: POSIX-compliant fast and lightweight Almquist shell
-Filename: pool/main/dash_0.5.12_aarch64.deb
-Size: 52232
-MD5sum: 7448e771d3b5572f3c01fa718dd92c91
-SHA1: 48dbc61df724faa8db2423666223ce02cae0af5b
-SHA256: 2f957fbfd0e2c96ef930b184ef33b877c06ab3051bd8f7befac9905fd865866f
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+Description: POSIX-compliant Debian Almquist Shell compiled cleanly for Android Bionic
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/dash_0.5.12-1+ocean1_aarch64.deb
+Size: 48892
+MD5sum: dbc4d4790d8eaad6c63a3f6c68933566
+SHA1: ef78f9d1ac0f7569e31bdbbf833745f62fbc6e1b
+SHA256: d7aa78983bce92f6d0e6cc5f8482d6e8e34193a22006707a97c54c0607703d9c
 
 Package: data-masking-pseudonym
 Version: 1.0.0-2+ocean1
@@ -19342,20 +19346,21 @@ SHA1: 0eab58b74014c7e19f1c4d7a330481518e57970a
 SHA256: 9d33f4b8a3aa98ca0bb180767273d5d384f5e39d4157152694810f46944933ce
 
 Package: ddgr
-Version: 1.0.0-1
+Version: 2.3-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Depends: nix-ocean
-Description: open-source CLI, data, mail, web and infrastructure tools - ddgr
- Open-source bridge to nixpkgs#ddgr; invokes upstream command ddgr on demand.
- No network activity or source download is performed by APT maintainer scripts.
-Filename: pool/main/ddgr_1.0.0-1_all.deb
-Size: 1096
-MD5sum: 72610db955e0bacd49b4e247d574c894
-SHA1: fe598077183b3e71432deccdd443c4a3dd6d18a9
-SHA256: 837007c7396120d189e41d3504d89d85d3d86cb445c97dbdf4fc4c8cd2b6f818
+Depends: python
+Homepage: https://github.com/jarun/ddgr
+Description: DuckDuckGo from the terminal
+ Real upstream ddgr pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/ddgr_2.3-1+ocean1_all.deb
+Size: 35656
+MD5sum: d05cb00afea504e5eca6ff42106c2be0
+SHA1: 2a5abd62ae77ce74d0a34fd91f92905f41972f39
+SHA256: d7e59803351bd97bdaebe260471b918b30716f983cff077e5c43c09878320f3f
 
 Package: dead-code-finder
 Version: 1.0.0-2+ocean1
@@ -22280,20 +22285,21 @@ SHA1: a9fb7e2bc8779eba7367fb36a8079490f789098b
 SHA256: 8b3805c8d69ff49a9feaef4d0bf53ec776cc9bb205598a67b7905d69d93e32e9
 
 Package: dispass
-Version: 0.4.0
+Version: 0.4.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Password generator and integrity verification framework
 Depends: python
-Filename: pool/main/dispass_0.4.0_all.deb
-Size: 962
-MD5sum: b609afdf3680c0c1f388d93e56571086
-SHA1: 079fff7a5f9bd871cf5ce2b089875142512ca73d
-SHA256: 83f57119c37f98c3110aae92cdc8185ed1a1ce034da00bfe31f25b9ece268db0
+Homepage: http://dispass.org/
+Description: Disperse and dispell passwords with a free alternative manager.
+ Real upstream DisPass pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/dispass_0.4.0-1+ocean1_all.deb
+Size: 25452
+MD5sum: e532cd55acad64ef1cf5823a75e77be7
+SHA1: 1d61ec2818b7c13df8f3c4d380253023d80ccebb
+SHA256: d55f1d531f245423c318b367179633ded844ca4e18f3d688a84f23f6fe36bae0
 
 Package: distcc
 Version: 3.4
@@ -22681,20 +22687,21 @@ SHA1: 670711f894923fc307f973cb78dc6416d5d11969
 SHA256: 5b43db7b4507f3788ca162c865e2a413fc0a1ea4c88ab615d4c2705dee9b7cf5
 
 Package: dnstwist
-Version: 20240101
+Version: 20250130-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Domain name permutation engine for detecting typosquatting
 Depends: python
-Filename: pool/main/dnstwist_20240101_all.deb
-Size: 986
-MD5sum: 4c957369b7106e649ab61ff654ce9678
-SHA1: dc1a43efef342257205f420362ac0010cde2e927
-SHA256: 55b3a0a9efc610f9c2badbfd3e5fbf046a0c34033c1dc1ac1c5aea4412bc5ca1
+Homepage: https://github.com/elceef/dnstwist
+Description: Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation
+ Real upstream dnstwist pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/dnstwist_20250130-1+ocean1_all.deb
+Size: 20336
+MD5sum: 17ab1d4703df37c803d48b2051987a35
+SHA1: 0697d721623b75d655f70b6df16f835bcf2f9c13
+SHA256: bede73543f28227a4fef8d2a9e274a54218f6f2921554dc305ad48b15ea50fc0
 
 Package: dnsutils
 Architecture: aarch64
@@ -28761,19 +28768,21 @@ SHA1: 2e7d265719fcc6337bb29c1a96ba4d6b6faed444
 SHA256: 75b94a9e4ad93893c18e4697af4c531a9e0149323e583f1b26adff8bb2cfd8c7
 
 Package: ffmpeg
-Version: 8.1.2
+Version: 8.1.2-1+ocean2
 Architecture: aarch64
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 970
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Complete cross-platform solution to record, convert and stream audio and video
-Filename: pool/main/ffmpeg_8.1.2_aarch64.deb
-Size: 366488
-MD5sum: a76e1c43d8ac2efaf920487745b2b00e
-SHA1: 94a5b87267c961325041a6f9f0059aae9a68fca7
-SHA256: 9d8f14782f01e211401726a0fc11a261357f2b061abb44839e84c03d5e8eaeeb
+Depends: ocean-ffmpeg-native (= 8.1.2-1+ocean2), libavdevice, libavcodec, libavfilter, libavformat, libavutil, libswresample, libswscale, libmbedtls, libmbedx509, libmbedcrypto
+Homepage: https://ffmpeg.org/
+Description: Complete Android Bionic FFmpeg 8.1.2 media toolkit for Ocean Studio
+ Routes ffmpeg and ffprobe to ocean-ffmpeg-native with an isolated runtime lib
+ search path so Android system liblzma.so is never shadowed.
+Filename: pool/main/ffmpeg_8.1.2-1+ocean2_aarch64.deb
+Size: 1416
+MD5sum: 17674d28fb54f05b63d4ed3851e4a60a
+SHA1: 0ce9c2e0bca5723e578c186feef47428e1b9ff8b
+SHA256: 3d2d84477c793e5529c0dc03d1922f351218909e15cb4be580e63bc70b377941
 
 Package: ffmpeg-probe-lite
 Version: 1.0.0-2+ocean1
@@ -28851,20 +28860,21 @@ SHA1: b6dbb063e91180785684c32f744a1d859d197c78
 SHA256: cae78d3067fdbdc2360ea5f5d2a386bdf527ea534e1165f59cafb96d2bb87699
 
 Package: fierce
-Version: 1.5.0
+Version: 1.6.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: DNS reconnaissance tool for locating non-contiguous IP spaces
 Depends: python
-Filename: pool/main/fierce_1.5.0_all.deb
-Size: 980
-MD5sum: 0cbf0bd00f6d002a5c63fd7ac66e48a2
-SHA1: 8007f37ddea9deab077736bf117e7dc5e3bd0af5
-SHA256: 8018bd4d27221b447a0f3fe2759d8ec232706b6eb781ec8e9a3c61dc4ed8ba84
+Homepage: https://github.com/mschwager/fierce
+Description: A DNS reconnaissance tool for locating non-contiguous IP space.
+ Real upstream fierce pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/fierce_1.6.0-1+ocean1_all.deb
+Size: 260696
+MD5sum: 37526ef7bb2f5acef167c696072393c8
+SHA1: 207dfea82d39816912a40004bd646089c51ba568
+SHA256: b9554d51c3ce3c8b58b7d29d1ea758a2c726818a230be8bf13313356ce91b38c
 
 Package: fifo-pipe-tester
 Version: 1.0.0-2+ocean1
@@ -29144,20 +29154,21 @@ SHA1: b6ecbc178832a6bbe73bc8d4c5fae47fcac82a4e
 SHA256: d3ed34aa9a5769307c6c41630e2b4c3369ffaa4a63936d4463cb4702e4e7871e
 
 Package: flake8
-Version: 7.0.0
+Version: 7.5.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Modular source code checker for Python
 Depends: python
-Filename: pool/main/flake8_7.0.0_all.deb
-Size: 952
-MD5sum: 1ac794b9e058c1fb7fba2e521f862794
-SHA1: 41f24e1de044e1af64be32b03be35e32334cbeec
-SHA256: 26f217e5aae1ee466cbafa878acc4cb85b50f57aae80dcc1e04e903cda953081
+Homepage: https://github.com/pycqa/flake8
+Description: the modular source code checker: pep8 pyflakes and co
+ Real upstream flake8 pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/flake8_7.5.0-1+ocean1_all.deb
+Size: 115688
+MD5sum: 2715d6a9a5019d0d48aaacacb4706a34
+SHA1: 13228a98213c060413241a65fce2c917178a8fa3
+SHA256: 6f96fcd512b0f25c93c14eed113d302dcc59d88beaca3d7217bd84e5a304c320
 
 Package: flamegraph-svg-builder
 Version: 1.0.0-2+ocean1
@@ -29349,18 +29360,19 @@ SHA1: 7888658b15f89b576c8c6df2830469cd0938d45f
 SHA256: 7d4595f3f8540099097779a263f9482f2fdb51ccdf4a95a66b80942d73293865
 
 Package: fmt
+Version: 1:11.2.0-1+ocean1
 Architecture: aarch64
-Installed-Size: 824
-Maintainer: OceanStudio <archive@ocean.studio>
-Version: 1:11.2.0
-Homepage: https://ocean.studio
-Depends: libc++
-Description: Open-source formatting library for C++
-Filename: pool/main/fmt_11.2.0_aarch64.deb
-Size: 168704
-MD5sum: 5de82c527d538e01c075900f0df399da
-SHA1: 75e8063577ebf4149e0de13379819de30aaba1e0
-SHA256: f1915f999bb1d9188f1e7790c831e55ef10bfacc12dabcf73a831e949c58401a
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: libs
+Priority: optional
+Homepage: https://fmt.dev/
+Description: Open-source modern C++ formatting library (libfmt)
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/fmt_11.2.0-1+ocean1_aarch64.deb
+Size: 367048
+MD5sum: 87dffb432dd7fbe3199af567adeb2a18
+SHA1: f4ad56aeb5285cdf2400b76ad481adbb88f72393
+SHA256: dfe04f2a9e91807a1d7b122eb79d1f911affdac5a4948c01c218792b49ff956d
 
 Package: fontconfig
 Architecture: aarch64
@@ -33243,20 +33255,21 @@ SHA1: cfe54696a7f09d230dd118b01d92fb7f87cd1e2a
 SHA256: 5f1a792a6945c21bb03338f261539f2605a124c3591d5b6ac559ec365f49dd57
 
 Package: git-filter-repo
-Version: 1.0.0-1
+Version: 2.47.0-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Depends: nix-ocean
-Description: networking, servers, databases, services and DevOps - git-filter-repo
- Open-source bridge to nixpkgs#git-filter-repo; invokes upstream command git-filter-repo on demand.
- No network activity or source download is performed by APT maintainer scripts.
-Filename: pool/main/git-filter-repo_1.0.0-1_all.deb
-Size: 1106
-MD5sum: 67062aa668f2e10fff0c3fb2ba0b556e
-SHA1: edef82235c9a50e37bc13688a3ba59587b099458
-SHA256: 106d1947a45b6de07cf02b153b1503a564727ae55b05eaa9799970a24353edda
+Depends: python
+Homepage: https://github.com/newren/git-filter-repo
+Description: Quickly rewrite git repository history
+ Real upstream git-filter-repo pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/git-filter-repo_2.47.0-1+ocean1_all.deb
+Size: 65264
+MD5sum: c310b50acfefb9339b26e3c91d070453
+SHA1: 3f638718bef41d29aa4d88e92cbc0bf7e80fca0b
+SHA256: 451c58791eb8cd64047673b404592dadc73acea0be85179ecd11b3e175b4a1f6
 
 Package: git-gitk
 Architecture: aarch64
@@ -37588,20 +37601,21 @@ SHA1: 63bce75561bb98bd57267793f8efc5ac6745369a
 SHA256: a1bc8222f15d138ff047d575bb2c5d5535acf5de3266bf23b1b87fb6d53e7cc2
 
 Package: httpstat
-Version: 1.3.1
+Version: 2.0.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Visualizes curl statistics in a clear format
 Depends: python
-Filename: pool/main/httpstat_1.3.1_all.deb
-Size: 964
-MD5sum: f812eff36b17f6ee3c8c800ec446e972
-SHA1: 657211ac827b8ca0c2c6fb26caf8d4c3f217a289
-SHA256: f274d53034a8d08db9ce3a193d3751683cf9599a14e3298c279f18d1d707b5af
+Homepage: https://github.com/reorx/httpstat
+Description: curl statistics made simple
+ Real upstream httpstat pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/httpstat_2.0.0-1+ocean1_all.deb
+Size: 10876
+MD5sum: 57318a709d1fb5afc6bdf120e544e08b
+SHA1: 23210f9ab9499e6ef02fcceaf456a2bb4c31c1f6
+SHA256: a3a4d860d6e7f9459d4856fb393b27c2ccbad7c5e04a21e59d62787b6831dcb4
 
 Package: httpx-auth-basic
 Version: 1.0.0-1
@@ -39026,19 +39040,21 @@ SHA1: bb3b18947b4894d5b18e6419537107062fc55d2c
 SHA256: c73e23b9c090fda4a5efcb81665e8d891c9c0df612f56f88bc7ca5140da6607c
 
 Package: invoke
-Version: 1.0.0-1
+Version: 3.0.4-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
-Section: devel
+Section: utils
 Priority: optional
-Depends: pipx, python
-Description: coding, testing, docs and web-development ecosystem - invoke
- Functional isolated upstream invoke launcher. APT installation itself performs no network access.
-Filename: pool/main/invoke_1.0.0-1_all.deb
-Size: 748
-MD5sum: 8368aa949d74d397313c1502e157b881
-SHA1: 0763006c0984b98c7367c045a43717f0af585a4a
-SHA256: faf16712fb959769ed29deb6ac5146ae547247a697d4d4f158b981d1eeabf79d
+Depends: python
+Homepage: https://pypi.org/project/invoke/
+Description: Pythonic task execution
+ Real upstream invoke pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/invoke_3.0.4-1+ocean1_all.deb
+Size: 120968
+MD5sum: 61c3f3831d2b1d3c70f4a2e84ff76fa3
+SHA1: 8f19c47bb476f9c5bb033e20416377061ddc7e2f
+SHA256: 97f258fc1aeff781d584e8c22e9ce7ffc942f7d6900a116cbe790c5f6c8dc552
 
 Package: invoke-help
 Version: 1.0.0-1
@@ -39610,20 +39626,21 @@ SHA1: ce8d93de15716b9701b71a2c6dfb64ff5cd2a622
 SHA256: 68ce8a76d4dfd6b41e38928fc9f2a5cea8295da274e021734698d83d6541288e
 
 Package: iredis
-Version: 1.15.0
+Version: 1.16.1-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Interactive Redis terminal with auto-completion
 Depends: python
-Filename: pool/main/iredis_1.15.0_all.deb
-Size: 954
-MD5sum: fe66a173ef81c87f95a618ef6afa7157
-SHA1: beeab9d20b255f796e0d43b72d684210993b5808
-SHA256: 2436d5aee02db36a443257644d522dc30ba612b6aacc5187b837e7c003d5cb1c
+Homepage: https://github.com/laixintao/iredis
+Description: Terminal client for Redis with auto-completion and syntax highlighting.
+ Real upstream iredis pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/iredis_1.16.1-1+ocean1_all.deb
+Size: 2263904
+MD5sum: e2277827f895102562ac20843fdfd83f
+SHA1: 642423858de812604c07c7749c9f39352856b021
+SHA256: aad13ade5d5b70e24eadd9597d23e1cd0d5ba8244d8f6b0ca94f31fb010ecfc1
 
 Package: irq-cpu-affinity-view
 Version: 1.0.0-2+ocean1
@@ -39703,20 +39720,21 @@ SHA1: 9360039079584af5b2e6680f0d23f4d45b03617f
 SHA256: db42f5114e5d30548e298b639d2fa51c3ab5e458ab5c8130bf448264297a1e35
 
 Package: isort
-Version: 5.13.2
+Version: 9.0.2-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Python utility to sort imports alphabetically
 Depends: python
-Filename: pool/main/isort_5.13.2_all.deb
-Size: 954
-MD5sum: cc22e2294cacd3cecbdac09e0c8c05a6
-SHA1: 0c4813f4f07f76d4e47f31ac4b0876f27769202f
-SHA256: a129f1a8f45dc21297ad30db437caf3bb55122f64b27b9806da81b209c5a643a
+Homepage: https://isort.readthedocs.io/
+Description: A Python utility / library to sort Python imports.
+ Real upstream isort pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/isort_9.0.2-1+ocean1_all.deb
+Size: 71548
+MD5sum: 04ad20cb32c703226edc7c2b22b6c686
+SHA1: fd134ed39dbf639ff13c8d6dd3b467432de4fb3e
+SHA256: a47ed1e731502e8923aba29726f38112d41512072a8a41a04d39a5657777c65a
 
 Package: istioctl
 Version: 1.0.0-1
@@ -42096,17 +42114,17 @@ Package: less
 Architecture: aarch64
 Installed-Size: 404
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 704
+Version: 704+ocean1
 Homepage: https://www.greenwoodsoftware.com/less/
 Depends: ncurses, pcre2
 Essential: yes
 Replaces: lazyread
 Description: Terminal pager program used to view the contents of a text file one screen at a time
-Filename: pool/main/less_704_aarch64.deb
-Size: 138800
-MD5sum: 674ca28b9d1f57aca44693dc2139a330
-SHA1: bd1e214b7d9468fd30c8ce2f449f449d52850e21
-SHA256: 08f87a8677a3ede32a4aede89453ce7d6851528486f681e400e0548e84edbb6b
+Filename: pool/main/less_704+ocean1_aarch64.deb
+Size: 138720
+MD5sum: 6fcb4a59d2cc682d2c4b0498e0281726
+SHA1: f7d6a5b538f2a58b95676cfefda2e10a4d42732e
+SHA256: 0f5006ec791ec9c3447ae5daa39e44d6f7a9ff4825c23958d8f3a611aeb931b6
 
 Package: leveldb-log-inspector
 Version: 1.0.0-2+ocean1
@@ -45528,20 +45546,19 @@ SHA1: 43320fa061f492c6cf764a6f0a58976dde21c61e
 SHA256: b797481f4b9568b18f028d1083760eca1c304a870d5ddf0bfa21a81532bec340
 
 Package: libzopfli
+Version: 1.0.3-6+ocean1
 Architecture: aarch64
-Installed-Size: 368
-Maintainer: OceanStudio <archive@ocean.studio>
-Version: 1.0.3-5
-Homepage: https://ocean.studio
-Breaks: libzopfli-dev
-Depends: libc++
-Replaces: libzopfli-dev
-Description: New zlib compatible compressor library
-Filename: pool/main/libzopfli_1.0.3-5_aarch64.deb
-Size: 119100
-MD5sum: cce1118520f8ba17db5a381d125429d9
-SHA1: 614993d87d067e8741648c540e9c2da9fc268f46
-SHA256: 86c80fd18bdaa79da19dfc17f0883ffb640c07670d5b74c2e7d253c31d34d527
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: libs
+Priority: optional
+Homepage: https://github.com/google/zopfli
+Description: Google Zopfli zlib/gzip/deflate compression library and tools
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/libzopfli_1.0.3-6+ocean1_aarch64.deb
+Size: 367076
+MD5sum: f2cef2292d07dc00667eb4fb82c86b8c
+SHA1: 207d269b24251914d6065ae3c7dbd239da5e37ff
+SHA256: ccb2088dc9387616362802b2a0708c33e07ab2648fab8c642912a5094725fddc
 
 Package: license-compatibility
 Version: 1.0.0-2+ocean1
@@ -45716,20 +45733,21 @@ SHA1: 1efb021870df7b2d9982a69a255ff5fb1357ee04
 SHA256: abb65fe2f2b78e83b8472590dbfad4ba3cf0d8767b66a03f16538eca4a6501eb
 
 Package: linkchecker
-Version: 10.4.0
+Version: 10.6.0-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Comprehensive website validator and broken link finder
 Depends: python
-Filename: pool/main/linkchecker_10.4.0_all.deb
-Size: 978
-MD5sum: a9f209daf05770729b84af8f835fca30
-SHA1: d17d03c7842ea2a2d093908056a7df8c044a36eb
-SHA256: 3123b63390959f3d8b43b38ded031ce10d68e4ddd2c5e6f6eb4cf4d7504e81d7
+Homepage: https://linkchecker.github.io/linkchecker/
+Description: check links in web documents or full websites
+ Real upstream LinkChecker pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/linkchecker_10.6.0-1+ocean1_all.deb
+Size: 816308
+MD5sum: 1f444ca913df68d1485cc525ffbe7c65
+SHA1: fad96f6498469633d170f8c1250d28e3cec94373
+SHA256: 43c38b78fe2ab3595f720a4f1664498b10e8600d47c631e7a7b873924a272bbd
 
 Package: linker-script-parser
 Version: 1.0.0-2+ocean1
@@ -46393,6 +46411,21 @@ SHA1: c46afcbcd420d12b8371fc332282ea8bcc2b4684
 SHA256: 4a67e0144b17799d0c8ab631e6dfe104cb89b4a15a70802d6068d92a93265fde
 
 Package: lua
+Version: 5.4.7-1+ocean1
+Architecture: aarch64
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: interpreters
+Priority: optional
+Homepage: https://www.lua.org/
+Description: Lua 5.4.7 embeddable scripting language interpreter and bytecode compiler
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/lua_5.4.7-1+ocean1_aarch64.deb
+Size: 167120
+MD5sum: 82060899a34c15a48a459e59e790b472
+SHA1: 7e595631749f2a35410c72162f7d2f5936cf39c7
+SHA256: 0e19b29097fbf4fd9674230087055471ce61b9a211a348a58d216cf55d0741b7
+
+Package: lua
 Version: 1.0.0-1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
@@ -46412,30 +46445,30 @@ Package: lua54
 Architecture: aarch64
 Installed-Size: 1016
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 5.4.8-10
+Version: 5.4.8-10+ocean1
 Homepage: https://www.lua.org/
 Breaks: liblua-dev, liblua54
 Replaces: liblua-dev, liblua54
 Description: Lua scripting language 5.4.x
-Filename: pool/main/lua54_5.4.8-10_aarch64.deb
-Size: 161036
-MD5sum: 1df2ef07b8f63b219f4b5a6e09e662e3
-SHA1: 159c6cd3b86aec6828a41f8dfe2badb966ebf1f4
-SHA256: c52a5ae7bce8ca71480c64b5cd8827cdbc2c3911f39b06377903a6cd1a815100
+Filename: pool/main/lua54_5.4.8-10+ocean1_aarch64.deb
+Size: 161536
+MD5sum: ab94619af42971640162a9d4e8b33b8a
+SHA1: 068f83587684e0423eb7d0a3b113abdd7c063b68
+SHA256: f23362a90455c04eadf2bdce02afeb7110503bc92d75c79275231b44c4e5a805
 
 Package: lua54-static
 Architecture: aarch64
 Installed-Size: 988
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 5.4.8-10
+Version: 5.4.8-10+ocean1
 Homepage: https://www.lua.org/
-Depends: lua54 (= 5.4.8-10)
+Depends: lua54 (= 5.4.8-10+ocean1)
 Description: Static libraries for lua54
-Filename: pool/main/lua54-static_5.4.8-10_aarch64.deb
-Size: 131596
-MD5sum: 7285edf670ddf53531cd6e056377ced2
-SHA1: 5ea45a5b64b30d3dd225417e60b9a892c4b803e1
-SHA256: 729701770773a84aad80f0a537c35902300ed6a33035ce487080e77228a93fd2
+Filename: pool/main/lua54-static_5.4.8-10+ocean1_aarch64.deb
+Size: 131748
+MD5sum: 92edacfdd4e34b0c54d47b3031339441
+SHA1: cf668a0ab83d7aa4dcdfb2d59ddfb3178ab184a9
+SHA256: 78f99962f9786e86d771f8fd2da1361f84033fbe398c74a6b50203e5712716b6
 
 Package: luacheck
 Version: 1.1.0
@@ -46496,6 +46529,21 @@ Size: 167466
 MD5sum: c4de961339e2e423cedcc3be89b1070d
 SHA1: 9e7c2c12540a5c974c316cea9168ec6b15829e85
 SHA256: d6c8351ab4031ee82b47aceed662282304a47500b1e655565cc474cdaf674f0b
+
+Package: luau
+Version: 0.751-1+ocean1
+Architecture: aarch64
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: interpreters
+Priority: optional
+Homepage: https://luau.org/
+Description: Luau 0.751 fast, small, safe, gradually typed embeddable scripting language (luau & luau-analyze)
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/luau_0.751-1+ocean1_aarch64.deb
+Size: 1887204
+MD5sum: b4b4b2f7d2d3f3b411bf37ea8a90e5ac
+SHA1: 4829f71031c9f8aac5999ede0a944621fbb3299d
+SHA256: ae1390fe1218eb5a037b0dfc9fae531086b19f5c1d0fdad13a30a0d67d68acd3
 
 Package: lut-color-cube-parser
 Version: 1.0.0-2+ocean1
@@ -48295,14 +48343,14 @@ Package: micro
 Architecture: aarch64
 Installed-Size: 14124
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 2.0.15-2
+Version: 2.0.15-2+ocean1
 Homepage: https://micro-editor.github.io/
 Description: Modern and intuitive terminal-based text editor
-Filename: pool/main/micro_2.0.15-2_aarch64.deb
-Size: 3853740
-MD5sum: f719e4026f4fe46228dfb16872a191b6
-SHA1: 72615635e876a06bb16351f7788f3df4c1ac730a
-SHA256: 07ffbce8709fe397dd033b4ea03fd1861384874b10cb260270c33598d8c21b04
+Filename: pool/main/micro_2.0.15-2+ocean1_aarch64.deb
+Size: 3852404
+MD5sum: 0ff38f0aa7f944ce5b2d1cf615818ba8
+SHA1: e40da3b31301034531a147101fda8bc412318b90
+SHA256: 807320dfbb8b0cc0ab3e4dbb332b899dce6ae3be88ac85a6d021913b836609d7
 
 Package: midi-track-event-view
 Version: 1.0.0-2+ocean1
@@ -50161,15 +50209,15 @@ Package: nano
 Architecture: aarch64
 Installed-Size: 1036
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 9.2-1
+Version: 9.2-1+ocean1
 Homepage: https://www.nano-editor.org/
 Depends: libandroid-support, ncurses, libmagic
 Description: Small, free and friendly text editor
-Filename: pool/main/nano_9.2-1_aarch64.deb
-Size: 241112
-MD5sum: bdcff64e0965fcc52684653c53a90f1f
-SHA1: 1e6822d9bee073d30e6c728e514889283212ed40
-SHA256: b03cc8079260b1f2807d1fe67de0f14eb391907c777bc2d6c0c970202ec79f47
+Filename: pool/main/nano_9.2-1+ocean1_aarch64.deb
+Size: 241100
+MD5sum: 9e8c184127f77ca3124fcdda265a2132
+SHA1: c1478ae14544af56ea407c11820b8fee2d761f81
+SHA256: 28793afad74adfcd42456f19d6a48eb92d0164c0a56093ee0dc57fbaf3250a76
 
 Package: nanoid-collision-calc
 Version: 1.0.0-2+ocean1
@@ -54426,19 +54474,19 @@ SHA1: 36b0e00d371e263c78d703ecb973ccec4dd9fc7a
 SHA256: 2b1d65ce5b5c1da047ac46d2e11bf75738d3552d6c8daa6c54e900fa4936307a
 
 Package: ocean-ai-dev-superpack
-Version: 1.0.0-1
+Version: 1.0.0-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: metapackages
 Priority: optional
-Depends: ai-agent-ecosystem-suite (= 1.0.0-1), coding-ecosystem-suite (= 1.0.0-1), ai-pipeline-utility-suite (= 1.0.0-1)
+Depends: ai-agent-ecosystem-suite (= 1.0.0-1), coding-ecosystem-suite (= 1.0.0-1+ocean1), ai-pipeline-utility-suite (= 1.0.0-1)
 Description: Ocean AI and developer ecosystem superpack
  Installs the complete Ocean capability shard.
-Filename: pool/main/ocean-ai-dev-superpack_1.0.0-1_all.deb
-Size: 608
-MD5sum: 8c432da3f5d8f055fd876188a11b426f
-SHA1: 707ccd62010c2b87b18d1cfd4505bc4ebe370d18
-SHA256: 4c04c8c1d4dc3e3d29dcf435ebf6ac64c852ee3c55e0cf388377fdfcce21b053
+Filename: pool/main/ocean-ai-dev-superpack_1.0.0-1+ocean1_all.deb
+Size: 804
+MD5sum: 9c4959d8591b08cfc93a36d91c78eac1
+SHA1: b18009c4d5ecf05cae8af6aeb0bde93cb9f55b51
+SHA256: 965aaa2e16da2d0fa9058f46fc40312e6db5345c045ba3598d741a450b6ec140
 
 Package: ocean-api
 Version: 1.0.0-1
@@ -80906,7 +80954,7 @@ Package: python
 Architecture: aarch64
 Installed-Size: 26172
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 3.14.6-1
+Version: 3.14.6-1+ocean1
 Homepage: https://python.org/
 Breaks: python2 (<= 2.7.15), python-dev
 Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib, zstd
@@ -80915,11 +80963,11 @@ Replaces: python-dev
 Provides: python3
 Suggests: python-tkinter
 Description: Python 3 programming language intended to enable clear programs
-Filename: pool/main/python_3.14.6-1_aarch64.deb
-Size: 4816320
-MD5sum: e9018dd5086b4fcd8e46b7174ab9b08a
-SHA1: 3f24a24a6171eeabe1b6712babb14b0a731ba72e
-SHA256: 20d377c1ff164dc0e729016728c8910cb616de83e7858deb9ab808ce1d094f13
+Filename: pool/main/python_3.14.6-1+ocean1_aarch64.deb
+Size: 4813704
+MD5sum: 8667ca7360101d7e5cdf5f920120c15a
+SHA1: 0212412d7f0cd8afb418e994e0b4f9d372fd966b
+SHA256: 1fd7034dc9e8ee3645ad3bfe14f39361570a6f36b77e907f432bc2f937ab709a
 
 Package: python-aiofiles
 Version: 25.1.0-1+ocean2
@@ -81480,17 +81528,17 @@ Package: python-ensurepip-wheels
 Architecture: all
 Installed-Size: 1812
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 3.14.6-1
+Version: 3.14.6-1+ocean1
 Homepage: https://python.org/
-Depends: python (= 3.14.6-1)
+Depends: python (= 3.14.6-1+ocean1)
 Breaks: python (<< 3.11.1-3)
 Replaces: python (<< 3.11.1-3)
 Description: Wheels for Python ensurepip
-Filename: pool/main/python-ensurepip-wheels_3.14.6-1_all.deb
+Filename: pool/main/python-ensurepip-wheels_3.14.6-1+ocean1_all.deb
 Size: 1740108
-MD5sum: b8a06885923775ddf709c95e4d411d40
-SHA1: 089310a441fec284cef9056c1f7a489991dc4439
-SHA256: 957ec78a10a30a9e94bc19d409f1d7f4fc61dd4e7a5b5b45b523bb804c56deb3
+MD5sum: 90b611b72dfce87b8e01f518a605ac00
+SHA1: 68c754ffeb44b0f2f7e97b87a497e354dda604d7
+SHA256: aec5302e5adaf83e1a9446788e4ed6740c61022fb886b41ddc41cb5985cd5755
 
 Package: python-exceptiongroup
 Version: 1.3.1-1+ocean2
@@ -82847,15 +82895,15 @@ Package: python-static
 Architecture: aarch64
 Installed-Size: 51960
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 3.14.6-1
+Version: 3.14.6-1+ocean1
 Homepage: https://python.org/
-Depends: python (= 3.14.6-1)
+Depends: python (= 3.14.6-1+ocean1)
 Description: Static libraries for python
-Filename: pool/main/python-static_3.14.6-1_aarch64.deb
-Size: 7717068
-MD5sum: d5b23a3f7fa10f101b1cc4e0e09b3a96
-SHA1: f8753bbbaffd91f3261ad1ac2faa4072cfae219e
-SHA256: 5c0db196253fe143eabe7eda52a6c18d41cbf9f79a7c827d35145e8a6d63b5c4
+Filename: pool/main/python-static_3.14.6-1+ocean1_aarch64.deb
+Size: 7719816
+MD5sum: 5ac0da551cafc0358503a549aaa924c9
+SHA1: 0a98d8367d9d4125a6e1e61412654444f9e44ff1
+SHA256: efc044b9dc6d510e38ca7e618c3c2e1c46f14faf66c1a6d5b39749871225060b
 
 Package: python-structlog
 Version: 26.1.0-1+ocean2
@@ -82906,17 +82954,17 @@ Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2640
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 3.14.6-1
+Version: 3.14.6-1+ocean1
 Homepage: https://python.org/
-Depends: tcl, tk, python (= 3.14.6-1)
+Depends: tcl, tk, python (= 3.14.6-1+ocean1)
 Breaks: python (<< 3.11.1-3)
 Replaces: python (<< 3.11.1-3)
 Description: Tkinter support for Python 3
-Filename: pool/main/python-tkinter_3.14.6-1_aarch64.deb
-Size: 507096
-MD5sum: c8382d6fe7e8ff11a3d549da108de630
-SHA1: 60cc5ac8fef49c9e8b2271ba7eb92bce29d61d6e
-SHA256: 990912e00fec3be9c3343790ff555ac9109c3914f3b6e8ff5b251f12dfe1b0d9
+Filename: pool/main/python-tkinter_3.14.6-1+ocean1_aarch64.deb
+Size: 507160
+MD5sum: 3d3d4926bd811383bd36e6573bd765f1
+SHA1: 851608a6d7d28052402285fa656653057c7c92ca
+SHA256: 55b6b87bb2973b15466eaad5b45cf8137a92367d404ad6cd914769eadb2964a6
 
 Package: python-toml
 Version: 0.10.2-1+ocean2
@@ -88453,20 +88501,21 @@ SHA1: 2f75680fe6992162269a3da341523224d0660b8f
 SHA256: 220c9ef86f51598cbcf8cd12c1ab04a4c19c8e5df2dbaa08516599fefad34c34
 
 Package: speedtest-cli
-Version: 2.1.3
+Version: 2.1.3-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Command line interface for testing internet bandwidth
 Depends: python
-Filename: pool/main/speedtest-cli_2.1.3_all.deb
-Size: 974
-MD5sum: ac23a4f0ed93110f64ff0a1d85d56026
-SHA1: 955d11c0cfcd2a45a82ac3fb391c99164ada946f
-SHA256: 1b116d0d8e78d7c1245d14b2c07b9908117ef8a1e2cf6eb8cabab7e19a84b25e
+Homepage: https://github.com/sivel/speedtest-cli
+Description: Command line interface for testing internet bandwidth using speedtest.net
+ Real upstream speedtest-cli pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/speedtest-cli_2.1.3-1+ocean1_all.deb
+Size: 21296
+MD5sum: bb785c689962844f95cc151140a62954
+SHA1: e009e04dd95ccc435d99953a4b1d460cd4292c53
+SHA256: 6ebb94a5be2e9ebdce9bd49f644046a35a274615544399c13f93373ab03cc803
 
 Package: speedtest-cli-lite
 Version: 2.1.3-1
@@ -90711,20 +90760,21 @@ SHA1: a37f0ff18354844926933a45e5e98f9c06979ebd
 SHA256: 1bff1cbcd7e16ec250e4ce9e92c627696ff1c7e7a72538fc47eab32889fda2ae
 
 Package: supervisor
-Version: 1.0.0-1
+Version: 4.3.0-1+ocean1
 Architecture: all
 Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Depends: nix-ocean
-Description: networking, servers, databases, services and DevOps - supervisor
- Open-source bridge to nixpkgs#supervisor; invokes upstream command supervisord on demand.
- No network activity or source download is performed by APT maintainer scripts.
-Filename: pool/main/supervisor_1.0.0-1_all.deb
-Size: 1118
-MD5sum: e38d5c8bd0d8dc747b9f661514165392
-SHA1: b677b8e0301be23d70b08ed18db0d9290880aac3
-SHA256: d42e54be5812baa65ead87086c93bd917adc78d1082ce97f0b5301c6fbdcaf4d
+Depends: python
+Homepage: http://supervisord.org/
+Description: A system for controlling process state under UNIX
+ Real upstream supervisor pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/supervisor_4.3.0-1+ocean1_all.deb
+Size: 226936
+MD5sum: ac5cd2c797a2032f3397126c96e48089
+SHA1: bde9788fc85b475c287c3d09a2d4869f3a11c04c
+SHA256: 2387dff51487a122d54907024adf7233338efd0717315351d629756d0ca28e90
 
 Package: suricata-rule-tester
 Version: 1.0.0-2+ocean1
@@ -93905,20 +93955,19 @@ SHA1: af9d85a343eaec4a838bec9041f1d881db28993d
 SHA256: 6ff0392485828998cad6926aca58b1c7172c9b68cb4e8207013ec38167233bab
 
 Package: tinycc
-Version: 0.9.27
+Version: 0.9.27-1+ocean1
 Architecture: aarch64
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
-Section: utils
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: devel
 Priority: optional
-Homepage: https://ocean.studio
-Description: Tiny C Compiler generating code at lightning speed
-Provides: tcc
-Filename: pool/main/tinycc_0.9.27_aarch64.deb
-Size: 1028
-MD5sum: 6162872b4d6bc6397cb48d7bb471798a
-SHA1: f5bc8cde30ff72b76ce3b3e11c33e020ba8c30a5
-SHA256: e18822c81df4f270fd2267177d6285bf9ed5b4d7d02399765b9ed6b32086a997
+Homepage: https://bellard.org/tcc/
+Description: Tiny C Compiler (tcc) compiled cleanly for Android aarch64
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/tinycc_0.9.27-1+ocean1_aarch64.deb
+Size: 150408
+MD5sum: a10797069fde22bda502d1448b94aa5c
+SHA1: 980f04c80a7346ebd4ab4a94047fe7697894f487
+SHA256: ba2bc24b7d696c14416572fd2c5261e2b15f27fe2cf18183e526350b0647dd47
 
 Package: tinyproxy
 Version: 1.0.0-1
@@ -94432,17 +94481,19 @@ SHA1: a84a8dced3fe70e7b867da40ba293b44bd176311
 SHA256: 6d3cce42799eb93673b9c27ddfa26063a8e503a025bc7375b449d0dcfda05c83
 
 Package: tree
-Version: 2.1.3
+Version: 2.2.1-1+ocean1
 Architecture: aarch64
-Maintainer: OceanStudio <archive@ocean.studio>
-Installed-Size: 95
-Homepage: https://ocean.studio
-Description: Directory listing program displaying a depth indented list of files
-Filename: pool/main/tree_2.1.3_aarch64.deb
-Size: 30840
-MD5sum: 146b7f6823fa667545c8e13413653dec
-SHA1: 7205ac60e7268e85d6205135b0845e27aa549fc1
-SHA256: 65108e13ff1e0a8095f6af5714cf3737e3b533a231a103b7b09161d8a12f08d4
+Maintainer: OceanStudio <packages@ocean.studio>
+Section: utils
+Priority: optional
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Description: Recursive directory listing command producing indented depth trees
+ Compiled cleanly from pinned official upstream source for Ocean Studio Android API 28.
+Filename: pool/main/tree_2.2.1-1+ocean1_aarch64.deb
+Size: 27532
+MD5sum: 7357bd9394dada3c3ed03446d394adba
+SHA1: be59d0e23a61527a8d4d43769ad106443ff240a9
+SHA256: 1a69c56efc2f133448e56e2629fcca1a3f2182232fd70d6d513022f0b3d00a90
 
 Package: tree-sitter-cli
 Version: 0.25.3
@@ -96547,32 +96598,32 @@ Package: util-linux
 Architecture: aarch64
 Installed-Size: 4536
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 2.42.1-4
+Version: 2.42.1-4+ocean1
 Homepage: https://en.wikipedia.org/wiki/Util-linux
 Breaks: util-linux-dev
 Depends: libandroid-glob, libandroid-posix-semaphore, libcap-ng, libsmartcols, ncurses, zlib
 Essential: yes
 Replaces: util-linux-dev
 Description: Miscellaneous system utilities
-Filename: pool/main/util-linux_2.42.1-4_aarch64.deb
-Size: 786856
-MD5sum: 2772139d91bb5f1d62f808dd2bc25418
-SHA1: efd1c228a799cb654c3c9d283ca84019dca5cb4b
-SHA256: 5f8e72f0d99224de00e0416b7dd0336ab41a51788f14d118679af0231d229c30
+Filename: pool/main/util-linux_2.42.1-4+ocean1_aarch64.deb
+Size: 787224
+MD5sum: 4a019404877f815632034626077b5408
+SHA1: eb15d642d119b5c12bf4d0f30a57d59d4cbcbfd0
+SHA256: f74b57ec2119f812aaffb9ca6b35d66344a029c98e38b7d11035e55d2c91ea7d
 
 Package: util-linux-static
 Architecture: aarch64
 Installed-Size: 3296
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 2.42.1-4
+Version: 2.42.1-4+ocean1
 Homepage: https://en.wikipedia.org/wiki/Util-linux
-Depends: util-linux (= 2.42.1-4)
+Depends: util-linux (= 2.42.1-4+ocean1)
 Description: Static libraries for util-linux
-Filename: pool/main/util-linux-static_2.42.1-4_aarch64.deb
-Size: 436416
-MD5sum: a0c5f6e5e672d410a7339c3188aabc04
-SHA1: 47ab727d4c2b7e4fdfbdd07e066b609aafc68915
-SHA256: 692c29e7d1ae1cb60757392df45687f078b5b9645a05d191e2b0b1abd681796c
+Filename: pool/main/util-linux-static_2.42.1-4+ocean1_aarch64.deb
+Size: 436436
+MD5sum: a8cb507d9084d50d337b6640a99f2352
+SHA1: c77985cdb7473402404b5a47140f4fb6358da935
+SHA256: 912b06354351604917e93109b9ca14b8c738c6e2ebfcfe4dd1fa886f2cdcac22
 
 Package: util-net-cidr-info
 Version: 1.0.0-1
@@ -97837,7 +97888,7 @@ Package: vim
 Architecture: aarch64
 Installed-Size: 35268
 Maintainer: OceanStudio <maintainer@ocean.studio>
-Version: 9.2.1000
+Version: 9.2.1000+ocean1
 Homepage: https://www.vim.org
 Breaks: vim-python, vim-runtime
 Depends: libiconv, libsodium, ncurses
@@ -97847,11 +97898,11 @@ Replaces: vim-python, vim-runtime
 Provides: vim-python
 Suggests: luajit, perl, python, ruby, tcl
 Description: Vi IMproved - enhanced vi editor
-Filename: pool/main/vim_9.2.1000_aarch64.deb
-Size: 6798440
-MD5sum: 9ebae7fa6a9be0e1b90c0920ff69f47c
-SHA1: 34f22d64e883f8b800a47d67b65b0e5121bb20c9
-SHA256: 8ee85d0c6e1a7423c124eb712db95f6d11bbf530a27a7a6e757ddc7445b9d02c
+Filename: pool/main/vim_9.2.1000+ocean1_aarch64.deb
+Size: 6798224
+MD5sum: a0aa54c955fd05834d944e4662f3ec09
+SHA1: abd0fece289909249f8d1a9aab0d3c88d606a3fb
+SHA256: f013d14294f654aa68bf63c44186ee34c21b7540e9785618eb56318960416420
 
 Package: virtual-memory-size-view
 Version: 1.0.0-2+ocean1
@@ -98839,20 +98890,21 @@ SHA1: cc04ee42bb15784dc3530a6553abd418a0e02ae4
 SHA256: b4e3f362454d8ba602e88a34214eac6313fb96b8c6b1fa1fe32deeb09a333f93
 
 Package: wafw00f
-Version: 2.2.0
+Version: 2.4.2-1+ocean1
 Architecture: all
-Maintainer: OceanStudio <maintainer@ocean.studio>
-Installed-Size: 1
+Maintainer: OceanStudio <packages@ocean.studio>
 Section: utils
 Priority: optional
-Homepage: https://ocean.studio
-Description: Web Application Firewall fingerprinting tool
 Depends: python
-Filename: pool/main/wafw00f_2.2.0_all.deb
-Size: 982
-MD5sum: 47c59f778bc1d03d9b0dd268a6f9ac2b
-SHA1: bcc18475aadead6d0fe02f2ba1e4c9f45c943cbf
-SHA256: 77dcfc0d90115d4071ae4a33d552c2cb3a0574ce83311e6bd080775ecb62c198
+Homepage: https://github.com/enablesecurity/wafw00f
+Description: The Web Application Firewall Fingerprinting Toolkit
+ Real upstream wafw00f pure-Python release packaged for Ocean Studio
+ using SHA-256-verified wheels from PyPI.
+Filename: pool/main/wafw00f_2.4.2-1+ocean1_all.deb
+Size: 377280
+MD5sum: 2660acb4ff2c3725980c445d08d6162f
+SHA1: d6866f07a772c1eedfb2d446af6b1a162172bc53
+SHA256: bc54d74c32d1538615c0f6f6bcbe3df58c57f259f196d6cd3379e09bfb51c8fa
 
 Package: wakeonlan-magic
 Version: 0.4.0-1
