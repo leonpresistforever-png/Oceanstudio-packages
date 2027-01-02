@@ -8,15 +8,25 @@ import { registration } from './registrations.mjs';
 
 export class Authorization {
   constructor(store, providers) { this.store = store; this.providers = providers; this.pending = new Map(); }
-  async begin(provider, redirectUri) {
+  async begin(provider, redirectUri, overrides = {}) {
     let profile = this.providers.profiles[provider];
     if (!profile) throw new UpstreamError(400, 'Unknown account authorization adapter');
-    profile = await registration(profile, this.store);
+    const customClientId = typeof overrides?.clientId === 'string' ? overrides.clientId.trim() : '';
+    const customClientSecret = typeof overrides?.clientSecret === 'string' ? overrides.clientSecret.trim() : '';
+    const customScope = typeof overrides?.scope === 'string' ? overrides.scope.trim() : '';
+    if (customClientId) {
+      profile = { ...profile, clientId: customClientId, clientSecret: customClientSecret || undefined,
+        ...(customScope ? { scope: customScope } : {}) };
+    } else {
+      profile = await registration(profile, this.store);
+      if (customClientSecret) profile = { ...profile, clientSecret: customClientSecret };
+      if (customScope) profile = { ...profile, scope: customScope };
+    }
     const redirect = new URL(redirectUri);
     if (redirect.protocol !== 'http:' || !['localhost', '127.0.0.1'].includes(redirect.hostname)
       || redirect.username || redirect.password || redirect.search || redirect.hash || !redirect.port
       || !['/callback', '/auth/callback'].includes(redirect.pathname)) throw new UpstreamError(400, 'Authorization requires its bound loopback callback');
-    if (provider === 'codex' && redirect.href !== 'http://localhost:1455/auth/callback') throw new UpstreamError(400, 'The Codex native client requires localhost:1455/auth/callback');
+    if (provider === 'codex' && !customClientId && redirect.href !== 'http://localhost:1455/auth/callback') throw new UpstreamError(400, 'The Codex native client requires localhost:1455/auth/callback');
     const now = Date.now();
     for (const [key, value] of this.pending) if (value.expiresAt < now) this.pending.delete(key);
     if (this.pending.size >= 16) throw new UpstreamError(429, 'Too many pending authorizations');

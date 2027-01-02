@@ -29,6 +29,38 @@ export async function read(response, limit = 16 * 1024 * 1024) {
   }
   return Buffer.concat(chunks).toString('utf8');
 }
+export function parseUpstreamErrorMessage(body, status) {
+  if (!body || typeof body !== 'object') return `Upstream HTTP ${status}`;
+  const errObj = typeof body.error === 'object' && body.error ? body.error : null;
+  let base = errObj?.message ?? (typeof body.error === 'string' ? body.error : body.message);
+  if (typeof base !== 'string' || !base.trim()) base = `Upstream HTTP ${status}`;
+  const extras = [];
+  if (typeof errObj?.status === 'string' && errObj.status.trim() && !base.includes(errObj.status)) {
+    extras.push(errObj.status.trim());
+  }
+  const details = Array.isArray(errObj?.details) ? errObj.details : [];
+  for (const d of details) {
+    if (!d || typeof d !== 'object') continue;
+    if (typeof d.reason === 'string' && d.reason.trim()) extras.push(`reason=${d.reason.trim()}`);
+    const meta = d.metadata && typeof d.metadata === 'object' ? d.metadata : null;
+    for (const key of ['validation_url', 'appeal_url', 'verification_url']) {
+      const val = meta?.[key];
+      if (typeof val === 'string' && val.startsWith('https://') && !val.includes('code=') && !val.includes('access_token=')) {
+        extras.push(`${key}=${val}`);
+      }
+    }
+    if (Array.isArray(d.links)) {
+      for (const lnk of d.links) {
+        if (typeof lnk?.url === 'string' && lnk.url.startsWith('https://') && !lnk.url.includes('code=')) {
+          extras.push(`url=${lnk.url}`);
+          break;
+        }
+      }
+    }
+  }
+  const combined = extras.length ? `${base.trim()} [${extras.join('; ')}]` : base.trim();
+  return combined.slice(0, 700);
+}
 export async function json(url, options = {}) {
   const response = await open(url, options), text = await read(response);
   let body; try { body = JSON.parse(text); } catch {
@@ -37,8 +69,7 @@ export async function json(url, options = {}) {
   }
   if (response.statusCode < 200 || response.statusCode >= 300) {
     // Never return a provider's raw HTML or a URL containing an authorization code.
-    const message = body.error?.message ?? (typeof body.error === 'string' ? body.error : body.message);
-    throw new UpstreamError(response.statusCode, typeof message === 'string' ? message.slice(0, 500) : `Upstream HTTP ${response.statusCode}`, response.headers['retry-after']);
+    throw new UpstreamError(response.statusCode, parseUpstreamErrorMessage(body, response.statusCode), response.headers['retry-after']);
   }
   if (!body || typeof body !== 'object') throw Error('Upstream returned invalid JSON');
   return body;

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { PrivateStore, equal } from './store.mjs';
 import { Providers, profiles } from './providers.mjs';
 import { Authorization } from './oauth.mjs';
-import { safeEndpoint, read, UpstreamError } from './transport.mjs';
+import { safeEndpoint, read, parseUpstreamErrorMessage, UpstreamError } from './transport.mjs';
 
 export const VERSION = '1.0.0';
 const allowedFormats = ['openai', 'gemini', 'anthropic'];
@@ -66,9 +66,14 @@ export function createGateway({ directory, encryptionKey, password, providerProf
       try {
         const { format, response } = await adapters.request(route.account, route.model, request, controller.signal);
         if (response.statusCode < 200 || response.statusCode >= 300) {
-          const code = response.statusCode; await read(response, 1024 * 1024);
+          const code = response.statusCode;
+          const errText = await read(response, 1024 * 1024);
+          let parsedErr = {};
+          try { parsedErr = JSON.parse(errText); } catch { /* never emit raw HTML */ }
+          const detail = parseUpstreamErrorMessage(parsedErr, code);
           if (code === 429) cooldowns.set(route.account.id, Date.now() + Math.min(300000, Math.max(1000, Number(response.headers['retry-after'] ?? 10) * 1000)));
-          throw new UpstreamError(code, `Provider ${route.account.provider} returned HTTP ${code}`, response.headers['retry-after']);
+          const suffix = detail && detail !== `Upstream HTTP ${code}` ? `: ${detail}` : '';
+          throw new UpstreamError(code, `Provider ${route.account.provider} returned HTTP ${code}${suffix}`, response.headers['retry-after']);
         }
         route.account.lastUsedAt = Date.now(); store.save();
         if (request.stream === true) {
@@ -137,6 +142,14 @@ export function createGateway({ directory, encryptionKey, password, providerProf
       }
       let match = /^\/api\/oauth\/([A-Za-z0-9_-]+)\/(authorize|exchange)$/.exec(path);
       if (match?.[2] === 'authorize' && req.method === 'GET') return send(res, 200, await authorization.begin(match[1], url.searchParams.get('redirect_uri')));
+      if (match?.[2] === 'authorize' && req.method === 'POST') {
+        const value = await body(req);
+        return send(res, 200, await authorization.begin(match[1], value.redirectUri ?? value.redirect_uri, {
+          clientId: value.clientId ?? value.client_id,
+          clientSecret: value.clientSecret ?? value.client_secret,
+          scope: value.scope,
+        }));
+      }
       if (match?.[2] === 'exchange' && req.method === 'POST') return send(res, 200, await authorization.exchange(match[1], await body(req)));
       if (req.method === 'POST' && path === '/api/keys') { const value = await body(req); return send(res, 201, { key: store.issueKey(value.allowedConnections, value.name) }); }
       match = /^\/api\/providers\/([A-Za-z0-9_-]+)(\/models)?$/.exec(path);

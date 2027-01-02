@@ -14,36 +14,42 @@ const ANTIGRAVITY_CLIENT_ID = '1071006060591-tmhssin2h21lcre235vtolojh4g403ep.ap
 export const GOOGLE_CLOUDCODE_PROVIDERS = ['antigravity', 'antigravity-ide', 'antigravity-20', 'agy', 'gemini-cli'];
 export const ANTIGRAVITY_FAMILY_PROVIDERS = ['antigravity', 'antigravity-ide', 'antigravity-20', 'agy'];
 
+const ANTIGRAVITY_HUB_UA = 'antigravity/hub/2.24.0 (aidev_client; os_type=linux; arch=arm64)';
+const ANTIGRAVITY_CLI_UA = 'antigravity/cli/1.5.26 (aidev_client; os_type=linux; arch=arm64; auth_method=consumer)';
+
 export const profiles = {
   antigravity: { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
-    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
+    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://daily-cloudcode-pa.googleapis.com',
     alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity',
-    httpUserAgent: 'antigravity/cli/1.5.26 (aidev_client; os_type=linux; arch=arm64; auth_method=consumer)' },
+    httpUserAgent: ANTIGRAVITY_CLI_UA },
   'antigravity-ide': { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
-    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'VSCODE', userAgent: 'antigravity-ide' },
+    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://daily-cloudcode-pa.googleapis.com',
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity',
+    httpUserAgent: ANTIGRAVITY_HUB_UA },
   'antigravity-20': { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
-    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity/2.0' },
+    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://daily-cloudcode-pa.googleapis.com',
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity',
+    httpUserAgent: ANTIGRAVITY_HUB_UA },
   agy: { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
-    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'agy-cli' },
+    baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://daily-cloudcode-pa.googleapis.com',
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity',
+    httpUserAgent: ANTIGRAVITY_CLI_UA },
   codex: { clientId: 'app_EMoamEEZ73f0CkXaXp7hrann', authorization: 'https://auth.openai.com/oauth/authorize',
     token: 'https://auth.openai.com/oauth/token', scope: 'openid profile email offline_access', pkce: true,
     baseUrl: 'https://chatgpt.com/backend-api/codex', quotaUrl: 'https://chatgpt.com/backend-api/wham/usage' },
@@ -292,7 +298,7 @@ export class Providers {
         : urlAt(account.baseUrl, `v1internal:${method}${localStream ? '?alt=sse' : ''}`);
       return { format: 'gemini', response: await open(url, { method: 'POST', headers, signal,
         body: account.format === 'gemini' ? body : { project: account.project, model, request: body,
-          ...(ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider) ? { userAgent: this.profiles[account.provider]?.userAgent ?? 'antigravity', requestType: 'agent', requestId: randomUUID() } : {}) } }) };
+          ...(ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider) ? { userAgent: this.profiles[account.provider]?.userAgent ?? 'antigravity', requestType: 'agent', requestId: 'agent-' + randomUUID() } : {}) } }) };
     }
     if (account.format === 'anthropic') {
       const system = request.messages.filter(m => ['system', 'developer'].includes(m.role)).map(m => flatten(m.content)).join('\n');

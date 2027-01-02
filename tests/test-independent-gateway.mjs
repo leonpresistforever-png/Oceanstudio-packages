@@ -186,14 +186,43 @@ test('Ocean gateway forwards HTTP, scopes accounts, encrypts credentials and rej
 
 test('Antigravity IDE, Antigravity 2.0, Antigravity CLI (agy), Gemini CLI, and Codex maintain isolated OAuth sessions and metadata', async () => {
   const { profiles, GOOGLE_CLOUDCODE_PROVIDERS } = await import('../packages/ocean-gateway/providers.mjs');
+  const { parseUpstreamErrorMessage } = await import('../packages/ocean-gateway/transport.mjs');
+  const { Authorization } = await import('../packages/ocean-gateway/oauth.mjs');
   assert.deepEqual(GOOGLE_CLOUDCODE_PROVIDERS, ['antigravity', 'antigravity-ide', 'antigravity-20', 'agy', 'gemini-cli']);
-  assert.equal(profiles['antigravity-ide'].ideType, 'VSCODE');
-  assert.equal(profiles['antigravity-ide'].userAgent, 'antigravity-ide');
-  assert.equal(profiles['antigravity-20'].ideType, 'ANTIGRAVITY');
-  assert.notEqual(profiles['antigravity-20'].ideType, 'JETBRAINS');
-  assert.equal(profiles['antigravity-20'].userAgent, 'antigravity/2.0');
-  assert.equal(profiles['agy'].ideType, 'ANTIGRAVITY');
-  assert.equal(profiles['agy'].userAgent, 'agy-cli');
+  for (const id of ['antigravity', 'antigravity-ide', 'antigravity-20', 'agy']) {
+    assert.equal(profiles[id].ideType, 'ANTIGRAVITY');
+    assert.notEqual(profiles[id].ideType, 'JETBRAINS');
+    assert.notEqual(profiles[id].ideType, 'VSCODE');
+    assert.equal(profiles[id].userAgent, 'antigravity');
+    assert.ok(profiles[id].httpUserAgent && profiles[id].httpUserAgent.startsWith('antigravity/'));
+    assert.equal(profiles[id].baseUrl, 'https://daily-cloudcode-pa.googleapis.com');
+  }
   assert.equal(profiles['gemini-cli'].pkce, true);
   assert.equal(profiles['codex'].pkce, true);
+
+  const parsed = parseUpstreamErrorMessage({
+    error: {
+      code: 403,
+      message: 'Verify your account to continue.',
+      status: 'PERMISSION_DENIED',
+      details: [{ reason: 'VALIDATION_REQUIRED', metadata: {
+        validation_url: 'https://accounts.google.com/verify',
+        bad_url: 'https://example.com/?code=secret',
+      } }],
+    },
+  }, 403);
+  assert.ok(parsed.includes('VALIDATION_REQUIRED'));
+  assert.ok(parsed.includes('https://accounts.google.com/verify'));
+  assert.ok(!parsed.includes('code=secret'));
+
+  const authz = new Authorization({ state: { registrations: {} }, save() {} }, { profiles });
+  const tx = await authz.begin('antigravity-ide', 'http://127.0.0.1:43210/callback', {
+    clientId: 'custom-client.apps.googleusercontent.com',
+    clientSecret: 'custom-secret-value',
+    scope: 'openid email',
+  });
+  const parsedUrl = new URL(tx.authUrl);
+  assert.equal(parsedUrl.searchParams.get('client_id'), 'custom-client.apps.googleusercontent.com');
+  assert.equal(parsedUrl.searchParams.get('scope'), 'openid email');
+  assert.ok(!tx.authUrl.includes('custom-secret-value'));
 });
