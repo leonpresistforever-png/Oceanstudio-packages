@@ -21,7 +21,8 @@ export const profiles = {
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
     baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'IDE_UNSPECIFIED', userAgent: 'antigravity' },
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity',
+    httpUserAgent: 'antigravity/cli/1.5.26 (aidev_client; os_type=linux; arch=arm64; auth_method=consumer)' },
   'antigravity-ide': { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
@@ -35,14 +36,14 @@ export const profiles = {
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
     baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'JETBRAINS', userAgent: 'antigravity/2.0' },
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'antigravity/2.0' },
   agy: { clientId: ANTIGRAVITY_CLIENT_ID, clientSecret: process.env.OCEAN_ANTIGRAVITY_CLIENT_SECRET,
     registrationSource: 'antigravity',
     authorization: 'https://accounts.google.com/o/oauth2/v2/auth', token: 'https://oauth2.googleapis.com/token',
     userInfo: 'https://www.googleapis.com/oauth2/v1/userinfo', pkce: false,
     scope: ANTIGRAVITY_SCOPE,
     baseUrl: 'https://daily-cloudcode-pa.googleapis.com', bootstrapUrl: 'https://cloudcode-pa.googleapis.com',
-    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'IDE_UNSPECIFIED', userAgent: 'agy-cli' },
+    alternateBaseUrls: ['https://cloudcode-pa.googleapis.com'], ideType: 'ANTIGRAVITY', userAgent: 'agy-cli' },
   codex: { clientId: 'app_EMoamEEZ73f0CkXaXp7hrann', authorization: 'https://auth.openai.com/oauth/authorize',
     token: 'https://auth.openai.com/oauth/token', scope: 'openid profile email offline_access', pkce: true,
     baseUrl: 'https://chatgpt.com/backend-api/codex', quotaUrl: 'https://chatgpt.com/backend-api/wham/usage' },
@@ -143,6 +144,10 @@ export class Providers {
     if (account.provider === 'codex') {
       headers.originator = 'codex_cli_rs'; headers['User-Agent'] = 'OceanGateway/1.0';
       if (account.accountId) headers['ChatGPT-Account-Id'] = account.accountId;
+    } else if (ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider)) {
+      headers['User-Agent'] = process.env.OCEAN_ANTIGRAVITY_USER_AGENT
+        || this.profiles[account.provider]?.httpUserAgent
+        || 'antigravity/cli/1.5.26 (aidev_client; os_type=linux; arch=arm64; auth_method=consumer)';
     }
     if (account.format === 'anthropic') {
       delete headers.Authorization; headers['x-api-key'] = account.apiKey; headers['anthropic-version'] = '2023-06-01';
@@ -152,27 +157,69 @@ export class Providers {
   }
   async bootstrap(account) {
     if (!GOOGLE_CLOUDCODE_PROVIDERS.includes(account.provider)) return;
-    const base = account.bootstrapUrl ?? this.profiles[account.provider]?.bootstrapUrl ?? 'https://cloudcode-pa.googleapis.com';
-    const data = await json(urlAt(base, 'v1internal:loadCodeAssist'), { method: 'POST', headers: await this.headers(account),
-      body: { metadata: { ideType: this.profiles[account.provider]?.ideType ?? 'IDE_UNSPECIFIED', platform: 'PLATFORM_UNSPECIFIED', pluginType: 'GEMINI' } } });
+    const isAntigravity = ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider);
+    const profile = this.profiles[account.provider] ?? {};
+    const candidates = [...new Set([
+      account.bootstrapUrl ?? profile.bootstrapUrl ?? 'https://cloudcode-pa.googleapis.com',
+      account.baseUrl ?? profile.baseUrl,
+      ...(profile.alternateBaseUrls ?? []),
+    ].filter(Boolean))];
+    const ideType = profile.ideType && profile.ideType !== 'JETBRAINS' ? profile.ideType : (isAntigravity ? 'ANTIGRAVITY' : 'IDE_UNSPECIFIED');
+    const loadMetadata = isAntigravity
+      ? { ideType }
+      : { ideType, platform: 'PLATFORM_UNSPECIFIED', pluginType: 'GEMINI' };
+
+    let base = candidates[0], data, lastErr;
+    for (const candidate of candidates) {
+      try {
+        data = await json(urlAt(candidate, 'v1internal:loadCodeAssist'), {
+          method: 'POST', headers: await this.headers(account), body: { metadata: loadMetadata }
+        });
+        base = candidate;
+        break;
+      } catch (err) {
+        lastErr = err;
+        // Surface account verification links directly instead of masking them.
+        if (err?.status === 403 && String(err?.message || '').toLowerCase().includes('validation')) throw err;
+      }
+    }
+    if (!data) throw lastErr ?? new UpstreamError(502, 'loadCodeAssist failed on all endpoints');
+
     const project = data.cloudaicompanionProject;
     account.project = typeof project === 'object' ? project.id : project;
     account.plan = data.paidTier?.name ?? data.currentTier?.name ?? data.paidTier?.id ?? data.currentTier?.id;
     if (!account.project) {
-      const tiers = data.allowedTiers ?? []; const tier = tiers.find(t => t.isDefault)?.id ?? tiers[0]?.id;
+      const tiers = data.allowedTiers ?? [];
+      const tier = tiers.find(t => t.isDefault)?.id ?? tiers[0]?.id ?? (isAntigravity ? 'free-tier' : '');
       if (!tier) throw new UpstreamError(403, 'Provider has not granted this account a Code Assist project');
-      const onboarding = { [ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider) ? 'tier_id' : 'tierId']: tier,
-        metadata: { ideType: this.profiles[account.provider]?.ideType ?? 'IDE_UNSPECIFIED', platform: 'PLATFORM_UNSPECIFIED', pluginType: 'GEMINI' } };
+      const onboarding = isAntigravity
+        ? { tier_id: tier, metadata: { ide_type: ideType } }
+        : { tierId: tier, metadata: { ideType, platform: 'PLATFORM_UNSPECIFIED', pluginType: 'GEMINI' } };
       const enrolled = await json(urlAt(base, 'v1internal:onboardUser'), { method: 'POST', headers: await this.headers(account), body: onboarding });
       let status = enrolled;
-      for (let i = 0; !status.done && i < 20; i++) {
+      for (let i = 0; !status.done && i < 12; i++) {
         await new Promise(resolve => setTimeout(resolve, 1000));
-        status = ANTIGRAVITY_FAMILY_PROVIDERS.includes(account.provider) || !status.name
+        status = isAntigravity || !status.name
           ? await json(urlAt(base, 'v1internal:onboardUser'), { method: 'POST', headers: await this.headers(account), body: onboarding })
           : await json(urlAt(base, 'v1internal/' + status.name.replace(/^\//, '')), { headers: await this.headers(account) });
       }
       const response = status.response?.cloudaicompanionProject;
       account.project = typeof response === 'object' ? response.id : response;
+      // Re-check loadCodeAssist once after onboarding completes.
+      if (!account.project) {
+        try {
+          const retry = await json(urlAt(base, 'v1internal:loadCodeAssist'), {
+            method: 'POST', headers: await this.headers(account), body: { metadata: loadMetadata }
+          });
+          const rp = retry.cloudaicompanionProject;
+          account.project = typeof rp === 'object' ? rp.id : rp;
+          account.plan = account.plan ?? retry.paidTier?.name ?? retry.currentTier?.name ?? retry.paidTier?.id ?? retry.currentTier?.id;
+        } catch { /* fall through to consumer check */ }
+      }
+      // Consumer Antigravity accounts can finish onboarding without returning a dedicated GCP project id.
+      if (!account.project && isAntigravity && status.done) {
+        account.project = process.env.ANTIGRAVITY_PROJECT_ID || 'aicode-consumers';
+      }
       if (!status.done || !account.project) throw new UpstreamError(503, 'Provider project provisioning has not completed');
     }
     this.store.save();

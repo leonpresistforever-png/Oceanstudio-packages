@@ -189,9 +189,10 @@ test('Antigravity IDE, Antigravity 2.0, Antigravity CLI (agy), Gemini CLI, and C
   assert.deepEqual(GOOGLE_CLOUDCODE_PROVIDERS, ['antigravity', 'antigravity-ide', 'antigravity-20', 'agy', 'gemini-cli']);
   assert.equal(profiles['antigravity-ide'].ideType, 'VSCODE');
   assert.equal(profiles['antigravity-ide'].userAgent, 'antigravity-ide');
-  assert.equal(profiles['antigravity-20'].ideType, 'JETBRAINS');
+  assert.equal(profiles['antigravity-20'].ideType, 'ANTIGRAVITY');
+  assert.notEqual(profiles['antigravity-20'].ideType, 'JETBRAINS');
   assert.equal(profiles['antigravity-20'].userAgent, 'antigravity/2.0');
-  assert.equal(profiles['agy'].ideType, 'IDE_UNSPECIFIED');
+  assert.equal(profiles['agy'].ideType, 'ANTIGRAVITY');
   assert.equal(profiles['agy'].userAgent, 'agy-cli');
   assert.equal(profiles['gemini-cli'].pkce, true);
   assert.equal(profiles['codex'].pkce, true);
