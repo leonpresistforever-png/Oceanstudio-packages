@@ -105,7 +105,7 @@ def patch_apt(stage: pathlib.Path) -> list[str]:
         raise RuntimeError(f"Missing {sources}")
     sources.write_text(
         "# Official Ocean Studio signed APT repository\n"
-        f"deb [signed-by={OCEAN_PREFIX}/etc/apt/trusted.gpg.d/ocean.gpg] {OCEAN_APT_REPO} stable main\n",
+        f"deb [signed-by={OCEAN_PREFIX}/etc/apt/keyrings/ocean.gpg] {OCEAN_APT_REPO} stable main\n",
         encoding="utf-8",
     )
     return [f"etc/apt/sources.list -> {OCEAN_APT_REPO}"]
