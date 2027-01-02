@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 import importlib.util, json, pathlib, subprocess, tempfile
-ROOT=pathlib.Path(__file__).resolve().parents[2]
-subprocess.run(['python3',str(ROOT/'ocean-packages/scripts/catalog.py'),'validate'],check=True)
-roots=subprocess.check_output(['python3',str(ROOT/'ocean-packages/scripts/catalog.py'),'roots','--through','foundation'],text=True).splitlines()
+THIS=pathlib.Path(__file__).resolve()
+PKG_ROOT=THIS.parents[1] if (THIS.parents[1]/'scripts/catalog.py').is_file() else THIS.parents[2]/'ocean-packages'
+CATALOG_SCRIPT=PKG_ROOT/'scripts/catalog.py'
+subprocess.run(['python3',str(CATALOG_SCRIPT),'validate'],check=True)
+roots=subprocess.check_output(['python3',str(CATALOG_SCRIPT),'roots','--through','foundation'],text=True).splitlines()
 assert roots[:3]==['bash','apt','libcurl']
 assert {'coreutils','findutils','wget','openssl','util-linux'} <= set(roots)
 assert 'python' not in roots and 'nodejs' not in roots
-spec=importlib.util.spec_from_file_location('ocean_catalog',ROOT/'ocean-packages/scripts/catalog.py')
+spec=importlib.util.spec_from_file_location('ocean_catalog',CATALOG_SCRIPT)
 catalog=importlib.util.module_from_spec(spec); spec.loader.exec_module(catalog)
 data=catalog.load()
 for mutation, expected in (

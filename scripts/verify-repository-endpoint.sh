@@ -1,10 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT=$(cd "$(dirname "$0")/../.." && pwd)
+THIS_DIR="$(cd "$(dirname "$0")" && pwd)"
+if [[ -f "$THIS_DIR/../config.env" ]]; then
+  PKG_ROOT="$(cd "$THIS_DIR/.." && pwd)"
+else
+  PKG_ROOT="$(cd "$THIS_DIR/../.." && pwd)/ocean-packages"
+fi
 # shellcheck source=/dev/null
-source "$ROOT/ocean-packages/config.env"
-EXPECTED=$(tr -d '[:space:]' < "$ROOT/ocean-packages/keys/ocean-development-repository.fingerprint")
+source "$PKG_ROOT/config.env"
+EXPECTED=$(tr -d '[:space:]' < "$PKG_ROOT/keys/ocean-development-repository.fingerprint")
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
@@ -21,10 +26,10 @@ ACTUAL=$(gpg --batch --show-keys --with-colons "$TMP/ocean.gpg" 2>/dev/null | aw
   exit 1
 }
 gpgv --keyring "$TMP/ocean.gpg" --output "$TMP/Release" "$TMP/InRelease" >/dev/null
-python3 - "$ROOT" "$TMP" <<'PY'
+python3 - "$PKG_ROOT" "$TMP" <<'PY'
 import importlib.util, pathlib, sys
-root, temporary = map(pathlib.Path, sys.argv[1:])
-spec = importlib.util.spec_from_file_location('hydrate', root / 'ocean-packages/scripts/hydrate-signed-bootstrap.py')
+pkg_root, temporary = map(pathlib.Path, sys.argv[1:])
+spec = importlib.util.spec_from_file_location('hydrate', pkg_root / 'scripts/hydrate-signed-bootstrap.py')
 module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
 module.verify_catalog_index((temporary / 'Release').read_text(), (temporary / 'Packages.gz').read_bytes())
 PY

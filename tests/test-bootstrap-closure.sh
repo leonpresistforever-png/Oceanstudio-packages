@@ -16,7 +16,13 @@ EOF
   dpkg-deb --root-owner-group --build "$dir" "$TMP/${name}_1.0_all.deb" >/dev/null
 }
 make_deb libc ''; make_deb bash 'libc'; make_deb apt 'libc'; make_deb expansion 'libc'
-mapfile -t closure < <(python3 "$ROOT/ocean-packages/scripts/bootstrap-closure.py" "$TMP" --seed bash --seed apt)
+THIS_DIR="$(cd "$(dirname "$0")" && pwd)"
+if [[ -f "$THIS_DIR/../scripts/bootstrap-closure.py" ]]; then
+  PKG_ROOT="$(cd "$THIS_DIR/.." && pwd)"
+else
+  PKG_ROOT="$(cd "$THIS_DIR/../.." && pwd)/ocean-packages"
+fi
+mapfile -t closure < <(python3 "$PKG_ROOT/scripts/bootstrap-closure.py" "$TMP" --seed bash --seed apt)
 printf '%s\n' "${closure[@]}" | grep -q 'bash_1.0_all.deb'
 printf '%s\n' "${closure[@]}" | grep -q 'apt_1.0_all.deb'
 printf '%s\n' "${closure[@]}" | grep -q 'libc_1.0_all.deb'
